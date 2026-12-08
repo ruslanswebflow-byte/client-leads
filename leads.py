@@ -1,26 +1,32 @@
-"""Client Leads: collects fresh client posts, filters them with Claude, posts to Slack."""
+"""Client Leads collector.
+
+Collects fresh posts where clients look for web design/development help and
+appends them to candidates.json. A Claude scheduled task reads that file every
+hour, keeps the real client leads and shows them as a table.
+"""
 
 import html
 import json
 import os
 import re
-import sys
 import time
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
-from zoneinfo import ZoneInfo
 
 import requests
 
 import config
 
-STATE_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "state.json")
+HERE = os.path.dirname(os.path.abspath(__file__))
+STATE_FILE = os.path.join(HERE, "state.json")
+CANDIDATES_FILE = os.path.join(HERE, "candidates.json")
 UA = "Mozilla/5.0 (compatible; client-leads-bot/1.0; personal use)"
-ATOM = "{http://www.w3.org/2005/Atom}"
 NOW = datetime.now(timezone.utc)
 SINCE = NOW - timedelta(hours=config.LOOKBACK_HOURS)
-WARSAW = ZoneInfo("Europe/Warsaw")
+JOB_BOARD_HOURS = 72
+HN_DAYS = 31
+KEEP_DAYS = 7
 
 
 # ---------- helpers ----------
@@ -58,7 +64,7 @@ def parse_date(value):
     if isinstance(value, (int, float)):
         return datetime.fromtimestamp(value, tz=timezone.utc)
     try:
-        d = datetime.fromisoformat(value.replace("Z", "+00:00"))
+        d = datetime.fromisoformat(str(value).replace("Z", "+00:00"))
     except ValueError:
         try:
             d = parsedate_to_datetime(value)
@@ -69,76 +75,30 @@ def parse_date(value):
     return d
 
 
-def item(source, uid, title, text, url, published):
-    return {
-        "source": source,
-        "id": f"{source}:{uid}",
-        "title": clean(title, 300),
-        "text": clean(text),
-        "url": url,
-        "published": published.isoformat() if published else None,
-    }
-
-
 def fresh(published, hours=None):
     since = NOW - timedelta(hours=hours) if hours else SINCE
     return published is not None and published >= since
 
 
-JOB_BOARD_HOURS = 72
-HN_DAYS = 31
+def item(source, title, text, url, published, budget=""):
+    return {
+        "source": source,
+        "title": clean(title, 300),
+        "text": clean(text),
+        "budget": budget,
+        "url": url,
+        "published": published.isoformat() if published else None,
+    }
 
 
 # ---------- sources ----------
 
-def src_reddit():
-    out = []
-    for sub, mode in config.REDDIT_SUBS.items():
-        r = get(f"https://www.reddit.com/r/{sub}/new/.rss?limit=50")
-        root = ET.fromstring(r.content)
-        for e in root.findall(f"{ATOM}entry"):
-            title = e.findtext(f"{ATOM}title") or ""
-            body = e.findtext(f"{ATOM}content") or ""
-            link_el = e.find(f"{ATOM}link")
-            url = link_el.get("href") if link_el is not None else ""
-            pub = parse_date(e.findtext(f"{ATOM}published") or e.findtext(f"{ATOM}updated"))
-            if not fresh(pub):
-                continue
-            if mode == "hiring_tag" and "hiring" not in title.lower():
-                continue
-            if mode == "keywords" and not has_keyword(title + " " + clean(body)):
-                continue
-            uid = e.findtext(f"{ATOM}id") or url
-            out.append(item(f"Reddit r/{sub}", uid, title, body, url, pub))
-        time.sleep(2)  # be polite to Reddit
-    return out
-
-
-def bluesky_token():
-    handle = os.environ.get("BSKY_HANDLE")
-    password = os.environ.get("BSKY_APP_PASSWORD")
-    if not handle or not password:
-        return None
-    r = requests.post(
-        "https://bsky.social/xrpc/com.atproto.server.createSession",
-        json={"identifier": handle, "password": password},
-        timeout=25,
-    )
-    r.raise_for_status()
-    return r.json()["accessJwt"]
-
-
 def src_bluesky():
-    token = bluesky_token()
-    base = "https://bsky.social" if token else "https://api.bsky.app"
-    headers = {"Authorization": f"Bearer {token}"} if token else {}
     out = []
     for q in config.BLUESKY_QUERIES:
-        r = get(
-            f"{base}/xrpc/app.bsky.feed.searchPosts",
-            params={"q": q, "sort": "latest", "limit": 25, "since": SINCE.strftime("%Y-%m-%dT%H:%M:%SZ")},
-            headers=headers,
-        )
+        r = get("https://api.bsky.app/xrpc/app.bsky.feed.searchPosts",
+                params={"q": q, "sort": "latest", "limit": 25,
+                        "since": SINCE.strftime("%Y-%m-%dT%H:%M:%SZ")})
         for p in r.json().get("posts", []):
             rec = p.get("record", {})
             pub = parse_date(rec.get("createdAt"))
@@ -146,9 +106,8 @@ def src_bluesky():
                 continue
             handle = p.get("author", {}).get("handle", "")
             rkey = p.get("uri", "").rsplit("/", 1)[-1]
-            url = f"https://bsky.app/profile/{handle}/post/{rkey}"
             text = rec.get("text", "")
-            out.append(item("Bluesky", p.get("uri"), text[:120], text, url, pub))
+            out.append(item("Bluesky", text[:120], text, f"https://bsky.app/profile/{handle}/post/{rkey}", pub))
     return out
 
 
@@ -168,32 +127,50 @@ def src_hn():
         r = get("https://hn.algolia.com/api/v1/search_by_date", params={
             "tags": f"comment,story_{sid}",
             "numericFilters": f"created_at_i>{int((NOW - timedelta(days=HN_DAYS)).timestamp())}",
-            "hitsPerPage": 200,
+            "hitsPerPage": 300,
         })
         for h in r.json().get("hits", []):
             if h.get("parent_id") != int(sid):
-                continue  # top-level comments only
+                continue
             text = clean(h.get("comment_text", ""), 3000)
             if kind == "freelancer" and not text.upper().startswith("SEEKING FREELANCER"):
                 continue
             if kind == "hiring" and not (is_contract(text) and has_keyword(text)):
                 continue
-            pub = parse_date(h.get("created_at"))
-            url = f"https://news.ycombinator.com/item?id={h['objectID']}"
-            out.append(item(f"Hacker News ({kind})", h["objectID"], text[:120], text, url, pub))
+            out.append(item(f"Hacker News ({kind})", text[:120], text,
+                            f"https://news.ycombinator.com/item?id={h['objectID']}", parse_date(h.get("created_at"))))
+    return out
+
+
+def src_freelancer():
+    out = []
+    for q in config.FREELANCER_QUERIES:
+        r = get("https://www.freelancer.com/api/projects/0.1/projects/active/",
+                params={"query": q, "limit": 50, "sort_field": "time_updated", "full_description": "true"})
+        for p in r.json().get("result", {}).get("projects", []):
+            pub = parse_date(p.get("time_submitted") or p.get("submitdate"))
+            if not fresh(pub):
+                continue
+            b = p.get("budget") or {}
+            cur = (p.get("currency") or {}).get("code", "")
+            budget = f"{b.get('minimum', '?')}-{b.get('maximum', '?')} {cur}".strip()
+            if p.get("type") == "hourly":
+                budget += " /hr"
+            url = f"https://www.freelancer.com/projects/{p.get('seo_url', p.get('id'))}"
+            out.append(item("Freelancer.com", p.get("title", ""),
+                            p.get("description") or p.get("preview_description", ""), url, pub, budget))
+        time.sleep(1)
     return out
 
 
 def src_remoteok():
-    data = get("https://remoteok.com/api").json()
     out = []
-    for j in data[1:]:
+    for j in get("https://remoteok.com/api").json()[1:]:
         pub = parse_date(j.get("epoch") or j.get("date"))
         blob = " ".join([j.get("position", ""), " ".join(j.get("tags", [])), clean(j.get("description", ""))])
-        if not fresh(pub, JOB_BOARD_HOURS) or not (is_contract(blob) and has_keyword(blob)):
-            continue
-        out.append(item("Remote OK", j.get("id"), f"{j.get('position')} - {j.get('company')}",
-                        j.get("description", ""), j.get("url"), pub))
+        if fresh(pub, JOB_BOARD_HOURS) and is_contract(blob) and has_keyword(blob):
+            out.append(item("Remote OK", f"{j.get('position')} - {j.get('company')}",
+                            j.get("description", ""), j.get("url"), pub))
     return out
 
 
@@ -206,10 +183,9 @@ def src_jobicy():
             jt = j.get("jobType")
             jt = " ".join(jt) if isinstance(jt, list) else str(jt or "")
             blob = " ".join([j.get("jobTitle", ""), jt, j.get("jobExcerpt", "")])
-            if not fresh(pub, JOB_BOARD_HOURS) or not (is_contract(blob) and has_keyword(blob)):
-                continue
-            out.append(item("Jobicy", j.get("id"), f"{j.get('jobTitle')} - {j.get('companyName')}",
-                            j.get("jobExcerpt", ""), j.get("url"), pub))
+            if fresh(pub, JOB_BOARD_HOURS) and is_contract(blob) and has_keyword(blob):
+                out.append(item("Jobicy", f"{j.get('jobTitle')} - {j.get('companyName')}",
+                                j.get("jobExcerpt", ""), j.get("url"), pub))
     return out
 
 
@@ -222,187 +198,104 @@ def src_wwr():
             desc = it.findtext("description") or ""
             pub = parse_date(it.findtext("pubDate"))
             blob = title + " " + clean(desc)
-            if not fresh(pub, JOB_BOARD_HOURS) or not (is_contract(blob) and has_keyword(blob)):
-                continue
-            url = it.findtext("link") or ""
-            out.append(item("We Work Remotely", url, title, desc, url, pub))
+            if fresh(pub, JOB_BOARD_HOURS) and is_contract(blob) and has_keyword(blob):
+                url = it.findtext("link") or ""
+                out.append(item("We Work Remotely", title, desc, url, pub))
     return out
 
 
-# Reddit closed free access (no RSS/JSON since Nov 2026), kept here in case it reopens.
+def src_sam(state):
+    """US federal RFPs from SAM.gov. Needs a free SAM_API_KEY; runs once a day."""
+    key = os.environ.get("SAM_API_KEY")
+    today = NOW.strftime("%Y-%m-%d")
+    if not key or state.get("sam_last") == today:
+        return []
+    out = []
+    frm = (NOW - timedelta(days=2)).strftime("%m/%d/%Y")
+    to = NOW.strftime("%m/%d/%Y")
+    for title in config.SAM_TITLES:
+        r = get("https://api.sam.gov/opportunities/v2/search",
+                params={"api_key": key, "postedFrom": frm, "postedTo": to, "title": title, "limit": 100})
+        for o in r.json().get("opportunitiesData", []):
+            pub = parse_date(o.get("postedDate"))
+            text = f"{o.get('fullParentPathName', '')}. Type: {o.get('type', '')}. Deadline: {o.get('responseDeadLine', '')}"
+            out.append(item("SAM.gov (US gov RFP)", o.get("title", ""), text, o.get("uiLink", ""), pub))
+    state["sam_last"] = today
+    return out
+
+
 SOURCES = {
     "Bluesky": src_bluesky,
     "Hacker News": src_hn,
+    "Freelancer.com": src_freelancer,
     "Remote OK": src_remoteok,
     "Jobicy": src_jobicy,
     "We Work Remotely": src_wwr,
 }
 
 
-# ---------- Claude filter ----------
+# ---------- files ----------
 
-PROMPT = """You screen posts for a web design agency (UI UX design, website design and redesign, WordPress, Webflow, Framer, Shopify, landing pages, branding for websites).
-
-For each post decide: is this a CLIENT looking to hire someone for work the agency can do?
-Not leads: freelancers advertising themselves ([For Hire]), full-time employee roles with no contract option, unpaid or "for exposure" requests, spam, jobs unrelated to web/design.
-
-Score 1-10: 10 = clear paid project, decent budget, ready to hire now. Lower for tiny budgets (under $200), vague asks, or poor fit.
-
-Return ONLY a JSON array, one object per post, in this shape:
-[{"id": "...", "lead": true, "score": 8, "service": "short, e.g. Shopify store redesign", "budget": "e.g. $2,000 or not stated", "summary_ru": "one short sentence in Russian: who they are and what they need"}]
-
-Posts:
-"""
-
-
-def classify(batch, api_key):
-    posts = [{"id": b["id"], "source": b["source"], "title": b["title"], "text": b["text"][:1200]} for b in batch]
-    r = requests.post(
-        "https://api.anthropic.com/v1/messages",
-        headers={"x-api-key": api_key, "anthropic-version": "2023-06-01", "content-type": "application/json"},
-        json={
-            "model": config.MODEL,
-            "max_tokens": 4000,
-            "messages": [{"role": "user", "content": PROMPT + json.dumps(posts, ensure_ascii=False)}],
-        },
-        timeout=90,
-    )
-    r.raise_for_status()
-    return parse_verdicts(r.json()["content"][0]["text"])
-
-
-def parse_verdicts(text):
-    m = re.search(r"\[.*\]", text, re.S)
-    if not m:
-        return {}
-    try:
-        arr = json.loads(m.group(0))
-    except json.JSONDecodeError:
-        return {}
-    return {v.get("id"): v for v in arr if isinstance(v, dict)}
-
-
-# ---------- Slack ----------
-
-def slack_escape(s):
-    return (s or "").replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
-
-
-def ago(iso):
-    if not iso:
-        return ""
-    mins = int((NOW - datetime.fromisoformat(iso)).total_seconds() // 60)
-    return f"{mins} мин назад" if mins < 90 else f"{mins // 60} ч назад"
-
-
-def format_lead(lead, v):
-    return (
-        f"[{v.get('score')}/10] {slack_escape(lead['source'])} - {slack_escape(v.get('service', ''))}\n"
-        f"{slack_escape(v.get('summary_ru', ''))}\n"
-        f"Бюджет: {slack_escape(v.get('budget', 'не указан'))} | опубликовано {ago(lead['published'])}\n"
-        f"<{lead['url']}|Открыть пост>"
-    )
-
-
-def slack(webhook, text):
-    r = requests.post(webhook, json={"text": text, "unfurl_links": False}, timeout=25)
-    r.raise_for_status()
-
-
-# ---------- state ----------
-
-def load_state():
-    if os.path.exists(STATE_FILE):
-        with open(STATE_FILE) as f:
+def load(path, default):
+    if os.path.exists(path):
+        with open(path) as f:
             return json.load(f)
-    return {"seen": {}, "last_report": "", "daily": {}}
+    return default
 
 
-def save_state(state):
-    cutoff = (NOW - timedelta(days=7)).timestamp()
-    state["seen"] = {k: v for k, v in state["seen"].items() if v >= cutoff}
-    with open(STATE_FILE, "w") as f:
-        json.dump(state, f, ensure_ascii=False, indent=1)
+def save(path, data):
+    with open(path, "w") as f:
+        json.dump(data, f, ensure_ascii=False, indent=1)
 
 
 # ---------- main ----------
 
 def main():
-    api_key = os.environ.get("ANTHROPIC_API_KEY")
-    webhook = os.environ.get("SLACK_WEBHOOK_URL")
     dry_run = os.environ.get("DRY_RUN") == "1"
-    if not dry_run and (not api_key or not webhook):
-        sys.exit("Missing ANTHROPIC_API_KEY or SLACK_WEBHOOK_URL secret.")
+    state = load(STATE_FILE, {"seen": {}})
+    candidates = load(CANDIDATES_FILE, [])
 
-    state = load_state()
-    today = NOW.astimezone(WARSAW).strftime("%Y-%m-%d")
-    daily = state["daily"].get(today, {"sources": {}, "errors": {}, "leads": 0})
-
-    collected, run_counts = [], {}
+    collected, health = [], {}
     for name, fn in SOURCES.items():
         try:
-            items = fn()
-            run_counts[name] = len(items)
-            daily["sources"][name] = daily["sources"].get(name, 0) + len(items)
-            daily["errors"].pop(name, None)
-            collected += items
-            log(f"{name}: {len(items)} candidates")
+            got = fn()
+            health[name] = len(got)
+            collected += got
+            log(f"{name}: {len(got)} candidates")
         except Exception as e:  # one broken source must not stop the rest
-            run_counts[name] = f"error: {e}"
-            daily["errors"][name] = str(e)[:150]
+            health[name] = f"error: {str(e)[:150]}"
             log(f"{name}: ERROR {e}")
+    if os.environ.get("SAM_API_KEY"):
+        try:
+            got = src_sam(state)
+            health["SAM.gov"] = len(got)
+            collected += got
+            log(f"SAM.gov: {len(got)} candidates")
+        except Exception as e:
+            health["SAM.gov"] = f"error: {str(e)[:150]}"
+            log(f"SAM.gov: ERROR {e}")
 
-    uniq = {}
+    new = []
     for c in collected:
-        c["key"] = c["url"] or c["id"]
-        if c["key"] not in state["seen"]:
-            uniq.setdefault(c["key"], c)
-    new = sorted(uniq.values(), key=lambda c: c["published"] or "", reverse=True)[: config.MAX_TO_CLASSIFY]
-    log(f"New candidates to check: {len(new)}")
+        key = c["url"]
+        if key and key not in state["seen"]:
+            state["seen"][key] = NOW.timestamp()
+            c["first_seen"] = NOW.isoformat()
+            new.append(c)
+    log(f"New posts added: {len(new)}")
 
     if dry_run:
-        for c in new[:20]:
-            log(f"- [{c['source']}] {c['title']} {c['url']}")
+        for c in new[:30]:
+            log(f"- [{c['source']}] {c['budget']} {c['title']} {c['url']}")
         return
 
-    posted = 0
-    for i in range(0, len(new), 15):
-        batch = new[i:i + 15]
-        try:
-            verdicts = classify(batch, api_key)
-        except Exception as e:
-            log(f"Claude error: {e}")
-            daily["errors"]["Claude"] = str(e)[:150]
-            continue  # not marked as seen, will retry next run
-        for lead in batch:
-            v = verdicts.get(lead["id"])
-            if v is None:
-                continue
-            state["seen"][lead["key"]] = NOW.timestamp()
-            if v.get("lead") and int(v.get("score") or 0) >= config.MIN_SCORE:
-                slack(webhook, format_lead(lead, v))
-                posted += 1
-                time.sleep(1)
-    daily["leads"] += posted
-    log(f"Posted to Slack: {posted}")
-
-    # Daily health report
-    hour = NOW.astimezone(WARSAW).hour
-    y = (NOW.astimezone(WARSAW) - timedelta(days=1)).strftime("%Y-%m-%d")
-    if state.get("last_report") != today and hour >= config.REPORT_HOUR_WARSAW and y in state["daily"]:
-        prev = state["daily"][y]
-        lines = [f"Отчёт Client Leads за {y}: лидов в Slack - {prev['leads']}"]
-        for name in SOURCES:
-            if name in daily["errors"]:
-                lines.append(f"{name}: не работает ({slack_escape(daily['errors'][name])})")
-            else:
-                lines.append(f"{name}: кандидатов {prev['sources'].get(name, 0)}")
-        slack(webhook, "\n".join(lines))
-        state["last_report"] = today
-
-    state["daily"][today] = daily
-    state["daily"] = {k: v for k, v in state["daily"].items() if k >= (NOW - timedelta(days=14)).strftime("%Y-%m-%d")}
-    save_state(state)
+    cutoff = (NOW - timedelta(days=KEEP_DAYS)).isoformat()
+    candidates = [c for c in candidates if c.get("first_seen", "") >= cutoff] + new
+    state["seen"] = {k: v for k, v in state["seen"].items() if v >= NOW.timestamp() - 14 * 86400}
+    state["last_run"] = NOW.isoformat()
+    state["health"] = health
+    save(CANDIDATES_FILE, candidates)
+    save(STATE_FILE, state)
 
 
 if __name__ == "__main__":

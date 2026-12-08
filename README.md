@@ -1,16 +1,14 @@
 # Client Leads
 
-Every 30 minutes the script collects fresh client posts (Reddit, Bluesky, Hacker News, Remote OK, Jobicy, We Work Remotely), lets Claude Haiku keep only real clients that need web design or development, and posts them to Slack. Once a day it posts a report on which sources work.
+Every 30 minutes GitHub Actions collects fresh posts where clients look for web design or development help (Bluesky, Hacker News, Freelancer.com, Remote OK, Jobicy, We Work Remotely, optionally SAM.gov) and appends them to `candidates.json`.
 
-## Secrets (Settings > Secrets and variables > Actions)
-
-- `ANTHROPIC_API_KEY` - key from console.anthropic.com
-- `SLACK_WEBHOOK_URL` - Slack incoming webhook for the leads channel
-- `BSKY_HANDLE`, `BSKY_APP_PASSWORD` - optional, only if Bluesky search needs login
+A Claude scheduled task reads `candidates.json` every hour, keeps the real client leads and shows them as a table.
 
 ## Settings
 
-Edit `config.py`: minimum score, subreddits, Bluesky phrases, keywords.
+Edit `config.py`: search phrases and keywords.
+
+Optional secret `SAM_API_KEY` (free key from sam.gov) adds US federal website RFPs once a day.
 
 ## Run by hand
 
