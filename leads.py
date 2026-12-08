@@ -80,8 +80,13 @@ def item(source, uid, title, text, url, published):
     }
 
 
-def fresh(published):
-    return published is not None and published >= SINCE
+def fresh(published, hours=None):
+    since = NOW - timedelta(hours=hours) if hours else SINCE
+    return published is not None and published >= since
+
+
+JOB_BOARD_HOURS = 72
+HN_DAYS = 31
 
 
 # ---------- sources ----------
@@ -125,7 +130,7 @@ def bluesky_token():
 
 def src_bluesky():
     token = bluesky_token()
-    base = "https://bsky.social" if token else "https://public.api.bsky.app"
+    base = "https://bsky.social" if token else "https://api.bsky.app"
     headers = {"Authorization": f"Bearer {token}"} if token else {}
     out = []
     for q in config.BLUESKY_QUERIES:
@@ -162,7 +167,7 @@ def src_hn():
     for kind, sid in stories.items():
         r = get("https://hn.algolia.com/api/v1/search_by_date", params={
             "tags": f"comment,story_{sid}",
-            "numericFilters": f"created_at_i>{int(SINCE.timestamp())}",
+            "numericFilters": f"created_at_i>{int((NOW - timedelta(days=HN_DAYS)).timestamp())}",
             "hitsPerPage": 200,
         })
         for h in r.json().get("hits", []):
@@ -185,7 +190,7 @@ def src_remoteok():
     for j in data[1:]:
         pub = parse_date(j.get("epoch") or j.get("date"))
         blob = " ".join([j.get("position", ""), " ".join(j.get("tags", [])), clean(j.get("description", ""))])
-        if not fresh(pub) or not (is_contract(blob) and has_keyword(blob)):
+        if not fresh(pub, JOB_BOARD_HOURS) or not (is_contract(blob) and has_keyword(blob)):
             continue
         out.append(item("Remote OK", j.get("id"), f"{j.get('position')} - {j.get('company')}",
                         j.get("description", ""), j.get("url"), pub))
@@ -201,7 +206,7 @@ def src_jobicy():
             jt = j.get("jobType")
             jt = " ".join(jt) if isinstance(jt, list) else str(jt or "")
             blob = " ".join([j.get("jobTitle", ""), jt, j.get("jobExcerpt", "")])
-            if not fresh(pub) or not (is_contract(blob) and has_keyword(blob)):
+            if not fresh(pub, JOB_BOARD_HOURS) or not (is_contract(blob) and has_keyword(blob)):
                 continue
             out.append(item("Jobicy", j.get("id"), f"{j.get('jobTitle')} - {j.get('companyName')}",
                             j.get("jobExcerpt", ""), j.get("url"), pub))
@@ -217,15 +222,15 @@ def src_wwr():
             desc = it.findtext("description") or ""
             pub = parse_date(it.findtext("pubDate"))
             blob = title + " " + clean(desc)
-            if not fresh(pub) or not (is_contract(blob) and has_keyword(blob)):
+            if not fresh(pub, JOB_BOARD_HOURS) or not (is_contract(blob) and has_keyword(blob)):
                 continue
             url = it.findtext("link") or ""
             out.append(item("We Work Remotely", url, title, desc, url, pub))
     return out
 
 
+# Reddit closed free access (no RSS/JSON since Nov 2026), kept here in case it reopens.
 SOURCES = {
-    "Reddit": src_reddit,
     "Bluesky": src_bluesky,
     "Hacker News": src_hn,
     "Remote OK": src_remoteok,
