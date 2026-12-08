@@ -21,7 +21,7 @@ HN_FREEL = {"hits": [{"objectID": "101", "parent_id": 100, "created_at": recent,
                       "comment_text": "SEEKING FREELANCER | Remote | Webflow designer"},
                      {"objectID": "102", "parent_id": 100, "created_at": recent, "comment_text": "SEEKING WORK"}]}
 HN_HIRE = {"hits": [{"objectID": "201", "parent_id": 200, "created_at": recent,
-                     "comment_text": "Acme | Contract | web designer for website redesign"}]}
+                     "comment_text": "Acme | Full-time | REMOTE | web designer for website redesign"}]}
 FREEL = {"status": "success", "result": {"projects": [
     {"id": 1, "title": "Shopify Store Redesign", "seo_url": "shopify/redesign-1", "time_submitted": int(NOW.timestamp()) - 600,
      "budget": {"minimum": 250, "maximum": 750}, "currency": {"code": "USD"}, "type": "fixed", "description": "Need redesign"}]}}
