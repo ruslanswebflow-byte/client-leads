@@ -1,6 +1,6 @@
 """Client Leads collector.
 
-Collects fresh posts where clients look for web design/development help and
+Collects fresh posts where clients look for web design/development or SEO/AEO help and
 appends them to candidates.json. A Claude scheduled task reads that file every
 hour, keeps the real client leads and shows them as a table.
 """
@@ -50,7 +50,8 @@ def clean(text, limit=1500):
 
 def has_keyword(text):
     t = text.lower()
-    return any(k in t for k in config.KEYWORDS)
+    return (any(k in t for k in config.KEYWORDS)
+            or any(re.search(rf"\b{re.escape(k)}\b", t) for k in config.WORD_KEYWORDS))
 
 
 def is_contract(text):
@@ -185,7 +186,7 @@ def src_remoteok():
 
 def src_jobicy():
     out = []
-    for industry in ["design-multimedia", "dev"]:
+    for industry in ["design-multimedia", "dev", "marketing", "seo"]:
         data = get("https://jobicy.com/api/v2/remote-jobs", params={"count": 50, "industry": industry}).json()
         for j in data.get("jobs", []):
             pub = parse_date(j.get("pubDate"))
@@ -200,7 +201,8 @@ def src_jobicy():
 
 def src_wwr():
     out = []
-    for cat in ["remote-design-jobs", "remote-full-stack-programming-jobs", "remote-front-end-programming-jobs"]:
+    for cat in ["remote-design-jobs", "remote-full-stack-programming-jobs", "remote-front-end-programming-jobs",
+                "remote-sales-and-marketing-jobs"]:
         root = ET.fromstring(get(f"https://weworkremotely.com/categories/{cat}.rss").content)
         for it in root.iter("item"):
             title = it.findtext("title") or ""

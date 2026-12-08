@@ -15,12 +15,30 @@ BLUESKY_QUERIES = [
     '"looking for a framer"',
     '"looking for a shopify"',
     '"website redesign" hiring',
+    # SEO / AEO / GEO
+    '"looking for an seo"',
+    '"looking for seo"',
+    '"need an seo"',
+    '"need seo help"',
+    '"need help with seo"',
+    '"recommend an seo"',
+    '"hiring an seo"',
+    '"seo freelancer"',
+    '"seo agency" recommend',
+    '"answer engine optimization" looking',
+    '"generative engine optimization" looking',
+    '"aeo agency"',
+    '"aeo expert"',
+    '"ai search visibility" help',
 ]
 
 # Freelancer.com project search phrases.
 FREELANCER_QUERIES = [
     "website design", "website redesign", "wordpress website", "webflow",
     "framer website", "shopify store design", "landing page design", "ui ux design",
+    "seo", "seo audit", "technical seo", "local seo", "shopify seo", "wordpress seo",
+    "answer engine optimization", "aeo", "generative engine optimization",
+    "ai search optimization",
 ]
 
 # Freelancer.com: skip projects whose max budget is below this (fixed price),
@@ -30,14 +48,20 @@ FREELANCER_MIN_HOURLY = 15
 FREELANCER_SKIP_CURRENCIES = ["INR", "PKR", "BDT", "NGN", "PHP", "IDR"]
 
 # SAM.gov (US federal RFPs) title searches. Only used if SAM_API_KEY is set.
-SAM_TITLES = ["website", "web design"]
+SAM_TITLES = ["website", "web design", "search engine optimization"]
 
 # Words that must appear for keyword-filtered sources (case-insensitive).
 KEYWORDS = [
     "website", "web site", "web design", "web designer", "web developer",
     "landing page", "redesign", "webflow", "framer", "wordpress", "elementor",
     "shopify", "ui/ux", "ui ux", "ux/ui", "figma", "homepage", "web app",
+    "search engine optimi", "answer engine", "generative engine", "ai search",
+    "ai overviews", "ai visibility", "llm visibility", "llm optimi", "chatgpt visibility",
+    "organic traffic", "google ranking", "link building",
 ]
+
+# Short keywords matched as whole words only ("seo" must not match "Seoul").
+WORD_KEYWORDS = ["seo", "aeo"]
 
 # Words that show a job is contract/freelance (for job boards).
 CONTRACT_WORDS = ["contract", "freelance", "part-time", "part time", "project-based", "contractor"]
