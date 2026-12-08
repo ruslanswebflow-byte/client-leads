@@ -23,6 +23,11 @@ FREELANCER_QUERIES = [
     "framer website", "shopify store design", "landing page design", "ui ux design",
 ]
 
+# Freelancer.com: skip projects whose max budget is below this (fixed price),
+# and projects in these currencies (usually very low budgets).
+FREELANCER_MIN_BUDGET = 250
+FREELANCER_SKIP_CURRENCIES = ["INR", "PKR", "BDT", "NGN", "PHP", "IDR"]
+
 # SAM.gov (US federal RFPs) title searches. Only used if SAM_API_KEY is set.
 SAM_TITLES = ["website", "web design"]
 

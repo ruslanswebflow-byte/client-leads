@@ -153,12 +153,18 @@ def src_freelancer():
                 continue
             b = p.get("budget") or {}
             cur = (p.get("currency") or {}).get("code", "")
-            budget = f"{b.get('minimum', '?')}-{b.get('maximum', '?')} {cur}".strip()
+            desc = p.get("description") or p.get("preview_description", "")
+            if not has_keyword(p.get("title", "") + " " + desc):
+                continue
+            if cur in config.FREELANCER_SKIP_CURRENCIES:
+                continue
+            if p.get("type") != "hourly" and (b.get("maximum") or 0) < config.FREELANCER_MIN_BUDGET:
+                continue
+            budget = f"{int(b.get('minimum') or 0)}-{int(b.get('maximum') or 0)} {cur}".strip()
             if p.get("type") == "hourly":
                 budget += " /hr"
             url = f"https://www.freelancer.com/projects/{p.get('seo_url', p.get('id'))}"
-            out.append(item("Freelancer.com", p.get("title", ""),
-                            p.get("description") or p.get("preview_description", ""), url, pub, budget))
+            out.append(item("Freelancer.com", p.get("title", ""), desc, url, pub, budget))
         time.sleep(1)
     return out
 
