@@ -214,5 +214,149 @@
   "url": "https://jobicy.com/jobs/152488-seo-analytics-strategist",
   "published": "2026-12-06T03:10:20+00:00",
   "first_seen": "2026-12-08T19:21:30.244620+00:00"
+ },
+ {
+  "source": "Hacker News (hiring)",
+  "title": "Acquill | Accounting Product Specialist (CPA); engineers, designers, marketers | REMOTE (Canada, US, UK, Australia, New",
+  "text": "Acquill | Accounting Product Specialist (CPA); engineers, designers, marketers | REMOTE (Canada, US, UK, Australia, New Zealand) | Full-time | https://acquill.com/careers Acquill is an AI agent for accounting firms. It runs on the accountant's own Windows PC and works in the programs they already use: Excel, QuickBooks Online, Sage, tax software such as TaxCycle, and any website. It reconciles, prepares and drafts, with every figure sourced. Small, early team, built in Toronto. Accounting Product Specialist (CPA), US$85k-$120k: teach the agent to do bookkeeping, close and year-end work to a reviewer's standard. You'll write the procedures and checklists it follows, review its output on test files and build realistic test companies. CPA, CA or ACCA, with 4+ years in practice or industry. Apply: https://acquill.com/careers/accounting-product-specialist-cp... We're also hiring engineers (full-stack, AI agent, Windows desktop automation, Electron, accounting-API integrations, ML evaluation, DevOps, security, QA), designers and marketers. Every role lists its pay range: https://acquill.com/careers",
+  "budget": "",
+  "url": "https://news.ycombinator.com/item?id=50808083",
+  "published": "2026-12-08T13:37:11+00:00",
+  "first_seen": "2026-12-08T19:25:05.768158+00:00"
+ },
+ {
+  "source": "Hacker News (hiring)",
+  "title": "Fortech Engineering | Full-Stack Software Developer | Waterloo, ON | REMOTE (Canada) | Full-time | $100K–$120K CAD base",
+  "text": "Fortech Engineering | Full-Stack Software Developer | Waterloo, ON | REMOTE (Canada) | Full-time | $100K–$120K CAD base + 10–20% performance pay Fortech is an engineering firm in Waterloo, Ontario. We design the systems that make buildings work: HVAC, plumbing, electrical, lighting and more. The result still depends too much on the experience of the engineer leading the project. We are building software that captures how good engineers think, so the outcome no longer depends on one person. Working pieces already exist. The next step is to turn them into a platform that engineers and designers rely on every day. You will build high-performance user interfaces for complex engineering data, automation tools for engineering workflows, and integrations between engineering applications and internal systems. You will work with our Lead Software Engineer, our founder and practicing engineers, and own tools from investigation through implementation, validation and delivery. Validation is part of the work: you need to understand what a result means, how it could be wrong and what evidence would make it trustworthy. What we screen for: - Strong programming fundamentals in Python and TypeScript. - Fast, polished React interfaces that present large amounts of data clearly. - Full-stack delivery across back-end services, databases and the user interface. - Intellectual honesty. You question what does not make sense and raise problems early. Nice to have: performance tuning for data-heavy w",
+  "budget": "",
+  "url": "https://news.ycombinator.com/item?id=50756603",
+  "published": "2026-12-04T04:53:00+00:00",
+  "first_seen": "2026-12-08T19:25:05.768158+00:00"
+ },
+ {
+  "source": "Hacker News (hiring)",
+  "title": "Marker Learning | Senior Full-Stack Engineer (Frontend-Leaning) | Full-time | Remote, US only | $180k–$220k | https://ww",
+  "text": "Marker Learning | Senior Full-Stack Engineer (Frontend-Leaning) | Full-time | Remote, US only | $180k–$220k | https://www.markerlearning.com We’re building the Marker Method, a digital assessment platform that helps clinicians understand how students learn. It brings together interactive assessments, automated scoring, and tools for interpreting results. Our norming study is underway, and we’re building toward launch. We’re looking for a frontend-leaning full-stack engineer to join our small engineering team. You’ll build student-facing assessment experiences and clinician tools, with ownership across the frontend and the systems behind it. Strong TypeScript, React, and Next.js experience is especially relevant. We care about product judgment, thoughtful UI, and the ability to take an ambiguous problem through to working software. You should be comfortable working independently, making sensible technical decisions, and writing code every day. If you enjoy getting the details right on software that students and clinicians actually use, we’d love to talk. Apply: [careers@markerlearning.com] with your personal portfolio website and a little about something you’ve built.",
+  "budget": "",
+  "url": "https://news.ycombinator.com/item?id=50735998",
+  "published": "2026-12-02T20:53:48+00:00",
+  "first_seen": "2026-12-08T19:25:05.768158+00:00"
+ },
+ {
+  "source": "Hacker News (hiring)",
+  "title": "TrueBiz (YC S22) | Senior Applied Scientist | $180k–$210k + equity | Remote (US/Canada) | Full-time We're a lean team bu",
+  "text": "TrueBiz (YC S22) | Senior Applied Scientist | $180k–$210k + equity | Remote (US/Canada) | Full-time We're a lean team building AI-powered merchant risk intelligence used by some of the largest companies in payments. We analyze millions of businesses to determine if they're legitimate, what they do, and who they're connected to. We're hiring our first dedicated Applied Scientist to own our production ML models end-to-end: training, evaluation, deployment, and monitoring. Interesting problems include entity resolution across messy web data, classifying businesses from multilingual websites, detecting fraudulent content, and optimizing LLM pipelines for accuracy, latency, and cost. You'll work with millions of real-world business records and customer outcome data, with the autonomy to ship models directly into production. We're looking for someone who has personally shipped ML models, cares deeply about rigorous evaluation, and enjoys getting their hands dirty with data and production code. Apply: https://www.ycombinator.com/companies/truebiz/jobs/5bRPy5C-s...",
+  "budget": "",
+  "url": "https://news.ycombinator.com/item?id=50717876",
+  "published": "2026-12-01T17:23:38+00:00",
+  "first_seen": "2026-12-08T19:25:05.768158+00:00"
+ },
+ {
+  "source": "Remote OK",
+  "title": "Junior Analytics Specialist - Spiralyze",
+  "text": "You are a detective investigating client web analytics data to shape our understanding of what is happening on their website.Â Â Â This is a great opportunity for someone early in their analytics career whoâs eager to learn, dependable, and comfortable working with data and tools across the funnel. Key Responsibilities Data Analysis . Study client website data and create reports using Google Sheets, Analytics software (e.g., Google Analytics 4), CRM Tools (Hubspot, Marketo, Salesforce, etc.), etc. Data Issue Analysis . Detect data anomalies and find root causes. Requirements Gathering . Communicate with project managers to adjust key reports tailored to specific client needs Organization . Maintain a database of reports to ensure up-to-date documentation Opportunity Spotting . Use data analysis to find the best opportunities on the client page for A/B testing Skills, Knowledge and Expertise Google Sheets. Strong working knowledge. English Communication. Fluent in spoken and written English. Learning. Quick learner who can adapt to a wide range of client tools. Data Literacy. Strong understanding of how data works and high attention to detail. Nice to Have Analytics & CRM Tools. Familiarity with GA4 and CRM tools such as HubSpot, Marketo, or Salesforce is a plus. Experience. Around 1 year of experience in analytics is a plus. What You'll Get Clear promotion opportunities. We invest heavily in training and promote almost exclusively from within. Most leaders at Spiralyze star",
+  "budget": "",
+  "url": "https://remoteOK.com/remote-jobs/remote-junior-analytics-specialist-spiralyze-1138711",
+  "published": "2026-12-07T09:40:05+00:00",
+  "first_seen": "2026-12-08T19:25:05.768158+00:00"
+ },
+ {
+  "source": "Remote OK",
+  "title": "Junior Talent Recruiter - Spiralyze",
+  "text": "Spiralyze is a data-driven A/B testing company headquartered in the United States with clients from major brands such as Pepsi, Netflix, General Electric, Abbott, American Express, Dream Host, TechSmith, VWO, and many more. We use design and optimization to help our clients generate more revenue from their website traffic. We are looking for an awesome Associate Recruiter to help us attract, identify, and hire great talent.Â Â Key Responsibilities Your key responsibilities will be: Sourcing. Source and attract candidates through various channels, including job boards, social media, and networking events. Â Screening. Screen resumes and applications to identify qualified candidates. Interviewing : Conduct interviews to assess candidates' qualifications, experience, and cultural fit. Advertising. Assist in creating and posting job advertisements. Database Management and Analysis. Maintain candidate databases and track recruitment metrics. Candidate Experience. Provide a positive candidate experience throughout the hiring process. Collaboration. Collaborate with HR and hiring managers to understand staffing needs and job requirements. Talent Scouting. Scout talent on various hiring platforms such as Indeed, UpWork, Behance, and LinkedIn. Trend Monitoring. Stay updated on industry trends, market conditions, and best practices in recruitment and talent acquisition. ATS Utilization. Utilize an applicant tracking system (ATS) to streamline processes and maintain accurate candidate r",
+  "budget": "",
+  "url": "https://remoteOK.com/remote-jobs/remote-junior-talent-recruiter-spiralyze-1138709",
+  "published": "2026-12-07T09:00:05+00:00",
+  "first_seen": "2026-12-08T19:25:05.768158+00:00"
+ },
+ {
+  "source": "Remote OK",
+  "title": "Senior Consultant - Enterprise Consulting - Informa Group Plc.",
+  "text": "Company Description Do you want to develop your career and make an impact in the fast-growth, fast-moving B2B technology space? At Informa TechTarget, youâll collaborate and grow alongside some of the industryâs most respected experts. Youâll work with leading brands and be exposed to world-shaping innovations. Youâll apply your energy and intellect to helping clients be faster to market and faster to revenue. Weâre a vibrant community of world-class practitioners â over 2000 colleagues strong â with offices in 19 locations around the world. Weâre traded on Nasdaq and also part of Informa PLC, a global leader in business-to-business events, digital services, and academic research in the FTSE 100. About Informa TechTarget Informa TechTarget (Nasdaq: TTGT) informs, influences and connects the worldâs technology buyers and sellers, to accelerate growth from R&D to ROI. With an unparalleled reach of over 220 highly targeted technology-specific websites and more than 50 million permissioned first-party audience members, Informa TechTarget has a unique understanding of and insight into technology markets. Underpinned by those audiences and their data, we offer expert-led, data-driven, and digitally enabled services that deliver significant impact and measurable outcomes to our clients. We provide our customers with: Trusted information that shapes the industry and informs investment Intelligence and advice that guides and influences strategy Advertising that grows",
+  "budget": "",
+  "url": "https://remoteOK.com/remote-jobs/remote-senior-consultant-enterprise-consulting-informa-group-plc-1138699",
+  "published": "2026-12-07T05:40:06+00:00",
+  "first_seen": "2026-12-08T19:25:05.768158+00:00"
+ },
+ {
+  "source": "Remote OK",
+  "title": "Specialist, Customer Experience - Zocdoc",
+  "text": "Our Mission You call. You wait. You call again. In every other part of your life, you book in seconds. In healthcare, youâre blocked.Â Â Weâre here to give power to the patient.Â For nearly 20 years, weâve built the leading healthcare marketplace - helping tens of millions of people find and book the care they need. Now, weâre going further: building our infrastructure beyond Zocdocâs marketplace to power access to care wherever patients search, from provider websites and insurance directories to search engines, AI platforms, and more. Healthcare still lacks something every other major consumer industry takes for granted: a seamless way to go from seeking to getting . We donât want to own the front door to care; there isn't one. We want to make sure all of those doors open when patients are knocking. Fixing healthcare starts with fixing access to it. And we're still just getting started. Â Your Impact on our mission: As a Specialist, Customer Experience at Zocdoc, you will embody our core values in all interactions, working diligently to deliver exceptional customer service to our provider accounts. Youâll be evaluated on your ability to upsell features and offer tailored solutions to our customers. You will play a vital role in fostering authentic connections, inspiring engagement, and ensuring that healthcare providers can easily access the benefits of Zocdoc's platform through calls, emails, and chat. Youâll enjoy this role if you areâ¦ Super-positive and ",
+  "budget": "",
+  "url": "https://remoteOK.com/remote-jobs/remote-specialist-customer-experience-zocdoc-1138687",
+  "published": "2026-12-07T01:40:10+00:00",
+  "first_seen": "2026-12-08T19:25:05.768158+00:00"
+ },
+ {
+  "source": "Jobicy",
+  "title": "AI Native Website Developer & Designer - Foundry for Good",
+  "text": "Be Part of a Mission-Driven Team At Foundry for Good, we don’t just build businesses—we build businesses that do good. Across our family of brands, we support nonprofits, trade associations, and mission-driven organizations with innovative software, impactful marketing strategies, and tools that empower positive change. Here’s why you’ll love working with us: Stability & Growth:…",
+  "budget": "",
+  "url": "https://jobicy.com/jobs/168069-ai-native-website-developer-designer",
+  "published": "2026-12-08T12:18:57+00:00",
+  "first_seen": "2026-12-08T19:25:05.768158+00:00"
+ },
+ {
+  "source": "Jobicy",
+  "title": "Web Developer - Canonical",
+  "text": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders…",
+  "budget": "",
+  "url": "https://jobicy.com/jobs/159606-web-developer",
+  "published": "2026-12-08T03:07:08+00:00",
+  "first_seen": "2026-12-08T19:25:05.768158+00:00"
+ },
+ {
+  "source": "Jobicy",
+  "title": "Website Onboarding Specialist - Thailand - Cloudbeds",
+  "text": "What Makes Cloudbeds Unique At Cloudbeds, we're not just building software, we're transforming hospitality. Our platform powers hotels across 150 countries, processing billions in bookings annually. From boutique properties to large hotel groups, we help hoteliers transform operations and uplevel their commercial strategy through a unified platform that integrates with hundreds of partners. And we…",
+  "budget": "",
+  "url": "https://jobicy.com/jobs/159179-website-onboarding-specialist-thailand",
+  "published": "2026-12-06T03:13:06+00:00",
+  "first_seen": "2026-12-08T19:25:05.768158+00:00"
+ },
+ {
+  "source": "Jobicy",
+  "title": "Developer Relations Engineer - UK - Storyblok",
+  "text": "Storyblok is a headless CMS that enables marketers and developers to create with joy and publish with confidence. It empowers you to deliver structured and consistent content everywhere: Websites, Apps, AI search, and beyond. Legendary brands like Virgin Media O2, Oatly, and TomTom use Storyblok to make a bigger, faster market impact. WHAT'S IN IT…",
+  "budget": "",
+  "url": "https://jobicy.com/jobs/168041-developer-relations-engineer-uk",
+  "published": "2026-12-08T10:47:57+00:00",
+  "first_seen": "2026-12-08T19:25:05.768158+00:00"
+ },
+ {
+  "source": "Jobicy",
+  "title": "Senior SEO & GEO Strategist (Subject Matter Expert) - Foundry for Good",
+  "text": "Be Part of a Mission-Driven Team At Foundry for Good, we don’t just build businesses—we build businesses that do good. Across our family of brands, we support nonprofits, trade associations, and mission-driven organizations with innovative software, impactful marketing strategies, and tools that empower positive change. Here’s why you’ll love working with us: Stability & Growth:…",
+  "budget": "",
+  "url": "https://jobicy.com/jobs/168067-senior-seo-geo-strategist-subject-matter-expert",
+  "published": "2026-12-08T12:18:53+00:00",
+  "first_seen": "2026-12-08T19:25:05.768158+00:00"
+ },
+ {
+  "source": "Jobicy",
+  "title": "Account Executive - North Eastern USA - Storyblok",
+  "text": "Storyblok is a headless CMS that enables marketers and developers to create with joy and publish with confidence. It empowers you to deliver structured and consistent content everywhere: Websites, Apps, AI search, and beyond. Legendary brands like Virgin Media O2, Oatly, and TomTom use Storyblok to make a bigger, faster market impact. WHAT'S IN IT…",
+  "budget": "",
+  "url": "https://jobicy.com/jobs/168035-account-executive-north-eastern-usa",
+  "published": "2026-12-08T10:47:14+00:00",
+  "first_seen": "2026-12-08T19:25:05.768158+00:00"
+ },
+ {
+  "source": "We Work Remotely",
+  "title": "Reddit: Senior Frontend Software Engineer, Consumer Engineering",
+  "text": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com . The Reddit Consumer Engineering organization builds and scales the products that Redditors use directly to discover content, participate in communities, and connect with others. Sitting at the intersection of large-scale distributed systems and core user journeys, Product Frontend Engineers in Consumer Engineering partner directly with Product Managers, Designers, Data Scientists, ML Engineers, and Frontend Engineers to build, experiment with, and scale features that power how hundreds of millions of users discover, join, navigate, and engage with Reddit. This centralized role hires across several high-impact consumer teams, including: Core Product & Feeds: Home Experience, Recommendations & Content Discovery, Contribution Community & Presence: Reddit Pro, Youth Experience & Teen Safety, Creator Tools Growth & Engagement: Authentication, Notifications, Social Sharing, SEO, Onboarding. Monetization & Conversion: Paid User Acquisition, Conversion Funnel Optimization Identity & Security: Account ",
+  "budget": "",
+  "url": "https://weworkremotely.com/remote-jobs/reddit-senior-frontend-software-engineer-consumer-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+  "published": "2026-12-07T06:03:41+00:00",
+  "first_seen": "2026-12-08T19:25:05.768158+00:00"
+ },
+ {
+  "source": "We Work Remotely",
+  "title": "Socket: Manager, Sales Development",
+  "text": "Headquarters: United States About Us Socket helps devs and security teams ship faster by cutting out security busywork. Thousands of orgs use Socket to safely find, audit, and manage open source code. Our customers - from Anthropic to xAI, and Figma to Vercel - love Socket (just check out their tweets to see for yourself!) Founded by Feross Aboukhadijeh , a long-time open source maintainer with software downloaded over a billion times a month, Socket has raised $ 125M in funding from top angels, operators, and security leaders. The role You will lead Socket's SDR team and own how it prospects, books meetings and converts pipeline. This is a hands-on role. You coach reps on calls and messaging, and you run the team's systems yourself. HubSpot is the system of record for everything the team does, so we need someone who is fluent in it and can build and fix things without waiting on Sales Ops. What you'll do Lead and coach the team Hire, onboard, coach and develop SDRs, including defined paths to AE Run weekly 1:1s, call reviews and pipeline reviews using call recordings and HubSpot activity data Set and hold the team to activity, connect, meeting-set and meeting-held targets Partner with AE leaders on lead handoff, SLAs and feedback on lead quality Own the outbound engine in HubSpot Build, test and retire sequences (email, call, LinkedIn, manual task steps), and manage templates, snippets and personalization tokens Manage list-based enrollment, send limits and throttling to pro",
+  "budget": "",
+  "url": "https://weworkremotely.com/remote-jobs/socket-manager-sales-development?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+  "published": "2026-12-07T21:00:12+00:00",
+  "first_seen": "2026-12-08T19:25:05.768158+00:00"
  }
 ]
