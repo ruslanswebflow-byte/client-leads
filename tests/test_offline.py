@@ -63,6 +63,9 @@ def fake_get(url, **kw):
 
 
 leads.get = fake_get
+def _no_post(*a, **k):
+    raise RuntimeError("offline")
+leads.requests.post = _no_post
 leads.time.sleep = lambda s: None
 leads.STATE_FILE = "/tmp/t_state.json"
 leads.CANDIDATES_FILE = "/tmp/t_cand.json"

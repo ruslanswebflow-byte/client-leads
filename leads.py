@@ -220,6 +220,75 @@ def src_wwr():
     return out
 
 
+def src_workingnomads():
+    out = []
+    for j in get("https://www.workingnomads.com/api/exposed_jobs/").json():
+        pub = parse_date(j.get("pub_date"))
+        blob = " ".join([j.get("title", ""), j.get("category_name", ""), str(j.get("tags", "")), clean(j.get("description", ""), 800)])
+        if fresh(pub, JOB_BOARD_HOURS) and has_keyword(j.get("title", "") + " " + str(j.get("tags", ""))) and not is_onsite(blob):
+            out.append(item("Working Nomads", f"{j.get('title')} - {j.get('company_name')}",
+                            j.get("description", ""), j.get("url"), pub))
+    return out
+
+
+def _ted_text(v):
+    if isinstance(v, dict):
+        return v.get("eng") or v.get("ENG") or next(iter(v.values()), "")
+    if isinstance(v, list):
+        return _ted_text(v[0]) if v else ""
+    return str(v or "")
+
+
+def src_ted():
+    """EU public tenders (TED). Anonymous Search API, no key."""
+    since = (NOW - timedelta(days=3)).strftime("%Y%m%d")
+    cpv = " ".join(config.TED_CPV)
+    body = {
+        "query": f"classification-cpv IN ({cpv}) AND publication-date>={since}",
+        "fields": ["publication-number", "notice-title", "buyer-name", "publication-date",
+                   "deadline-receipt-tender-date-lot", "buyer-country"],
+        "limit": 100, "page": 1, "scope": "ACTIVE", "paginationMode": "PAGE_NUMBER",
+    }
+    r = requests.post("https://api.ted.europa.eu/v3/notices/search", json=body,
+                      headers={"User-Agent": UA}, timeout=40)
+    if r.status_code >= 400:
+        raise RuntimeError(f"{r.status_code} {r.text[:120]}")
+    out = []
+    for n in r.json().get("notices", []):
+        num = n.get("publication-number", "")
+        title = _ted_text(n.get("notice-title"))
+        buyer = _ted_text(n.get("buyer-name"))
+        country = _ted_text(n.get("buyer-country"))
+        deadline = _ted_text(n.get("deadline-receipt-tender-date-lot"))
+        pub = parse_date(_ted_text(n.get("publication-date"))[:10]) or NOW
+        text = f"Buyer: {buyer} ({country}). Deadline: {deadline}. EU public tender, Horizoners (Poland) can bid directly."
+        out.append(item("TED (EU tender)", title, text, f"https://ted.europa.eu/en/notice/-/detail/{num}", pub))
+    return out
+
+
+def src_contracts_finder():
+    """UK public tenders (Contracts Finder). Open OCDS API, no key, no keyword search."""
+    since = (NOW - timedelta(days=2)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    r = get("https://www.contractsfinder.service.gov.uk/Published/Notices/OCDS/Search",
+            params={"publishedFrom": since, "stages": "tender", "limit": 100})
+    out = []
+    for rel in r.json().get("releases", []):
+        t = rel.get("tender", {}) or {}
+        title = t.get("title", "")
+        desc = t.get("description", "")
+        if not has_keyword(title + " " + desc[:600]):
+            continue
+        val = (t.get("value") or {})
+        budget = f"{int(val['amount'])} {val.get('currency', '')}" if val.get("amount") else ""
+        deadline = (t.get("tenderPeriod") or {}).get("endDate", "")
+        buyer = (rel.get("buyer") or {}).get("name", "")
+        guid = rel.get("ocid", "").split("-")[-5:]
+        url = "https://www.contractsfinder.service.gov.uk/Notice/" + "-".join(guid) if len(guid) == 5 else rel.get("ocid", "")
+        out.append(item("Contracts Finder (UK tender)", title,
+                        f"Buyer: {buyer}. Deadline: {deadline}. {desc}", url, parse_date(rel.get("date")), budget))
+    return out
+
+
 def src_sam(state):
     """US federal RFPs from SAM.gov. Needs a free SAM_API_KEY; runs once a day."""
     key = os.environ.get("SAM_API_KEY")
@@ -247,6 +316,9 @@ SOURCES = {
     "Remote OK": src_remoteok,
     "Jobicy": src_jobicy,
     "We Work Remotely": src_wwr,
+    "Working Nomads": src_workingnomads,
+    "TED (EU)": src_ted,
+    "Contracts Finder (UK)": src_contracts_finder,
 }
 
 

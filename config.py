@@ -47,6 +47,9 @@ FREELANCER_MIN_BUDGET = 300
 FREELANCER_MIN_HOURLY = 15
 FREELANCER_SKIP_CURRENCIES = ["INR", "PKR", "BDT", "NGN", "PHP", "IDR"]
 
+# TED (EU tenders) CPV codes: website design, web hosting/operation, web page software, internet services.
+TED_CPV = ["72413000", "72415000", "72212224", "72400000"]
+
 # SAM.gov (US federal RFPs) title searches. Only used if SAM_API_KEY is set.
 SAM_TITLES = ["website", "web design", "search engine optimization"]
 
