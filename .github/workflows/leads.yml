@@ -5,7 +5,7 @@ on:
     branches: [main]
     paths: ["leads.py", "config.py", ".github/workflows/leads.yml"]
   schedule:
-    - cron: "7,37 * * * *"   # every 30 minutes
+    - cron: "*/30 * * * *"   # every 30 minutes
   workflow_dispatch:
     inputs:
       dry_run:
