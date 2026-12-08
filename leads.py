@@ -155,13 +155,13 @@ def src_bluesky():
 def src_hn():
     """Monthly 'Who is hiring' and 'Freelancer? Seeking freelancer?' threads."""
     r = get("https://hn.algolia.com/api/v1/search_by_date",
-            params={"tags": "story,author_whoishiring", "hitsPerPage": 6})
+            params={"tags": "story,author_whoishiring", "hitsPerPage": 12})
     stories = {}
     for h in r.json().get("hits", []):
-        t = h.get("title", "")
-        if "Seeking freelancer" in t and "freelancer" not in stories:
+        t = h.get("title", "").lower()
+        if "seeking freelancer" in t and "freelancer" not in stories:
             stories["freelancer"] = h["objectID"]
-        elif "Who is hiring" in t and "hiring" not in stories:
+        elif "who is hiring" in t and "hiring" not in stories:
             stories["hiring"] = h["objectID"]
     out = []
     for kind, sid in stories.items():
