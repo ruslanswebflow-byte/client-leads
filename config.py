@@ -63,5 +63,9 @@ KEYWORDS = [
 # Short keywords matched as whole words only ("seo" must not match "Seoul").
 WORD_KEYWORDS = ["seo", "aeo"]
 
-# Words that show a job is contract/freelance (for job boards).
+# Job boards and HN "Who is hiring": any job type (full-time, part-time, contract)
+# as long as it is remote. Jobs mentioning these words are skipped.
+ONSITE_WORDS = ["hybrid", "on-site", "onsite", "in-office", "in office", "in person", "in-person", "relocat"]
+
+# Words that show a job is contract/freelance (kept for reference).
 CONTRACT_WORDS = ["contract", "freelance", "part-time", "part time", "project-based", "contractor"]

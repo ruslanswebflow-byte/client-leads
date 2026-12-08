@@ -54,6 +54,11 @@ def has_keyword(text):
             or any(re.search(rf"\b{re.escape(k)}\b", t) for k in config.WORD_KEYWORDS))
 
 
+def is_onsite(text):
+    t = text.lower()
+    return any(k in t for k in config.ONSITE_WORDS)
+
+
 def is_contract(text):
     t = text.lower()
     return any(k in t for k in config.CONTRACT_WORDS)
@@ -136,7 +141,7 @@ def src_hn():
             text = clean(h.get("comment_text", ""), 3000)
             if kind == "freelancer" and not text.upper().startswith("SEEKING FREELANCER"):
                 continue
-            if kind == "hiring" and not (is_contract(text) and has_keyword(text)):
+            if kind == "hiring" and not ("remote" in text.lower() and has_keyword(text) and not is_onsite(text)):
                 continue
             out.append(item(f"Hacker News ({kind})", text[:120], text,
                             f"https://news.ycombinator.com/item?id={h['objectID']}", parse_date(h.get("created_at"))))
@@ -178,7 +183,7 @@ def src_remoteok():
     for j in get("https://remoteok.com/api").json()[1:]:
         pub = parse_date(j.get("epoch") or j.get("date"))
         blob = " ".join([j.get("position", ""), " ".join(j.get("tags", [])), clean(j.get("description", ""))])
-        if fresh(pub, JOB_BOARD_HOURS) and is_contract(blob) and has_keyword(blob):
+        if fresh(pub, JOB_BOARD_HOURS) and has_keyword(blob) and not is_onsite(blob):
             out.append(item("Remote OK", f"{j.get('position')} - {j.get('company')}",
                             j.get("description", ""), j.get("url"), pub))
     return out
@@ -193,7 +198,7 @@ def src_jobicy():
             jt = j.get("jobType")
             jt = " ".join(jt) if isinstance(jt, list) else str(jt or "")
             blob = " ".join([j.get("jobTitle", ""), jt, j.get("jobExcerpt", "")])
-            if fresh(pub, JOB_BOARD_HOURS) and is_contract(blob) and has_keyword(blob):
+            if fresh(pub, JOB_BOARD_HOURS) and has_keyword(blob) and not is_onsite(blob):
                 out.append(item("Jobicy", f"{j.get('jobTitle')} - {j.get('companyName')}",
                                 j.get("jobExcerpt", ""), j.get("url"), pub))
     return out
@@ -209,7 +214,7 @@ def src_wwr():
             desc = it.findtext("description") or ""
             pub = parse_date(it.findtext("pubDate"))
             blob = title + " " + clean(desc)
-            if fresh(pub, JOB_BOARD_HOURS) and is_contract(blob) and has_keyword(blob):
+            if fresh(pub, JOB_BOARD_HOURS) and has_keyword(blob) and not is_onsite(blob):
                 url = it.findtext("link") or ""
                 out.append(item("We Work Remotely", title, desc, url, pub))
     return out
