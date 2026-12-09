@@ -81,6 +81,6 @@ c2 = json.load(open(leads.CANDIDATES_FILE))
 srcs = sorted({c["source"] for c in c1})
 print("sources:", srcs)
 print("first run:", len(c1), "after second run:", len(c2))
-assert len(c1) == len(c2) == 7, (len(c1), len(c2))
-assert any(c["budget"] == "250-750 USD" for c in c1)
+assert len(c1) == len(c2) == 6, (len(c1), len(c2))
+assert "Freelancer.com" not in srcs  # source disabled
 print("OK")

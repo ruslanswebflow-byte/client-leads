@@ -312,7 +312,6 @@ def src_sam(state):
 SOURCES = {
     "Bluesky": src_bluesky,
     "Hacker News": src_hn,
-    "Freelancer.com": src_freelancer,
     "Remote OK": src_remoteok,
     "Jobicy": src_jobicy,
     "We Work Remotely": src_wwr,
