@@ -92,17 +92,27 @@
   "https://jobicy.com/jobs/154867-mid-market-account-executive-americas-west": 1796820984.475989,
   "https://weworkremotely.com/remote-jobs/tebra-ai-senior-forward-deployed-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": 1796820984.475989,
   "https://weworkremotely.com/remote-jobs/tailscale-product-growth-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": 1796820984.475989,
-  "https://remoteOK.com/remote-jobs/remote-account-manager-local-lead-generation-bad-marketing-1138775": 1796843779.6878
+  "https://remoteOK.com/remote-jobs/remote-account-manager-local-lead-generation-bad-marketing-1138775": 1796843779.6878,
+  "https://remoteOK.com/remote-jobs/remote-transformation-analyst-onit-1138790": 1796891351.201449,
+  "https://remoteOK.com/remote-jobs/remote-head-of-design-growth-owner-com-1138785": 1796891351.201449,
+  "https://jobicy.com/jobs/160208-website-growth-engineer": 1796891351.201449,
+  "https://jobicy.com/jobs/159895-paid-search-specialist-ppc-mexico": 1796891351.201449,
+  "https://jobicy.com/jobs/154915-freelance-seo-content-writer-spanish": 1796891351.201449,
+  "https://jobicy.com/jobs/154912-freelance-seo-content-writer-italian": 1796891351.201449,
+  "https://jobicy.com/jobs/154908-freelance-seo-content-writer-dutch": 1796891351.201449,
+  "https://weworkremotely.com/remote-jobs/connection-inc-media-buyer-ai-experience-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs": 1796891351.201449,
+  "https://ted.europa.eu/en/notice/-/detail/858171-2026": 1796891351.201449,
+  "https://ted.europa.eu/en/notice/-/detail/858756-2026": 1796891351.201449
  },
- "last_run": "2026-12-09T19:16:19.687800+00:00",
+ "last_run": "2026-12-10T08:29:11.201449+00:00",
  "health": {
-  "Bluesky": 3,
-  "Hacker News": 7,
+  "Bluesky": 1,
+  "Hacker News": 6,
   "Remote OK": 6,
-  "Jobicy": 5,
+  "Jobicy": 12,
   "We Work Remotely": 5,
   "Working Nomads": 0,
-  "TED (EU)": 13,
+  "TED (EU)": 14,
   "Contracts Finder (UK)": 0
  }
 }
