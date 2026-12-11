@@ -112,11 +112,19 @@
   "https://ted.europa.eu/en/notice/-/detail/861098-2026": 1796954085.063092,
   "https://ted.europa.eu/en/notice/-/detail/861569-2026": 1796954085.063092,
   "https://ted.europa.eu/en/notice/-/detail/862308-2026": 1796954085.063092,
-  "https://ted.europa.eu/en/notice/-/detail/863916-2026": 1796954085.063092
+  "https://ted.europa.eu/en/notice/-/detail/863916-2026": 1796954085.063092,
+  "https://bsky.app/profile/kampaignlab.bsky.social/post/3n4firjo7fs2s": 1797010721.370583,
+  "https://bsky.app/profile/bluemonkfish.bsky.social/post/3n4fgdwbs5k2w": 1797010721.370583,
+  "https://bsky.app/profile/techlensmedia.bsky.social/post/3n4f6kchyi22t": 1797010721.370583,
+  "https://bsky.app/profile/llmleads.bsky.social/post/3n4f5c7mca224": 1797010721.370583,
+  "https://bsky.app/profile/kazwan.bsky.social/post/3n4eipmijpy2s": 1797010721.370583,
+  "https://remoteOK.com/remote-jobs/remote-business-operations-admin-coordinator-d2b-1138848": 1797010721.370583,
+  "https://jobicy.com/jobs/168506-growth-manager-geo-aeo": 1797010721.370583,
+  "https://jobicy.com/jobs/168487-seo-ai-search-specialist": 1797010721.370583
  },
- "last_run": "2026-12-11T01:54:45.063092+00:00",
+ "last_run": "2026-12-11T17:38:41.370583+00:00",
  "health": {
-  "Bluesky": 3,
+  "Bluesky": 8,
   "Hacker News": 5,
   "Remote OK": 4,
   "Jobicy": 8,
