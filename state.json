@@ -126,17 +126,20 @@
   "https://remoteOK.com/remote-jobs/remote-content-marketer-pave-bank-1138869": 1797066653.514869,
   "https://jobicy.com/jobs/161285-head-of-mid-market-sales-americas": 1797066653.514869,
   "https://weworkremotely.com/remote-jobs/cortex-senior-product-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs": 1797066653.514869,
-  "https://weworkremotely.com/remote-jobs/onekey-mls-data-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": 1797066653.514869
+  "https://weworkremotely.com/remote-jobs/onekey-mls-data-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": 1797066653.514869,
+  "https://bsky.app/profile/creatingfutures.bsky.social/post/3n4ip56cx5s2e": 1797125104.219855,
+  "https://bsky.app/profile/southlakesseo.bsky.social/post/3n4hxl7js2k27": 1797125104.219855,
+  "https://remoteOK.com/remote-jobs/remote-advertising-content-intern-benzinga-1138882": 1797125104.219855
  },
- "last_run": "2026-12-12T09:10:53.514869+00:00",
+ "last_run": "2026-12-13T01:25:04.219855+00:00",
  "health": {
-  "Bluesky": 6,
+  "Bluesky": 2,
   "Hacker News": 5,
   "Remote OK": 3,
-  "Jobicy": 7,
-  "We Work Remotely": 5,
+  "Jobicy": 6,
+  "We Work Remotely": 4,
   "Working Nomads": 0,
-  "TED (EU)": 9,
+  "TED (EU)": 6,
   "Contracts Finder (UK)": 0
  }
 }
