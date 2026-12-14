@@ -143,15 +143,19 @@
   "https://ted.europa.eu/en/notice/-/detail/865430-2026": 1797226024.27969,
   "https://ted.europa.eu/en/notice/-/detail/866238-2026": 1797226024.27969,
   "https://ted.europa.eu/en/notice/-/detail/867248-2026": 1797226024.27969,
-  "https://ted.europa.eu/en/notice/-/detail/867803-2026": 1797226024.27969
+  "https://ted.europa.eu/en/notice/-/detail/867803-2026": 1797226024.27969,
+  "https://bsky.app/profile/aiviewscore.bsky.social/post/3n4mefxznsn2f": 1797289863.044418,
+  "https://news.ycombinator.com/item?id=50895401": 1797289863.044418,
+  "https://jobicy.com/jobs/161754-senior-php-wordpress-developer": 1797289863.044418,
+  "https://weworkremotely.com/remote-jobs/properexpression-senior-seo-strategist?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs": 1797289863.044418
  },
- "last_run": "2026-12-14T05:27:04.279690+00:00",
+ "last_run": "2026-12-14T23:11:03.044418+00:00",
  "health": {
-  "Bluesky": 1,
-  "Hacker News": 5,
-  "Remote OK": 3,
-  "Jobicy": 2,
-  "We Work Remotely": 2,
+  "Bluesky": 2,
+  "Hacker News": 6,
+  "Remote OK": 1,
+  "Jobicy": 1,
+  "We Work Remotely": 3,
   "Working Nomads": 0,
   "TED (EU)": 11,
   "Contracts Finder (UK)": 0
