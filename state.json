@@ -147,17 +147,26 @@
   "https://bsky.app/profile/aiviewscore.bsky.social/post/3n4mefxznsn2f": 1797289863.044418,
   "https://news.ycombinator.com/item?id=50895401": 1797289863.044418,
   "https://jobicy.com/jobs/161754-senior-php-wordpress-developer": 1797289863.044418,
-  "https://weworkremotely.com/remote-jobs/properexpression-senior-seo-strategist?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs": 1797289863.044418
+  "https://weworkremotely.com/remote-jobs/properexpression-senior-seo-strategist?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs": 1797289863.044418,
+  "https://bsky.app/profile/intentpond.bsky.social/post/3n4p6wyfsx22h": 1797353787.31927,
+  "https://bsky.app/profile/intentpond.bsky.social/post/3n4oyag2yye26": 1797353787.31927,
+  "https://bsky.app/profile/thedigitalmaze.bsky.social/post/3n4pidhsyde2o": 1797353787.31927,
+  "https://bsky.app/profile/ow-websolutions.de/post/3n4oyxeyij52x": 1797353787.31927,
+  "https://news.ycombinator.com/item?id=50899659": 1797353787.31927,
+  "https://weworkremotely.com/remote-jobs/kelo-ai-remote-high-ticket-sales-rep-sdr-to-closer-commission-only?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs": 1797353787.31927,
+  "https://ted.europa.eu/en/notice/-/detail/870364-2026": 1797353787.31927,
+  "https://ted.europa.eu/en/notice/-/detail/870530-2026": 1797353787.31927,
+  "https://ted.europa.eu/en/notice/-/detail/870551-2026": 1797353787.31927
  },
- "last_run": "2026-12-14T23:11:03.044418+00:00",
+ "last_run": "2026-12-15T16:56:27.319270+00:00",
  "health": {
-  "Bluesky": 2,
-  "Hacker News": 6,
+  "Bluesky": 4,
+  "Hacker News": 7,
   "Remote OK": 1,
-  "Jobicy": 1,
-  "We Work Remotely": 3,
+  "Jobicy": 0,
+  "We Work Remotely": 2,
   "Working Nomads": 0,
-  "TED (EU)": 11,
+  "TED (EU)": 10,
   "Contracts Finder (UK)": 0
  }
 }
