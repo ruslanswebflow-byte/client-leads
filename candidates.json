@@ -1,762 +1,6 @@
 [
  {
   "source": "Bluesky",
-  "title": "A small business website audit starts with three plain questions rather than a graphic refresh. totalventures.io/newsle",
-  "text": "A small business website audit starts with three plain questions rather than a graphic refresh. totalventures.io/newsletter",
-  "budget": "",
-  "url": "https://bsky.app/profile/totalventures.bsky.social/post/3n44re37vph2o",
-  "published": "2026-12-08T02:09:12.090000+00:00",
-  "first_seen": "2026-12-08T17:50:25.410944+00:00"
- },
- {
-  "source": "Bluesky",
-  "title": "codestaffhub.com/blog/questio...",
-  "text": "codestaffhub.com/blog/questio...",
-  "budget": "",
-  "url": "https://bsky.app/profile/codestaffhub.bsky.social/post/3n44dfcclxs2o",
-  "published": "2026-12-07T21:59:20.708000+00:00",
-  "first_seen": "2026-12-08T17:50:25.410944+00:00"
- },
- {
-  "source": "Hacker News (hiring)",
-  "title": "Intrinio | Senior Full Stack Engineer | Remote (US) | Full-Time or Contract | https://intrinio.com Intrinio delivers rea",
-  "text": "Intrinio | Senior Full Stack Engineer | Remote (US) | Full-Time or Contract | https://intrinio.com Intrinio delivers real-time and historical financial data on 40+ data feeds via APIs and WebSockets to fintechs, trading platforms, and analytics apps. We take messy exchange and market data and turn it into clean, developer-friendly infrastructure. Small team, real ownership: you'll help shape architecture, not just close tickets. You'll work across a variety of projects depending on what matters most, from our customer-facing web app and AI features to real-time data feeds, high-volume financial data APIs, and the AWS infrastructure underneath (ECS/Fargate, EC2 autoscaling, RDS, Lambda). Stack: Ruby, .NET Core, Python, Vue.js, Postgres, Redis, Snowflake, S3, GitHub Actions, CircleCI. We care more about moving comfortably across systems than deep expertise in one language. Apply: email [rcarpenter@Intrinio.com] with \"HN\" in the subject.",
-  "budget": "",
-  "url": "https://news.ycombinator.com/item?id=50761026",
-  "published": "2026-12-04T14:11:56+00:00",
-  "first_seen": "2026-12-08T17:50:25.410944+00:00"
- },
- {
-  "source": "Hacker News (hiring)",
-  "title": "Eureka DevSecOps | Founding Head of Growth Marketing | Vancouver, BC or REMOTE (Canada) | Contract → paid role as we fun",
-  "text": "Eureka DevSecOps | Founding Head of Growth Marketing | Vancouver, BC or REMOTE (Canada) | Contract → paid role as we fund | https://www.eurekadevsecops.com/about/founding-head-of-growt... Eureka is the AI AppSec engineer for dev teams. Finds the handful of vulnerabilities an attacker could actually chain together, writes the fix, opens the pull request. Built on OWASP ASVS and OWASP SPVS by a team that helped write parts of both. Founding role, foundation is built (positioning, website, growth plan, campaign playbooks, AI voice tools). You take it to market. Founders include a security veteran who co-authored OWASP SPVS, a product leader ex-Mastercard, and a COO ex-Deloitte/EY. Monthly reviews with a B2B security CMO advisor. Looking for 5–8 yrs B2B marketing, ideally SaaS, dev tools or security. 80–100 hrs/month, founding equity, bonus on new-accounts goal. Part-time seat available too. Skip the cover letter. Send these to marketing@eurekadevsecops.com: - Your resume or LinkedIn - A few lines on something you grew from scratch, and how - What you'd do in your first 30 days. A rough list is perfect - How you lead and mentor people, especially remotely",
-  "budget": "",
-  "url": "https://news.ycombinator.com/item?id=50758564",
-  "published": "2026-12-04T09:37:14+00:00",
-  "first_seen": "2026-12-08T17:50:25.410944+00:00"
- },
- {
-  "source": "Hacker News (hiring)",
-  "title": "Immersive Gamebox | Full Stack Developer – Growth | Contract, 3+ days/week | London (Southwark), in person preferred | R",
-  "text": "Immersive Gamebox | Full Stack Developer – Growth | Contract, 3+ days/week | London (Southwark), in person preferred | REMOTE (UK) considered | https://www.immersivegamebox.com Immersive Gamebox is a location-based entertainment company (35+ venues; partners including Netflix, Sony and Paramount). We need a contract full stack developer in Growth to ship work on our website, checkout, pricing and tracking. Stack: Astro front end, TypeScript back end, CI/CD, GitHub, Cloudflare and AWS. You own what you ship. We expect an AI-assisted workflow. You will own quality and safe releases: no breaking tracking, performance or SEO, with checks before and monitoring after every release. UK-based only, minimum 3 days a week, starting immediately, with potential to extend into an ongoing arrangement. Email kit.angelscott@immersivegamebox.com with your CV and answers to: Are you currently based in the UK? Are you available to start within two weeks? How many years of commercial full-stack experience do you have with TypeScript or JavaScript? What is your expected day rate in GBP? Can you work from our Southwark, London office at least one day a week? Please also include: a link to something live you built, plus the code if you can share it (GitHub repo or commits), and two sentences on what you personally did; a specific release on that project that went wrong or nearly did, what happened and what you changed; and which AI tools you use day to day, plus one thing you won't let them do with",
-  "budget": "",
-  "url": "https://news.ycombinator.com/item?id=50731465",
-  "published": "2026-12-02T16:33:13+00:00",
-  "first_seen": "2026-12-08T17:50:25.410944+00:00"
- },
- {
-  "source": "Hacker News (hiring)",
-  "title": "*Thinkwell Is Hiring: AI Engineers, Full-Stack Developers & Business Development Specialists | Remote (US)* Thinkwell (",
-  "text": "*Thinkwell Is Hiring: AI Engineers, Full-Stack Developers & Business Development Specialists | Remote (US)* Thinkwell ( https://thinkwell-ai.online ) is an early-stage AI consulting and IT services company working on Generative AI, LLMs, autonomous agents, intelligent automation, and custom software solutions. We're seeking mid-level and senior-level professionals for three positions: *1. AI Engineer:* Python, LLMs, Generative AI, AI agents, API integrations, and intelligent automation. *2. Full-Stack Developer:* JavaScript/TypeScript, React, Node.js or Python, databases, APIs, and web application development. *3. Business Development Specialist:* Client acquisition, market research, sales, partnerships, and business growth in AI and IT services. *Location:* Remote – United States only *Employment:* Full-time or part-time *Experience:* Mid-level or senior-level *Schedule:* Flexible, based on project requirements and availability. *Compensation:* Negotiable, based on skills, experience, responsibilities, and project scope. *Apply:* https://tally.so/r/EqQ524 Please include your resume, relevant experience, preferred position, and employment preference. Questions: terawhale@thinkwell-ai.online I'm part of the Thinkwell hiring team and will review applications and respond to candidates. Website: https://thinkwell-ai.online",
-  "budget": "",
-  "url": "https://news.ycombinator.com/item?id=50717205",
-  "published": "2026-12-01T16:39:41+00:00",
-  "first_seen": "2026-12-08T17:50:25.410944+00:00"
- },
- {
-  "source": "Freelancer.com",
-  "title": "Drone Services Showcase Website",
-  "text": "I'm seeking a skilled web developer to create a website dedicated to showcasing our drone services. The primary goal of this site is to display our past drone projects and videos in a detailed and engaging manner. Key Requirements: - Separate project pages with details for each job - Services to include: - Real estate photos and videos solar inspection roof inspection water intrusion inspection insurance private investigator lost pets - Construction and property inspections - Events, marketing, and promotional videos Ideal Skills and Experience: - Proficiency in website development - Experience in creating visually appealing project showcase pages - Knowledge of SEO and digital marketing to attract potential clients - Strong portfolio in similar projects Please provide examples of previous work. Looking forward to your bids!",
-  "budget": "250-750 USD",
-  "url": "https://www.freelancer.com/projects/css/Drone-Services-Showcase-Website",
-  "published": "2026-12-08T16:19:55+00:00",
-  "first_seen": "2026-12-08T17:50:25.410944+00:00"
- },
- {
-  "source": "Freelancer.com",
-  "title": "Portfolio WordPress Site for Digital Products - 08/12/2026 10:17 EST",
-  "text": "I'm seeking an experienced WordPress developer to create a portfolio site for selling digital products. Here's what I need: - A professional, visually appealing portfolio site tailored for showcasing and selling digital products - Integration of features enabling the sale of downloadable files - Strong emphasis on secure, high-performing, and user-friendly design Skills Needed: - WordPress Development - E-commerce Integration - Responsive Design - Plugin Integration - Performance Optimization Please share your relevant portfolio and experience in your proposal. Looking forward to creating an outstanding website together.",
-  "budget": "8-15 USD /hr",
-  "url": "https://www.freelancer.com/projects/graphic-design/Portfolio-WordPress-Site-for-Digital-40856640",
-  "published": "2026-12-08T15:28:17+00:00",
-  "first_seen": "2026-12-08T17:50:25.410944+00:00"
- },
- {
-  "source": "Freelancer.com",
-  "title": "Squarespace Redesign for More Leads",
-  "text": "I need my Squarespace website redesigned to generate more customer enquiries or sales. The refreshed site should look professional, be easy to navigate, and guide visitors toward taking action. Please focus on the key conversion areas: - A clear contact or quote request form that sends each request to my email - Online booking or appointment scheduling - Product or service pages with strong call-to-action buttons The finished website should provide a smooth visitor journey and make it simple for potential customers to contact me, book, or enquire. The current website design is good but our propositions and services have become more structured since inception. We want to build on our work and abilities and create clear sections that connect with our clients thinking. We will be providing a full brief, access to brand elements, data and case studies to guide the build",
-  "budget": "250-750 GBP",
-  "url": "https://www.freelancer.com/projects/web-design/Squarespace-Redesign-for-More-Leads",
-  "published": "2026-12-08T14:14:26+00:00",
-  "first_seen": "2026-12-08T17:50:25.410944+00:00"
- },
- {
-  "source": "Freelancer.com",
-  "title": "E-Commerce Website Launch, SEO expert & Marketing Guru - 08/12/2026 09:12 EST",
-  "text": "We have created a Weight Loss, Wellness and Longevity E-Commerce Website FitByShot.com. We are now looking for a company or companies to run and assist with the successful launch and marketing to drive potential customers to our Website and across all areas of online visibility for customers to purchase our solutions. Our ideal candidate company should be willing and able to present their core strengths and experience in what has been done in the past and how you would be successful in taking on the online success of our online launch and achieving our unfair share of the business. We are interested in your detailed and specific strategy for the FitByShot website visibility with an initial launch campaign and getting as many candidates as possible to view our website, purchase and try our product. We have a unique product in that everything we deliver is available in convienant to use multi-use auto inject pens. To be considered please detail your plan to ensure our success and then once launched what your plan would be for ongoing success and continuing to be relevant online. The benefit to any candidate we engage with will be that we are starting from ground zero so how your complete program works will be very easy to measure because we are starting from zero. Success will be exciting to measure and we are very willing to share in the successful launch with a payment program which has revenue share. Please submit a detailed program from start to ongoing growth to be conside",
-  "budget": "250-750 USD",
-  "url": "https://www.freelancer.com/projects/content-marketing/Commerce-Website-Launch-SEO-expert-40856552",
-  "published": "2026-12-08T14:12:10+00:00",
-  "first_seen": "2026-12-08T17:50:25.410944+00:00"
- },
- {
-  "source": "Freelancer.com",
-  "title": "Pembuatan Website Portofolio Modern",
-  "text": "Saya ingin membuat website pribadi, blog, atau portofolio yang modern, responsif, dan mudah digunakan. Website perlu menampilkan profil, karya atau proyek, serta informasi kontak dengan tampilan profesional. Saya terbuka untuk menggunakan teknologi pengembangan web yang sesuai, dengan hasil akhir yang siap dipublikasikan dan dapat diakses dengan baik di desktop maupun perangkat mobile.",
-  "budget": "15-25 USD /hr",
-  "url": "https://www.freelancer.com/projects/web-design/Pembuatan-Website-Portofolio-Modern",
-  "published": "2026-12-08T11:00:03+00:00",
-  "first_seen": "2026-12-08T17:50:25.410944+00:00"
- },
- {
-  "source": "Freelancer.com",
-  "title": "WordPress Image and Link Cleanup",
-  "text": "I need 130 images used across our WordPress blog posts resized to dimensions I will share with the selected freelancer. The images must remain sharp, visually clean, and optimized for fast web loading. I also need the links on banners, images, and one text link reviewed and corrected using a list or spreadsheet I will provide. Please ensure each link points to the correct destination and flag anything broken or unclear rather than making assumptions. Deliverables: - 130 resized, web-optimized images - Corrected banner, image, and text links in WordPress - A short report showing every link updated in a before → after format Please include your price, estimated delivery time, examples of similar image optimization or WordPress link cleanup work, and your WordPress experience. Generic proposals that do not address these tasks will not be considered.",
-  "budget": "15-25 USD /hr",
-  "url": "https://www.freelancer.com/projects/web-design/WordPress-Image-Link-Cleanup",
-  "published": "2026-12-08T15:23:57+00:00",
-  "first_seen": "2026-12-08T17:50:25.410944+00:00"
- },
- {
-  "source": "Freelancer.com",
-  "title": "Build Two Websites With Zoho Integration - Freelance Developer – WordPress to Rust (or Equivalent) Migration and Webhook Integration",
-  "text": "UK-based organisation seeks a freelance developer to move two live WordPress websites to Rust or equivalent, self-hosted on infrastructure we control. The work • Build our two finished HTML designs on the new platform • Migrate all WordPress content, keeping URLs and SEO • Rebuild our webhook system so every integration works as it does today, including the Zoho integration that supplies page data, attachments and some forms • Set up self-hosting with backups and monitoring, plus a simple way for staff to edit content • Test on staging, launch with no downtime, and hand over documentation All code lives in our GitHub repository. You'll need • Production experience in Rust or equivalent • Webhook and API development • Experience migrating sites off WordPress • Linux, Docker and self-hosting • Git and GitHub Nice to have: Zoho, a self-hosted headless CMS, WCAG 2.2 AA, CI/CD. To apply Both websites must be live by 14 Dec 2026. Apply as soon as possible with examples of your work, your proposed stack, your day rate or fixed price, and confirmation that you can deliver by that date.",
-  "budget": "3000-5000 GBP",
-  "url": "https://www.freelancer.com/projects/api-integration/Build-Two-Websites-With-Zoho",
-  "published": "2026-12-08T14:34:45+00:00",
-  "first_seen": "2026-12-08T17:50:25.410944+00:00"
- },
- {
-  "source": "Freelancer.com",
-  "title": "Rebuild Shopify Store",
-  "text": "We are planning to launch a new e-commerce business targeting the US consumer market. The initial version of this project was built using AI-assisted development, but it does not meet our expectations in terms of functionality, quality, and reliability. Therefore, we have decided to rebuild the project from scratch. We are looking for an experienced Shopify developer to build a modern, professional, reliable, and scalable e-commerce website that supports online purchases and recurring subscriptions. Please include the following information in your proposal: - A brief professional introduction. - Relevant technical skills and Shopify development experience. - A portfolio of similar completed projects. - Your understanding of the project requirements. - Your proposed technical approach to rebuilding the website from scratch. - Your estimated project cost and development timeline. - Your availability for ongoing maintenance and technical support. We are looking for a qualified and reliable developer who demonstrates: - Strong technical expertise in Shopify and e-commerce development. - Attention to detail and the ability to understand business requirements. - Clean, maintainable, and scalable development practices. - Strong problem-solving skills. - Clear and professional communication. - Commitment to delivering high-quality work. We are interested in establishing a long-term professional relationship with a reliable developer who can support the continued growth and developmen",
-  "budget": "25-50 USD /hr",
-  "url": "https://www.freelancer.com/projects/shopify-development/Rebuild-Shopify-Store",
-  "published": "2026-12-08T19:11:19+00:00",
-  "first_seen": "2026-12-08T19:21:30.244620+00:00"
- },
- {
-  "source": "Freelancer.com",
-  "title": "Professional Website Redesign with SEO",
-  "text": "I need my Canva-based professional website redone to increase client enquiries. I want to keep the current text and images, but I need a fresh design and SEO to improve search visibility. Key Requirements: - Redesign the website for better client engagement - Maintain existing text and images - Implement SEO strategies to boost search rankings - Ensure site is user-friendly and professional Ideal Skills and Experience: - Proven web design expertise - SEO knowledge and experience - Familiarity with Canva and its limitations - Strong portfolio showcasing similar projects Looking forward to your bids!",
-  "budget": "750-1500 USD",
-  "url": "https://www.freelancer.com/projects/web-design/Professional-Website-Redesign-with-SEO",
-  "published": "2026-12-08T18:49:45+00:00",
-  "first_seen": "2026-12-08T19:21:30.244620+00:00"
- },
- {
-  "source": "Freelancer.com",
-  "title": "Optimize Business Website Engagement",
-  "text": "I need my existing business website updated to improve engagement, visitor flow, functionality, and search visibility. The main goal is to encourage visitors to contact me or request a quote. Please improve the homepage wording and calls to action, refresh service pages with stronger search engine text, and update photos, layout, and mobile usability. The finished website should feel clear, professional, easy to navigate, and optimized to turn more visitors into enquiries. https://poolsandparadise.net/",
-  "budget": "250-750 USD",
-  "url": "https://www.freelancer.com/projects/web-design/Optimize-Business-Website-Engagement",
-  "published": "2026-12-08T18:00:26+00:00",
-  "first_seen": "2026-12-08T19:21:30.244620+00:00"
- },
- {
-  "source": "Freelancer.com",
-  "title": "Local Mechanical Engineer Needed for HVAC Redesign in DFW Area",
-  "text": "I’m looking for a skilled mechanical engineer based in the DFW area to redesign my HVAC system while keeping the existing units. The work includes assessing the current system, redesigning ductwork and unit placement, and ensuring compliance with local regulations. A physical inspection is required to ensure precision.",
-  "budget": "250-750 USD",
-  "url": "https://www.freelancer.com/projects/hvac/HVAC-Systems-Upgrade",
-  "published": "2026-12-08T18:50:23+00:00",
-  "first_seen": "2026-12-08T19:21:30.244620+00:00"
- },
- {
-  "source": "Freelancer.com",
-  "title": "Build a Turnkey Shopify Fashion Store",
-  "text": "I need a fully functional Shopify e-commerce store launched within 7 to 10 days to support a retail brand with online sales and marketing. The scope covers a complete turnkey setup, including: - Theme design and brand styling - Product listings with sizes, colours and stock - Payments, shipping and tax settings - Domain transfers and payment gateway integration - Extensive on-site SEO I have a website template in mind and can forward it for review. The finished store should be polished, user-friendly, mobile responsive, and ready to sell. Please provide examples of successful Shopify SEO work, along with a portfolio of fashion or retail stores you have built. Experience with marketing and social media support, or access to a team that can assist with these areas, will be highly regarded. I am also planning to launch several stores, so there is potential for ongoing work with the right team.",
-  "budget": "750-1500 AUD",
-  "url": "https://www.freelancer.com/projects/shopify-site/Build-Turnkey-Shopify-Fashion-Store",
-  "published": "2026-12-08T02:18:25+00:00",
-  "first_seen": "2026-12-08T19:21:30.244620+00:00"
- },
- {
-  "source": "Freelancer.com",
-  "title": "Wanted: SEO, AI Search, Google Ads & OTA Specialist",
-  "text": "Wanted: SEO, AI Search, Google Ads & OTA Specialist (Tourism, Dubrovnik) We offer private boat tours from Dubrovnik, Croatia. Our goal is more bookings in the 2027 season, both direct and through booking platforms, including more guests from ChatGPT and similar AI tools. The job includes: SEO audit and optimisation (WordPress) AI search optimisation (GEO/AEO) Google Ads campaigns Managing and optimising our listings on Viator, GetYourGuide, Boatbookings and similar platforms (content, photos, pricing, availability, ranking, reviews) Tracking of bookings, enquiries and traffic sources Improving the booking process Google Business Profile and a content plan Monthly reporting You may apply for the whole job or only for the part you are special in. Please include in your application: 2–3 examples with measurable results, ideally in tourism What you would do first Your price for the initial review and for monthly work When you can start",
-  "budget": "250-750 EUR",
-  "url": "https://www.freelancer.com/projects/google-ads/Wanted-SEO-Search-Google-Ads",
-  "published": "2026-12-07T23:20:55+00:00",
-  "first_seen": "2026-12-08T19:21:30.244620+00:00"
- },
- {
-  "source": "Freelancer.com",
-  "title": "Nationwide Machine Control SEO Growth",
-  "text": "I need to improve my website’s Google rankings nationwide across the United States, with the goal of reaching the top 10 search results for machine control models and related GPS grading services. My main priority is attracting construction contractors and grading companies that need machine-control GPS models for grading and excavation. The SEO strategy should target relevant searches around machine control grading models, GPS grading models, excavation models, and compatible solutions for Leica, Trimble, Topcon, and Carlson equipment. I want to outperform competing websites including sawtoothls.com, quantumlanddesign.com, DirtPrep.com, ab-civil.com, gps.3ddirt.com, and affordablesitemodel.com. Please review my current website and competitors, identify high-value nationwide keyword opportunities, improve on-page SEO, recommend or implement content that supports ranking growth, and build a clear strategy for earning stronger organic visibility. The work should follow current Google SEO best practices and focus on sustainable rankings rather than short-term tactics. My website is truegrademodels.com",
-  "budget": "250-750 USD",
-  "url": "https://www.freelancer.com/projects/keyword-research/Nationwide-Machine-Control-SEO-Growth",
-  "published": "2026-12-07T22:08:56+00:00",
-  "first_seen": "2026-12-08T19:21:30.244620+00:00"
- },
- {
-  "source": "Freelancer.com",
-  "title": "Website Redesign with Product Addition",
-  "text": "I'm seeking an experienced web developer to build a new website using much of the existing content from my current site, with some additional content. Key Requirements: - Retain most of the current pages and content, but give it a fresh look and add product information. - Additional content will be provided by me, including product photos and descriptions. - Ideally, you should have strong skills in web design, content integration, and experience with e-commerce platforms. Ideal Skills & Experience: - Proven track record in website redesign and development. - Familiarity with SEO best practices. - Strong attention to detail and ability to work with provided content. -The website is to be done in Odoo",
-  "budget": "250-750 USD",
-  "url": "https://www.freelancer.com/projects/content-management-system/Website-Redesign-with-Product-Addition",
-  "published": "2026-12-07T20:42:04+00:00",
-  "first_seen": "2026-12-08T19:21:30.244620+00:00"
- },
- {
-  "source": "Freelancer.com",
-  "title": "External Penetration Test (Web Application & APIs)",
-  "text": "Scope of Work & Test Coverage: We are looking for an external penetration test covering both our web-facing application and APIs, tested thoroughly against the OWASP Top 10 vulnerabilities. Mandatory Qualifications & Report Requirements: 1.Certified Professionals: The penetration testing must be conducted exclusively by qualified security professionals holding recognized industry certifications (e.g., OSCP, CEH, GPEN, or CISSP). Proof of certification will be required. 2.Official Company Endorsement: The final penetration test report must be formally issued, signed, and endorsed by a legitimate, registered technical or cybersecurity company (with verifiable company letterhead/credentials). Deliverables, Timeline & Budget: 1.Deliverable: A comprehensive, latest penetration test report detailing identified vulnerabilities, risk ratings, and remediation recommendations upon completion at the end of 2026. 2. Delivery Window: Within 5 business days Budget: $940",
-  "budget": "750-1500 USD",
-  "url": "https://www.freelancer.com/projects/penetration-testing/External-Penetration-Test-Web",
-  "published": "2026-12-08T12:33:50+00:00",
-  "first_seen": "2026-12-08T19:21:30.244620+00:00"
- },
- {
-  "source": "Freelancer.com",
-  "title": "Shopify E-commerce Store Setup for Ladies Fashion Boutique",
-  "text": "We are a ladies fashion boutique with a physical store in Melbourne, Australia, and we need a fully functional e-commerce website built on Shopify. The scope includes theme setup, product listings, and payment integration, with the store launched within 7 to 10 days. We would prefer a freelancer based in Melbourne so we can meet in person if required. The ideal freelancer has hands-on experience building Shopify stores, including theme customisation, product catalogue setup, and payment gateway integration, and a portfolio of fashion or retail stores.",
-  "budget": "500-1000 AUD",
-  "url": "https://www.freelancer.com/projects/ecommerce/Shopify-commerce-Store-Setup-for",
-  "published": "2026-12-08T01:29:40+00:00",
-  "first_seen": "2026-12-08T19:21:30.244620+00:00"
- },
- {
-  "source": "Jobicy",
-  "title": "SEO & Analytics Strategist - Fueled",
-  "text": "Location: Remote — United States (Open to applicants located anywhere in the United States.) Fueled is a leading digital strategy, design, and engineering agency. We are a 300+ person team that has designed and built hundreds of digital products and experiences for brands like Google, Apple, The New York Times, ESPN, Victoria’s Secret, MGM Resorts,…",
-  "budget": "",
-  "url": "https://jobicy.com/jobs/152488-seo-analytics-strategist",
-  "published": "2026-12-06T03:10:20+00:00",
-  "first_seen": "2026-12-08T19:21:30.244620+00:00"
- },
- {
-  "source": "Hacker News (hiring)",
-  "title": "Acquill | Accounting Product Specialist (CPA); engineers, designers, marketers | REMOTE (Canada, US, UK, Australia, New",
-  "text": "Acquill | Accounting Product Specialist (CPA); engineers, designers, marketers | REMOTE (Canada, US, UK, Australia, New Zealand) | Full-time | https://acquill.com/careers Acquill is an AI agent for accounting firms. It runs on the accountant's own Windows PC and works in the programs they already use: Excel, QuickBooks Online, Sage, tax software such as TaxCycle, and any website. It reconciles, prepares and drafts, with every figure sourced. Small, early team, built in Toronto. Accounting Product Specialist (CPA), US$85k-$120k: teach the agent to do bookkeeping, close and year-end work to a reviewer's standard. You'll write the procedures and checklists it follows, review its output on test files and build realistic test companies. CPA, CA or ACCA, with 4+ years in practice or industry. Apply: https://acquill.com/careers/accounting-product-specialist-cp... We're also hiring engineers (full-stack, AI agent, Windows desktop automation, Electron, accounting-API integrations, ML evaluation, DevOps, security, QA), designers and marketers. Every role lists its pay range: https://acquill.com/careers",
-  "budget": "",
-  "url": "https://news.ycombinator.com/item?id=50808083",
-  "published": "2026-12-08T13:37:11+00:00",
-  "first_seen": "2026-12-08T19:25:05.768158+00:00"
- },
- {
-  "source": "Hacker News (hiring)",
-  "title": "Fortech Engineering | Full-Stack Software Developer | Waterloo, ON | REMOTE (Canada) | Full-time | $100K–$120K CAD base",
-  "text": "Fortech Engineering | Full-Stack Software Developer | Waterloo, ON | REMOTE (Canada) | Full-time | $100K–$120K CAD base + 10–20% performance pay Fortech is an engineering firm in Waterloo, Ontario. We design the systems that make buildings work: HVAC, plumbing, electrical, lighting and more. The result still depends too much on the experience of the engineer leading the project. We are building software that captures how good engineers think, so the outcome no longer depends on one person. Working pieces already exist. The next step is to turn them into a platform that engineers and designers rely on every day. You will build high-performance user interfaces for complex engineering data, automation tools for engineering workflows, and integrations between engineering applications and internal systems. You will work with our Lead Software Engineer, our founder and practicing engineers, and own tools from investigation through implementation, validation and delivery. Validation is part of the work: you need to understand what a result means, how it could be wrong and what evidence would make it trustworthy. What we screen for: - Strong programming fundamentals in Python and TypeScript. - Fast, polished React interfaces that present large amounts of data clearly. - Full-stack delivery across back-end services, databases and the user interface. - Intellectual honesty. You question what does not make sense and raise problems early. Nice to have: performance tuning for data-heavy w",
-  "budget": "",
-  "url": "https://news.ycombinator.com/item?id=50756603",
-  "published": "2026-12-04T04:53:00+00:00",
-  "first_seen": "2026-12-08T19:25:05.768158+00:00"
- },
- {
-  "source": "Hacker News (hiring)",
-  "title": "Marker Learning | Senior Full-Stack Engineer (Frontend-Leaning) | Full-time | Remote, US only | $180k–$220k | https://ww",
-  "text": "Marker Learning | Senior Full-Stack Engineer (Frontend-Leaning) | Full-time | Remote, US only | $180k–$220k | https://www.markerlearning.com We’re building the Marker Method, a digital assessment platform that helps clinicians understand how students learn. It brings together interactive assessments, automated scoring, and tools for interpreting results. Our norming study is underway, and we’re building toward launch. We’re looking for a frontend-leaning full-stack engineer to join our small engineering team. You’ll build student-facing assessment experiences and clinician tools, with ownership across the frontend and the systems behind it. Strong TypeScript, React, and Next.js experience is especially relevant. We care about product judgment, thoughtful UI, and the ability to take an ambiguous problem through to working software. You should be comfortable working independently, making sensible technical decisions, and writing code every day. If you enjoy getting the details right on software that students and clinicians actually use, we’d love to talk. Apply: [careers@markerlearning.com] with your personal portfolio website and a little about something you’ve built.",
-  "budget": "",
-  "url": "https://news.ycombinator.com/item?id=50735998",
-  "published": "2026-12-02T20:53:48+00:00",
-  "first_seen": "2026-12-08T19:25:05.768158+00:00"
- },
- {
-  "source": "Hacker News (hiring)",
-  "title": "TrueBiz (YC S22) | Senior Applied Scientist | $180k–$210k + equity | Remote (US/Canada) | Full-time We're a lean team bu",
-  "text": "TrueBiz (YC S22) | Senior Applied Scientist | $180k–$210k + equity | Remote (US/Canada) | Full-time We're a lean team building AI-powered merchant risk intelligence used by some of the largest companies in payments. We analyze millions of businesses to determine if they're legitimate, what they do, and who they're connected to. We're hiring our first dedicated Applied Scientist to own our production ML models end-to-end: training, evaluation, deployment, and monitoring. Interesting problems include entity resolution across messy web data, classifying businesses from multilingual websites, detecting fraudulent content, and optimizing LLM pipelines for accuracy, latency, and cost. You'll work with millions of real-world business records and customer outcome data, with the autonomy to ship models directly into production. We're looking for someone who has personally shipped ML models, cares deeply about rigorous evaluation, and enjoys getting their hands dirty with data and production code. Apply: https://www.ycombinator.com/companies/truebiz/jobs/5bRPy5C-s...",
-  "budget": "",
-  "url": "https://news.ycombinator.com/item?id=50717876",
-  "published": "2026-12-01T17:23:38+00:00",
-  "first_seen": "2026-12-08T19:25:05.768158+00:00"
- },
- {
-  "source": "Remote OK",
-  "title": "Junior Analytics Specialist - Spiralyze",
-  "text": "You are a detective investigating client web analytics data to shape our understanding of what is happening on their website.Â Â Â This is a great opportunity for someone early in their analytics career whoâs eager to learn, dependable, and comfortable working with data and tools across the funnel. Key Responsibilities Data Analysis . Study client website data and create reports using Google Sheets, Analytics software (e.g., Google Analytics 4), CRM Tools (Hubspot, Marketo, Salesforce, etc.), etc. Data Issue Analysis . Detect data anomalies and find root causes. Requirements Gathering . Communicate with project managers to adjust key reports tailored to specific client needs Organization . Maintain a database of reports to ensure up-to-date documentation Opportunity Spotting . Use data analysis to find the best opportunities on the client page for A/B testing Skills, Knowledge and Expertise Google Sheets. Strong working knowledge. English Communication. Fluent in spoken and written English. Learning. Quick learner who can adapt to a wide range of client tools. Data Literacy. Strong understanding of how data works and high attention to detail. Nice to Have Analytics & CRM Tools. Familiarity with GA4 and CRM tools such as HubSpot, Marketo, or Salesforce is a plus. Experience. Around 1 year of experience in analytics is a plus. What You'll Get Clear promotion opportunities. We invest heavily in training and promote almost exclusively from within. Most leaders at Spiralyze star",
-  "budget": "",
-  "url": "https://remoteOK.com/remote-jobs/remote-junior-analytics-specialist-spiralyze-1138711",
-  "published": "2026-12-07T09:40:05+00:00",
-  "first_seen": "2026-12-08T19:25:05.768158+00:00"
- },
- {
-  "source": "Remote OK",
-  "title": "Junior Talent Recruiter - Spiralyze",
-  "text": "Spiralyze is a data-driven A/B testing company headquartered in the United States with clients from major brands such as Pepsi, Netflix, General Electric, Abbott, American Express, Dream Host, TechSmith, VWO, and many more. We use design and optimization to help our clients generate more revenue from their website traffic. We are looking for an awesome Associate Recruiter to help us attract, identify, and hire great talent.Â Â Key Responsibilities Your key responsibilities will be: Sourcing. Source and attract candidates through various channels, including job boards, social media, and networking events. Â Screening. Screen resumes and applications to identify qualified candidates. Interviewing : Conduct interviews to assess candidates' qualifications, experience, and cultural fit. Advertising. Assist in creating and posting job advertisements. Database Management and Analysis. Maintain candidate databases and track recruitment metrics. Candidate Experience. Provide a positive candidate experience throughout the hiring process. Collaboration. Collaborate with HR and hiring managers to understand staffing needs and job requirements. Talent Scouting. Scout talent on various hiring platforms such as Indeed, UpWork, Behance, and LinkedIn. Trend Monitoring. Stay updated on industry trends, market conditions, and best practices in recruitment and talent acquisition. ATS Utilization. Utilize an applicant tracking system (ATS) to streamline processes and maintain accurate candidate r",
-  "budget": "",
-  "url": "https://remoteOK.com/remote-jobs/remote-junior-talent-recruiter-spiralyze-1138709",
-  "published": "2026-12-07T09:00:05+00:00",
-  "first_seen": "2026-12-08T19:25:05.768158+00:00"
- },
- {
-  "source": "Remote OK",
-  "title": "Senior Consultant - Enterprise Consulting - Informa Group Plc.",
-  "text": "Company Description Do you want to develop your career and make an impact in the fast-growth, fast-moving B2B technology space? At Informa TechTarget, youâll collaborate and grow alongside some of the industryâs most respected experts. Youâll work with leading brands and be exposed to world-shaping innovations. Youâll apply your energy and intellect to helping clients be faster to market and faster to revenue. Weâre a vibrant community of world-class practitioners â over 2000 colleagues strong â with offices in 19 locations around the world. Weâre traded on Nasdaq and also part of Informa PLC, a global leader in business-to-business events, digital services, and academic research in the FTSE 100. About Informa TechTarget Informa TechTarget (Nasdaq: TTGT) informs, influences and connects the worldâs technology buyers and sellers, to accelerate growth from R&D to ROI. With an unparalleled reach of over 220 highly targeted technology-specific websites and more than 50 million permissioned first-party audience members, Informa TechTarget has a unique understanding of and insight into technology markets. Underpinned by those audiences and their data, we offer expert-led, data-driven, and digitally enabled services that deliver significant impact and measurable outcomes to our clients. We provide our customers with: Trusted information that shapes the industry and informs investment Intelligence and advice that guides and influences strategy Advertising that grows",
-  "budget": "",
-  "url": "https://remoteOK.com/remote-jobs/remote-senior-consultant-enterprise-consulting-informa-group-plc-1138699",
-  "published": "2026-12-07T05:40:06+00:00",
-  "first_seen": "2026-12-08T19:25:05.768158+00:00"
- },
- {
-  "source": "Remote OK",
-  "title": "Specialist, Customer Experience - Zocdoc",
-  "text": "Our Mission You call. You wait. You call again. In every other part of your life, you book in seconds. In healthcare, youâre blocked.Â Â Weâre here to give power to the patient.Â For nearly 20 years, weâve built the leading healthcare marketplace - helping tens of millions of people find and book the care they need. Now, weâre going further: building our infrastructure beyond Zocdocâs marketplace to power access to care wherever patients search, from provider websites and insurance directories to search engines, AI platforms, and more. Healthcare still lacks something every other major consumer industry takes for granted: a seamless way to go from seeking to getting . We donât want to own the front door to care; there isn't one. We want to make sure all of those doors open when patients are knocking. Fixing healthcare starts with fixing access to it. And we're still just getting started. Â Your Impact on our mission: As a Specialist, Customer Experience at Zocdoc, you will embody our core values in all interactions, working diligently to deliver exceptional customer service to our provider accounts. Youâll be evaluated on your ability to upsell features and offer tailored solutions to our customers. You will play a vital role in fostering authentic connections, inspiring engagement, and ensuring that healthcare providers can easily access the benefits of Zocdoc's platform through calls, emails, and chat. Youâll enjoy this role if you areâ¦ Super-positive and ",
-  "budget": "",
-  "url": "https://remoteOK.com/remote-jobs/remote-specialist-customer-experience-zocdoc-1138687",
-  "published": "2026-12-07T01:40:10+00:00",
-  "first_seen": "2026-12-08T19:25:05.768158+00:00"
- },
- {
-  "source": "Jobicy",
-  "title": "AI Native Website Developer & Designer - Foundry for Good",
-  "text": "Be Part of a Mission-Driven Team At Foundry for Good, we don’t just build businesses—we build businesses that do good. Across our family of brands, we support nonprofits, trade associations, and mission-driven organizations with innovative software, impactful marketing strategies, and tools that empower positive change. Here’s why you’ll love working with us: Stability & Growth:…",
-  "budget": "",
-  "url": "https://jobicy.com/jobs/168069-ai-native-website-developer-designer",
-  "published": "2026-12-08T12:18:57+00:00",
-  "first_seen": "2026-12-08T19:25:05.768158+00:00"
- },
- {
-  "source": "Jobicy",
-  "title": "Web Developer - Canonical",
-  "text": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders…",
-  "budget": "",
-  "url": "https://jobicy.com/jobs/159606-web-developer",
-  "published": "2026-12-08T03:07:08+00:00",
-  "first_seen": "2026-12-08T19:25:05.768158+00:00"
- },
- {
-  "source": "Jobicy",
-  "title": "Website Onboarding Specialist - Thailand - Cloudbeds",
-  "text": "What Makes Cloudbeds Unique At Cloudbeds, we're not just building software, we're transforming hospitality. Our platform powers hotels across 150 countries, processing billions in bookings annually. From boutique properties to large hotel groups, we help hoteliers transform operations and uplevel their commercial strategy through a unified platform that integrates with hundreds of partners. And we…",
-  "budget": "",
-  "url": "https://jobicy.com/jobs/159179-website-onboarding-specialist-thailand",
-  "published": "2026-12-06T03:13:06+00:00",
-  "first_seen": "2026-12-08T19:25:05.768158+00:00"
- },
- {
-  "source": "Jobicy",
-  "title": "Developer Relations Engineer - UK - Storyblok",
-  "text": "Storyblok is a headless CMS that enables marketers and developers to create with joy and publish with confidence. It empowers you to deliver structured and consistent content everywhere: Websites, Apps, AI search, and beyond. Legendary brands like Virgin Media O2, Oatly, and TomTom use Storyblok to make a bigger, faster market impact. WHAT'S IN IT…",
-  "budget": "",
-  "url": "https://jobicy.com/jobs/168041-developer-relations-engineer-uk",
-  "published": "2026-12-08T10:47:57+00:00",
-  "first_seen": "2026-12-08T19:25:05.768158+00:00"
- },
- {
-  "source": "Jobicy",
-  "title": "Senior SEO & GEO Strategist (Subject Matter Expert) - Foundry for Good",
-  "text": "Be Part of a Mission-Driven Team At Foundry for Good, we don’t just build businesses—we build businesses that do good. Across our family of brands, we support nonprofits, trade associations, and mission-driven organizations with innovative software, impactful marketing strategies, and tools that empower positive change. Here’s why you’ll love working with us: Stability & Growth:…",
-  "budget": "",
-  "url": "https://jobicy.com/jobs/168067-senior-seo-geo-strategist-subject-matter-expert",
-  "published": "2026-12-08T12:18:53+00:00",
-  "first_seen": "2026-12-08T19:25:05.768158+00:00"
- },
- {
-  "source": "Jobicy",
-  "title": "Account Executive - North Eastern USA - Storyblok",
-  "text": "Storyblok is a headless CMS that enables marketers and developers to create with joy and publish with confidence. It empowers you to deliver structured and consistent content everywhere: Websites, Apps, AI search, and beyond. Legendary brands like Virgin Media O2, Oatly, and TomTom use Storyblok to make a bigger, faster market impact. WHAT'S IN IT…",
-  "budget": "",
-  "url": "https://jobicy.com/jobs/168035-account-executive-north-eastern-usa",
-  "published": "2026-12-08T10:47:14+00:00",
-  "first_seen": "2026-12-08T19:25:05.768158+00:00"
- },
- {
-  "source": "We Work Remotely",
-  "title": "Reddit: Senior Frontend Software Engineer, Consumer Engineering",
-  "text": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com . The Reddit Consumer Engineering organization builds and scales the products that Redditors use directly to discover content, participate in communities, and connect with others. Sitting at the intersection of large-scale distributed systems and core user journeys, Product Frontend Engineers in Consumer Engineering partner directly with Product Managers, Designers, Data Scientists, ML Engineers, and Frontend Engineers to build, experiment with, and scale features that power how hundreds of millions of users discover, join, navigate, and engage with Reddit. This centralized role hires across several high-impact consumer teams, including: Core Product & Feeds: Home Experience, Recommendations & Content Discovery, Contribution Community & Presence: Reddit Pro, Youth Experience & Teen Safety, Creator Tools Growth & Engagement: Authentication, Notifications, Social Sharing, SEO, Onboarding. Monetization & Conversion: Paid User Acquisition, Conversion Funnel Optimization Identity & Security: Account ",
-  "budget": "",
-  "url": "https://weworkremotely.com/remote-jobs/reddit-senior-frontend-software-engineer-consumer-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-  "published": "2026-12-07T06:03:41+00:00",
-  "first_seen": "2026-12-08T19:25:05.768158+00:00"
- },
- {
-  "source": "We Work Remotely",
-  "title": "Socket: Manager, Sales Development",
-  "text": "Headquarters: United States About Us Socket helps devs and security teams ship faster by cutting out security busywork. Thousands of orgs use Socket to safely find, audit, and manage open source code. Our customers - from Anthropic to xAI, and Figma to Vercel - love Socket (just check out their tweets to see for yourself!) Founded by Feross Aboukhadijeh , a long-time open source maintainer with software downloaded over a billion times a month, Socket has raised $ 125M in funding from top angels, operators, and security leaders. The role You will lead Socket's SDR team and own how it prospects, books meetings and converts pipeline. This is a hands-on role. You coach reps on calls and messaging, and you run the team's systems yourself. HubSpot is the system of record for everything the team does, so we need someone who is fluent in it and can build and fix things without waiting on Sales Ops. What you'll do Lead and coach the team Hire, onboard, coach and develop SDRs, including defined paths to AE Run weekly 1:1s, call reviews and pipeline reviews using call recordings and HubSpot activity data Set and hold the team to activity, connect, meeting-set and meeting-held targets Partner with AE leaders on lead handoff, SLAs and feedback on lead quality Own the outbound engine in HubSpot Build, test and retire sequences (email, call, LinkedIn, manual task steps), and manage templates, snippets and personalization tokens Manage list-based enrollment, send limits and throttling to pro",
-  "budget": "",
-  "url": "https://weworkremotely.com/remote-jobs/socket-manager-sales-development?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
-  "published": "2026-12-07T21:00:12+00:00",
-  "first_seen": "2026-12-08T19:25:05.768158+00:00"
- },
- {
-  "source": "TED (EU tender)",
-  "title": "Germany – Software-related services – Einführung einer webbasierten und appgestützten Fuhrparkmanagementlösung",
-  "text": "Buyer: ['Bundesamt für Logistik und Mobilität'] (DEU). Deadline: 2027-01-11+01:00. EU public tender, Horizoners (Poland) can bid directly.",
-  "budget": "",
-  "url": "https://ted.europa.eu/en/notice/-/detail/846950-2026",
-  "published": "2026-12-07T00:00:00+00:00",
-  "first_seen": "2026-12-08T20:37:34.881613+00:00"
- },
- {
-  "source": "TED (EU tender)",
-  "title": "Spain – IT services: consulting, software development, Internet and support – Plataforma Híbrida para RTVE.es",
-  "text": "Buyer: ['Compras de la Corporación de Radio y Televisión Española S.A.'] (ESP). Deadline: 2027-01-08+01:00. EU public tender, Horizoners (Poland) can bid directly.",
-  "budget": "",
-  "url": "https://ted.europa.eu/en/notice/-/detail/847356-2026",
-  "published": "2026-12-07T00:00:00+00:00",
-  "first_seen": "2026-12-08T20:37:34.881613+00:00"
- },
- {
-  "source": "TED (EU tender)",
-  "title": "Romania – World wide web (www) site operation host services – Acord cadru de servicii informatice, pe 4 loturi privind găzduirea, actualiz. si menten. pt aplicatia web de REGISTRATURA PRO, pt portalul www.cjarges.ro; abonament aplicație informatică de mobil pt găzduire, operare, administr. și menten",
-  "text": "Buyer: ['JUDETUL ARGES'] (ROU). Deadline: . EU public tender, Horizoners (Poland) can bid directly.",
-  "budget": "",
-  "url": "https://ted.europa.eu/en/notice/-/detail/847357-2026",
-  "published": "2026-12-07T00:00:00+00:00",
-  "first_seen": "2026-12-08T20:37:34.881613+00:00"
- },
- {
-  "source": "TED (EU tender)",
-  "title": "Spain – System management software package – Contratación de un Sistema de Gestión del destino para el Ayuntamiento de Marbella",
-  "text": "Buyer: ['Junta de Gobierno del Ayuntamiento de Marbella'] (ESP). Deadline: 2027-01-04+01:00. EU public tender, Horizoners (Poland) can bid directly.",
-  "budget": "",
-  "url": "https://ted.europa.eu/en/notice/-/detail/847410-2026",
-  "published": "2026-12-07T00:00:00+00:00",
-  "first_seen": "2026-12-08T20:37:34.881613+00:00"
- },
- {
-  "source": "TED (EU tender)",
-  "title": "Poland – Web page editing software development services – Uruchomienie i wdrożenie w infrastrukturze Zamawiającego Platformy umożliwiającej tworzenie Stron Internetowych w Gminie Lublin wraz z migracją danych oraz usługą asysty technicznej.",
-  "text": "Buyer: ['Gmina Lublin'] (POL). Deadline: 2026-12-09+01:00. EU public tender, Horizoners (Poland) can bid directly.",
-  "budget": "",
-  "url": "https://ted.europa.eu/en/notice/-/detail/847673-2026",
-  "published": "2026-12-07T00:00:00+00:00",
-  "first_seen": "2026-12-08T20:37:34.881613+00:00"
- },
- {
-  "source": "TED (EU tender)",
-  "title": "Spain – Computer support services – Servicios técnicos diversos de apoyo a la gestión, mantenimiento y operación de la web municipal.",
-  "text": "Buyer: ['Junta de Gobierno del Ayuntamiento de A Coruña'] (ESP). Deadline: . EU public tender, Horizoners (Poland) can bid directly.",
-  "budget": "",
-  "url": "https://ted.europa.eu/en/notice/-/detail/847776-2026",
-  "published": "2026-12-07T00:00:00+00:00",
-  "first_seen": "2026-12-08T20:37:34.881613+00:00"
- },
- {
-  "source": "TED (EU tender)",
-  "title": "Germany – Telephone and data transmission services – Festnetztelekommunikationsdienstleistungen - VoIP",
-  "text": "Buyer: ['Bundesrepublik Deutschland, vertreten durch das Bundesministerium des Innern, vertreten durch das Beschaffungsamt des BMI'] (DEU). Deadline: . EU public tender, Horizoners (Poland) can bid directly.",
-  "budget": "",
-  "url": "https://ted.europa.eu/en/notice/-/detail/847780-2026",
-  "published": "2026-12-07T00:00:00+00:00",
-  "first_seen": "2026-12-08T20:37:34.881613+00:00"
- },
- {
-  "source": "TED (EU tender)",
-  "title": "Hungary – Advertising and marketing services – NRÜ kiemelt rendezvények KOMMKM",
-  "text": "Buyer: ['Nemzeti Rendezvényszervező Ügynökség Nonprofit Zártkörűen Működő Részvénytársaság'] (HUN). Deadline: 2027-01-11+01:00. EU public tender, Horizoners (Poland) can bid directly.",
-  "budget": "",
-  "url": "https://ted.europa.eu/en/notice/-/detail/848106-2026",
-  "published": "2026-12-07T00:00:00+00:00",
-  "first_seen": "2026-12-08T20:37:34.881613+00:00"
- },
- {
-  "source": "TED (EU tender)",
-  "title": "Spain – Software supply services – C12/2026- Sistema para la gestión integral de nóminas y Recursos Humanos",
-  "text": "Buyer: ['Junta de Gobierno del Consell Insular de Formentera'] (ESP). Deadline: . EU public tender, Horizoners (Poland) can bid directly.",
-  "budget": "",
-  "url": "https://ted.europa.eu/en/notice/-/detail/848109-2026",
-  "published": "2026-12-07T00:00:00+00:00",
-  "first_seen": "2026-12-08T20:37:34.881613+00:00"
- },
- {
-  "source": "TED (EU tender)",
-  "title": "Germany – Internet service providers ISP – Rottal-Inn | Cluster Mitte - Auswahlverfahren einer Dienstleistungskonzession im Wirtschaftlichkeitslückenmodell für die Planung, Errichtung und den Betrieb eines Gigabit-Netzes gemäß Gigabit-Richtlinie 2.0 (2024) in dem Gebiet der Mitgliedskommunen der Zwe",
-  "text": "Buyer: ['Stadt Eggenfelden'] (DEU). Deadline: . EU public tender, Horizoners (Poland) can bid directly.",
-  "budget": "",
-  "url": "https://ted.europa.eu/en/notice/-/detail/848613-2026",
-  "published": "2026-12-07T00:00:00+00:00",
-  "first_seen": "2026-12-08T20:37:34.881613+00:00"
- },
- {
-  "source": "TED (EU tender)",
-  "title": "Poland – Database systems – Zakup praw do korzystania z usługi Oracle Paas & IaaS Universal Credit na potrzeby utrzymania systemów informatycznych wspierających realizację programów operacyjnych współfinansowanych ze środków UE",
-  "text": "Buyer: ['Ministerstwo Funduszy i Polityki Regionalnej'] (POL). Deadline: 2026-12-15+01:00. EU public tender, Horizoners (Poland) can bid directly.",
-  "budget": "",
-  "url": "https://ted.europa.eu/en/notice/-/detail/848669-2026",
-  "published": "2026-12-07T00:00:00+00:00",
-  "first_seen": "2026-12-08T20:37:34.881613+00:00"
- },
- {
-  "source": "TED (EU tender)",
-  "title": "Germany – Internet service providers ISP – Rottal-Inn | Cluster Nord - Auswahlverfahren einer Dienstleistungskonzession im Wirtschaftlichkeitslückenmodell für die Planung, Errichtung und den Betrieb eines Gigabit-Netzes gemäß Gigabit-Richtlinie 2.0 (2024) in dem Gebiet der Mitgliedskommunen der Zwec",
-  "text": "Buyer: ['Markt Arnstorf'] (DEU). Deadline: . EU public tender, Horizoners (Poland) can bid directly.",
-  "budget": "",
-  "url": "https://ted.europa.eu/en/notice/-/detail/848890-2026",
-  "published": "2026-12-07T00:00:00+00:00",
-  "first_seen": "2026-12-08T20:37:34.881613+00:00"
- },
- {
-  "source": "TED (EU tender)",
-  "title": "Spain – Telecommunications services – Contratación de los servicios de telefonía fija y red inteligente, telecomunicaciones internas y acceso a internet para \"MUTUALIA\", Mutua Colaboradora con la Seguridad Social Nº 2",
-  "text": "Buyer: ['Dirección Gerencia de Mutualia, Mutua Colaboradora con la Seguridad Social nº 02'] (ESP). Deadline: 2027-01-04+01:00. EU public tender, Horizoners (Poland) can bid directly.",
-  "budget": "",
-  "url": "https://ted.europa.eu/en/notice/-/detail/849202-2026",
-  "published": "2026-12-07T00:00:00+00:00",
-  "first_seen": "2026-12-08T20:37:34.881613+00:00"
- },
- {
-  "source": "TED (EU tender)",
-  "title": "Poland – Internet services – Świadczenie usług dostępu do Internetu łączem zapasowym dla Centrali Rządowej Agencji Rezerw Strategicznych oraz Ośrodka RARS w Konstancinie Jeziornie w okresie 48 miesięcy",
-  "text": "Buyer: ['Rządowa Agencja Rezerw Strategicznych'] (POL). Deadline: . EU public tender, Horizoners (Poland) can bid directly.",
-  "budget": "",
-  "url": "https://ted.europa.eu/en/notice/-/detail/849420-2026",
-  "published": "2026-12-07T00:00:00+00:00",
-  "first_seen": "2026-12-08T20:37:34.881613+00:00"
- },
- {
-  "source": "TED (EU tender)",
-  "title": "Slovakia – Sale of travel tickets and package tours services – Komplexný systém na predaj cestovných lístkov v MHD",
-  "text": "Buyer: ['Dopravný podnik Bratislava, akciová spoločnosť'] (SVK). Deadline: 2027-01-15+01:00. EU public tender, Horizoners (Poland) can bid directly.",
-  "budget": "",
-  "url": "https://ted.europa.eu/en/notice/-/detail/849441-2026",
-  "published": "2026-12-07T00:00:00+00:00",
-  "first_seen": "2026-12-08T20:37:34.881613+00:00"
- },
- {
-  "source": "TED (EU tender)",
-  "title": "Hungary – Internet services – Telekommunikációs szolgáltatások a BMSZKI részére",
-  "text": "Buyer: ['Budapesti Módszertani Szociális Központ és Intézményei'] (HUN). Deadline: . EU public tender, Horizoners (Poland) can bid directly.",
-  "budget": "",
-  "url": "https://ted.europa.eu/en/notice/-/detail/849512-2026",
-  "published": "2026-12-07T00:00:00+00:00",
-  "first_seen": "2026-12-08T20:37:34.881613+00:00"
- },
- {
-  "source": "TED (EU tender)",
-  "title": "France – Business and management consultancy and related services – Accord cadre alloti de prestations de communication pour l'Afnic",
-  "text": "Buyer: ['Afnic'] (FRA). Deadline: . EU public tender, Horizoners (Poland) can bid directly.",
-  "budget": "",
-  "url": "https://ted.europa.eu/en/notice/-/detail/849847-2026",
-  "published": "2026-12-07T00:00:00+00:00",
-  "first_seen": "2026-12-08T20:37:34.881613+00:00"
- },
- {
-  "source": "TED (EU tender)",
-  "title": "Norway – IT services: consulting, software development, Internet and support – Hire of a consultant for IT operations and IT security K26-36",
-  "text": "Buyer: ['Kolumbus AS'] (NOR). Deadline: 2027-01-08Z. EU public tender, Horizoners (Poland) can bid directly.",
-  "budget": "",
-  "url": "https://ted.europa.eu/en/notice/-/detail/849861-2026",
-  "published": "2026-12-07T00:00:00+00:00",
-  "first_seen": "2026-12-08T20:37:34.881613+00:00"
- },
- {
-  "source": "TED (EU tender)",
-  "title": "France – Telecommunications services – Fourniture de services de télécommunications : interconnexion de sites, raccordement Internet et services opérés",
-  "text": "Buyer: [\"Département de l'Eure\"] (FRA). Deadline: 2026-12-24+01:00. EU public tender, Horizoners (Poland) can bid directly.",
-  "budget": "",
-  "url": "https://ted.europa.eu/en/notice/-/detail/849993-2026",
-  "published": "2026-12-07T00:00:00+00:00",
-  "first_seen": "2026-12-08T20:37:34.881613+00:00"
- },
- {
-  "source": "TED (EU tender)",
-  "title": "Germany – IT services: consulting, software development, Internet and support – Beschaffung eines neuen Content-Management-Systems (Drupal) und eines neuen Website-Supports inkl. der vollständigen Migration und des Hostings",
-  "text": "Buyer: ['CISPA - Helmholtz-Zentrum für Informationssicherheit gGmbH'] (DEU). Deadline: 2027-01-12+01:00. EU public tender, Horizoners (Poland) can bid directly.",
-  "budget": "",
-  "url": "https://ted.europa.eu/en/notice/-/detail/850430-2026",
-  "published": "2026-12-07T00:00:00+00:00",
-  "first_seen": "2026-12-08T20:37:34.881613+00:00"
- },
- {
-  "source": "TED (EU tender)",
-  "title": "Germany – Internet service providers ISP – Rottal-Inn | Cluster Ost - Auswahlverfahren einer Dienstleistungskonzession im Wirtschaftlichkeitslückenmodell für die Planung, Errichtung und den Betrieb eines Gigabit-Netzes gemäß Gigabit-Richtlinie 2.0 (2024) in dem Gebiet der Mitgliedskommunen der Zweck",
-  "text": "Buyer: ['Stadt Pfarrkirchen'] (DEU). Deadline: . EU public tender, Horizoners (Poland) can bid directly.",
-  "budget": "",
-  "url": "https://ted.europa.eu/en/notice/-/detail/850536-2026",
-  "published": "2026-12-07T00:00:00+00:00",
-  "first_seen": "2026-12-08T20:37:34.881613+00:00"
- },
- {
-  "source": "TED (EU tender)",
-  "title": "Malta – Mobile-telephone services – Provision of Mobile communication services for the EUAA in Malta",
-  "text": "Buyer: ['European Union Agency for Asylum'] (MLT). Deadline: 2027-01-26+01:00. EU public tender, Horizoners (Poland) can bid directly.",
-  "budget": "",
-  "url": "https://ted.europa.eu/en/notice/-/detail/850603-2026",
-  "published": "2026-12-08T00:00:00+00:00",
-  "first_seen": "2026-12-08T20:37:34.881613+00:00"
- },
- {
-  "source": "TED (EU tender)",
-  "title": "Finland – Application service providers – Systeemisen lapsiperhepalveluiden toiminnanohjausjärjestelmän määräaikainen hankinta",
-  "text": "Buyer: ['Satakunnan hyvinvointialue'] (FIN). Deadline: . EU public tender, Horizoners (Poland) can bid directly.",
-  "budget": "",
-  "url": "https://ted.europa.eu/en/notice/-/detail/850873-2026",
-  "published": "2026-12-08T00:00:00+00:00",
-  "first_seen": "2026-12-08T20:37:34.881613+00:00"
- },
- {
-  "source": "TED (EU tender)",
-  "title": "Romania – Telecommunications services – Servicii de comunicații buclă locală. Acces internet",
-  "text": "Buyer: ['REGIA NATIONALA A PADURILOR - ROMSILVA RA'] (ROU). Deadline: . EU public tender, Horizoners (Poland) can bid directly.",
-  "budget": "",
-  "url": "https://ted.europa.eu/en/notice/-/detail/851202-2026",
-  "published": "2026-12-08T00:00:00+00:00",
-  "first_seen": "2026-12-08T20:37:34.881613+00:00"
- },
- {
-  "source": "TED (EU tender)",
-  "title": "Austria – IT services: consulting, software development, Internet and support – BMB: Marktplatz KI-Tools für Lehrkräfte",
-  "text": "Buyer: ['Bundesministerium für Bildung'] (AUT). Deadline: . EU public tender, Horizoners (Poland) can bid directly.",
-  "budget": "",
-  "url": "https://ted.europa.eu/en/notice/-/detail/851229-2026",
-  "published": "2026-12-08T00:00:00+00:00",
-  "first_seen": "2026-12-08T20:37:34.881613+00:00"
- },
- {
-  "source": "TED (EU tender)",
-  "title": "Norway – IT services: consulting, software development, Internet and support – Dynamic purchasing system for ICT consultancy services",
-  "text": "Buyer: ['Trøndelag Fylkeskommune'] (NOR). Deadline: . EU public tender, Horizoners (Poland) can bid directly.",
-  "budget": "",
-  "url": "https://ted.europa.eu/en/notice/-/detail/851365-2026",
-  "published": "2026-12-08T00:00:00+00:00",
-  "first_seen": "2026-12-08T20:37:34.881613+00:00"
- },
- {
-  "source": "TED (EU tender)",
-  "title": "Germany – Wide area network services – Erbringung einer WAN-Infrastruktur sowie weiterer Dienste",
-  "text": "Buyer: ['LOTTO Hamburg GmbH'] (DEU). Deadline: 2026-12-10+01:00. EU public tender, Horizoners (Poland) can bid directly.",
-  "budget": "",
-  "url": "https://ted.europa.eu/en/notice/-/detail/852387-2026",
-  "published": "2026-12-08T00:00:00+00:00",
-  "first_seen": "2026-12-08T20:37:34.881613+00:00"
- },
- {
-  "source": "TED (EU tender)",
-  "title": "Italy – Provider services – PROCEDURA APERTA TELEMATICA EX ART. 71 DEL D.LGS. 36/2023 PER LA FORNITURA DI RISORSE MICROSOFT AZURE TRAMITE FORNITORE CLOUD SOLUTION PROVIDER (CSP) CERTIFICATO (RDA 10577)",
-  "text": "Buyer: ['Istituto per il Credito Sportivo e Culturale S.p.A.'] (ITA). Deadline: 2027-01-11+02:00. EU public tender, Horizoners (Poland) can bid directly.",
-  "budget": "",
-  "url": "https://ted.europa.eu/en/notice/-/detail/852393-2026",
-  "published": "2026-12-08T00:00:00+00:00",
-  "first_seen": "2026-12-08T20:37:34.881613+00:00"
- },
- {
-  "source": "TED (EU tender)",
-  "title": "Germany – World wide web (www) site operation host services – Webhosting und fachliche Unterstützung (Expertisepool) für das „Qualitätssiegel Nachhaltiges Gebäude“ (QNG)",
-  "text": "Buyer: ['PD - Berater der öffentlichen Hand GmbH'] (DEU). Deadline: . EU public tender, Horizoners (Poland) can bid directly.",
-  "budget": "",
-  "url": "https://ted.europa.eu/en/notice/-/detail/852466-2026",
-  "published": "2026-12-08T00:00:00+00:00",
-  "first_seen": "2026-12-08T20:37:34.881613+00:00"
- },
- {
-  "source": "TED (EU tender)",
-  "title": "Norway – Programming services – Drupal developers for the internal communication portal",
-  "text": "Buyer: ['Universitetet i Bergen UiB'] (NOR). Deadline: 2027-01-08+01:00. EU public tender, Horizoners (Poland) can bid directly.",
-  "budget": "",
-  "url": "https://ted.europa.eu/en/notice/-/detail/853008-2026",
-  "published": "2026-12-08T00:00:00+00:00",
-  "first_seen": "2026-12-08T20:37:34.881613+00:00"
- },
- {
-  "source": "TED (EU tender)",
-  "title": "Finland – Application service providers – Contract notice: Digital Participation Platform for the City of Lahti",
-  "text": "Buyer: ['Lahden kaupunki (City of Lahti)'] (FIN). Deadline: . EU public tender, Horizoners (Poland) can bid directly.",
-  "budget": "",
-  "url": "https://ted.europa.eu/en/notice/-/detail/853418-2026",
-  "published": "2026-12-08T00:00:00+00:00",
-  "first_seen": "2026-12-08T20:37:34.881613+00:00"
- },
- {
-  "source": "TED (EU tender)",
-  "title": "Lithuania – Internet services – Platformos, skirtos vaizdo turinio transliavimui internetu, prenumeratos paslaugos",
-  "text": "Buyer: ['VšĮ Lietuvos nacionalinis radijas ir televizija (PV)'] (LTU). Deadline: 2026-12-09+02:00. EU public tender, Horizoners (Poland) can bid directly.",
-  "budget": "",
-  "url": "https://ted.europa.eu/en/notice/-/detail/853730-2026",
-  "published": "2026-12-08T00:00:00+00:00",
-  "first_seen": "2026-12-08T20:37:34.881613+00:00"
- },
- {
-  "source": "TED (EU tender)",
-  "title": "Estonia – Software programming and consultancy services – Riigi ühtse majandustarkvara konversioon, migratsioon, arendamine ja majutamine SaaS mudeli alusel (RTK)",
-  "text": "Buyer: ['Riigi Tugiteenuste Keskus'] (EST). Deadline: . EU public tender, Horizoners (Poland) can bid directly.",
-  "budget": "",
-  "url": "https://ted.europa.eu/en/notice/-/detail/853806-2026",
-  "published": "2026-12-08T00:00:00+00:00",
-  "first_seen": "2026-12-08T20:37:34.881613+00:00"
- },
- {
-  "source": "Bluesky",
-  "title": "Hi, Saw you're looking for a web designer + developer for a new project with recurring work. That's exactly what I do.",
-  "text": "Hi, Saw you're looking for a web designer + developer for a new project with recurring work. That's exactly what I do. Why me: - Co-founder of ChaoticJack: websites + SEO delivered for 20+ client businesses, end to end - Next.js / React / Node.js, plus a UI/UX Design Award (IEEE WIE) - Ongoing mai",
-  "budget": "",
-  "url": "https://bsky.app/profile/ritesh-chauhan.bsky.social/post/3n46vlwf4v72i",
-  "published": "2026-12-08T22:30:29.802000+00:00",
-  "first_seen": "2026-12-09T05:19:54.721030+00:00"
- },
- {
-  "source": "Freelancer.com",
-  "title": "QR Café Ordering Website Redesign",
-  "text": "I need my café ordering website redesigned from the ground up while keeping the existing Square connection. Customers should be able to scan a different QR code for each table, view the menu, place their order, and pay online through a smooth mobile-friendly experience. The new design should feel modern, easy to navigate, and suitable for quick in-café ordering. Please ensure the table-specific QR codes correctly identify the customer’s table and that orders and online payments continue to work reliably through Square. The final result should be a complete, responsive café ordering website with the Square integration retained and fully functional.",
-  "budget": "8-15 AUD /hr",
-  "url": "https://www.freelancer.com/projects/web-design/Caf-Ordering-Website-Redesign",
-  "published": "2026-12-09T04:38:07+00:00",
-  "first_seen": "2026-12-09T05:19:54.721030+00:00"
- },
- {
-  "source": "Freelancer.com",
-  "title": "Urgent Multi-Host Website Recovery Engineer",
-  "text": "I’m looking for a software engineer. PLEASE DO NOT RESPOND IF YOU ARE NOT A TRUE ENGINEER. MY HOSTING COMPANIES ARE EXPECTING AN ENGINEER AND SO DO I. YOU WILL BE PUT TO TEST. I would like you to also become our webmaster and can partner with us long term if you prove yourself. Right now, every minute counts because several of our sites across two different hosts are offline. The engineer needs to work with the engineering team of 3 different hosting companies. My websites were deleted as a mistake. However, the host is making it available from their own back up. This engineer MUST BE ABLE TO WORK WITH THE ENGINEERING TEAM OF EACH HOSTING COMPANY. THIS ENGINEER MUST BE ABLE TO WORK INDEPENDENTLY FROM ME BUT I WILL BE THERE LOOKING AT THE RESTORED WEBSITES. I HOWEVER WILL NOT HAVE THE TIME, NOR CAN I GET UPSET WITH SOME SUB-PAR PROGRESSION. EVERY SITE NEEDS TO BE EXATLY AS I LAST HAVE SEEN IT. Although Blue Host engineers performed an initial recovery, the files and databases are still scattered—I need someone who can dig in, locate every piece, and bring each site back exactly as it was. You will have full hosting-control-panel logins and domain management access for both accounts, so you can work directly inside cPanel, phpMyAdmin, SSH or any other interface you prefer. The first objective is crystal clear: restore all websites on both hosting accounts, not just the public-facing ones we think are most important. Once everything is up and running flawlessly, we’ll move on to",
-  "budget": "250-750 USD",
-  "url": "https://www.freelancer.com/projects/cpanel/Urgent-Multi-Host-Website-Recovery",
-  "published": "2026-12-09T04:16:22+00:00",
-  "first_seen": "2026-12-09T05:19:54.721030+00:00"
- },
- {
-  "source": "Freelancer.com",
-  "title": "Comprehensive Web Design for Waste & Logistics",
-  "text": "I'm seeking an experienced web designer to create a user-friendly website for our waste and logistics company. The site will facilitate online orders and payments. Key Features: - Online ordering for both waste and logistics services - Secure payment options: Card payments, PayID, Zeller - Detailed order forms capturing: - Service type and preferred date - Pickup and delivery addresses - Waste type or load size - Size of bin required - Destination for transport services Ideal Skills and Experience: - Proven web design expertise - Experience with online payment integration - Strong understanding of user experience and interface design - Attention to detail in capturing complex order information Please provide samples of similar work done and an estimated timeline for completion.",
-  "budget": "250-750 AUD",
-  "url": "https://www.freelancer.com/projects/web-design/Comprehensive-Web-Design-for-Waste",
-  "published": "2026-12-09T02:48:30+00:00",
-  "first_seen": "2026-12-09T05:19:54.721030+00:00"
- },
- {
-  "source": "Freelancer.com",
-  "title": "Group Trip Company Website & Social Media",
-  "text": "I'm launching a new female solo group trip company aimed at bringing strangers together for social adventures. I need an engaging website and vibrant social media presence. Website Requirements: - A Copywriter to write the website copy and ensure the language flows from end to end. Also from website to social media to ensure brand consistency. Social Media Requirements: - Platforms: Instagram, Tiktok, Facebook - Regular posts: trip highlights, traveler stories, engagement content - Grow a community of travellers Ideal Skills & Experience: - Copywriting*** - Social media management* - Brand strategy** -Content Ideation and video editing*** I look forward to your creative input and expertise!",
-  "budget": "750-1500 USD",
-  "url": "https://www.freelancer.com/projects/social-media-management/Group-Trip-Company-Website-Social",
-  "published": "2026-12-09T02:13:59+00:00",
-  "first_seen": "2026-12-09T05:19:54.721030+00:00"
- },
- {
-  "source": "Freelancer.com",
-  "title": "A dating website that will take over 2027.",
-  "text": "HIRING: WEBSITE DESIGNER & DEVELOPER Custom Luxury Dating Platform — The Gifted Date I’m looking for an experienced website designer and developer to bring my new dating platform, The Gifted Date, to life. I’ve already secured the domain and established the brand identity. I’m now ready to move forward with finding the right developer. The Concept The Gifted Date is a luxury dating platform inspired by the functionality of established dating websites like Seeking, but with its own unique concept and signature features. Our philosophy is simple: generosity makes the first impression. Our Signature Feature Women will be able to showcase up to FIVE gift ideas directly on their dating profiles. These may include flowers, designer gifts, luxury accessories, gift cards, or monetary gifts. Our dating culture encourages gentlemen to bring at least one of the woman’s selected gifts when they meet for their first date. Core Website Functionality * Male and female member registration. * Customizable dating profiles and photo galleries. * Five-item gift wishlist feature. * Advanced search and location filters. * Private messaging. * Free and premium memberships. * Monthly and annual subscriptions. * Secure payment integration. * Profile verification and safety features. * Administrative dashboard. Creative Direction The brand is called The Gifted Date. Tagline: A New Standard of Dating. Visual identity: Midnight black, champagne gold, and warm ivory. The overall aesthetic should feel lik",
-  "budget": "15-25 USD /hr",
-  "url": "https://www.freelancer.com/projects/web-development/dating-website-that-will-take",
-  "published": "2026-12-08T23:57:34+00:00",
-  "first_seen": "2026-12-09T05:19:54.721030+00:00"
- },
- {
-  "source": "Freelancer.com",
-  "title": "Car Wrapping Materials Website",
-  "text": "I'm looking for a website to promote my brand and dealer locations for car wrapping materials in the Philippines. The site should be visually appealing and easy to navigate, showcasing our product categories and available colours. Key Requirements: - Dealer Information: Each dealer's section should include their address, map, and contact details. - Product Display: The main focus of the site should be on product categories and available colours. Ideal Skills & Experience: - Web design and development - Experience with location mapping integration - Strong understanding of product categorization and display - Ability to create a user-friendly interface The client retains full ownership of all code and files produced under this project and may reassign or end the work with the freelancer at any time.",
-  "budget": "750-1500 CAD",
-  "url": "https://www.freelancer.com/projects/graphic-design/Car-Wrapping-Materials-Website",
-  "published": "2026-12-08T23:46:39+00:00",
-  "first_seen": "2026-12-09T05:19:54.721030+00:00"
- },
- {
-  "source": "Remote OK",
-  "title": "Regional Partner Manager â Reseller, AMER - LastPass",
-  "text": "About LastPass LastPass delivers Secure Access Essentials, helping individuals and organizations manage and protect access to AI, applications, and credentials straight from the browser. Trusted by more than 100,000 businesses and millions of users worldwide, LastPass blends strong security with everyday simplicity. From discovering unapproved AI and applications to reducing login friction and securing credentials across the business, LastPass delivers on its mission to give everyone seamless access to everything they need to work, move fast, and stay protected as their environments evolve. Curious about our products? Visit our websiteÂ and try it free! Â We welcome new ideas, support your growth, and recognize your value, if this aligns with what you are looking for in your next career move, Join Us! LastPass is looking for a Regional Partner Manager â Reseller, AMER:Â In this role, you will drive partner-led growth across the Americas. As part of this advanced role, you will build growth engines with resellers and expand partner reach, helping LastPass deliver on its mission to give everyone seamless access to everything they need to work, move fast, and stay protected. About the team: The LastPass Partner Organization is a high-performing, partner-obsessed team built to scale. Working at the center of our channel-first strategy, the team enables resellers and other partners to grow faster, sell smarter, and deliver strong customer outcomes. Collaboration across sales, pr",
-  "budget": "",
-  "url": "https://remoteOK.com/remote-jobs/remote-regional-partner-manager-reseller-amer-lastpass-1138737",
-  "published": "2026-12-08T01:20:08+00:00",
-  "first_seen": "2026-12-09T05:19:54.721030+00:00"
- },
- {
-  "source": "TED (EU tender)",
-  "title": "Germany – World wide web (www) site design services – Auftragsänderung 1: Umsetzung Relaunch Intranet und Website der Deutschen Sporthochschule Köln",
-  "text": "Buyer: ['Deutsche Sporthochschule Köln'] (DEU). Deadline: . EU public tender, Horizoners (Poland) can bid directly.",
-  "budget": "",
-  "url": "https://ted.europa.eu/en/notice/-/detail/854120-2026",
-  "published": "2026-12-09T00:00:00+00:00",
-  "first_seen": "2026-12-09T05:19:54.721030+00:00"
- },
- {
-  "source": "TED (EU tender)",
-  "title": "Germany – Graphic design services – Ausarbeitung und Umsetzung von Kommunikationsmaßnahmen für die NAHSHUTTLEApp in Schleswig-Holstein",
-  "text": "Buyer: ['Land Schleswig-Holstein, Ministerium für Wirtschaft, Verkehr, Arbeit, Technologie und Tourismus'] (DEU). Deadline: . EU public tender, Horizoners (Poland) can bid directly.",
-  "budget": "",
-  "url": "https://ted.europa.eu/en/notice/-/detail/855826-2026",
-  "published": "2026-12-09T00:00:00+00:00",
-  "first_seen": "2026-12-09T05:19:54.721030+00:00"
- },
- {
-  "source": "TED (EU tender)",
-  "title": "Poland – Promotional services – Usługi informacyjno-promocyjne projektu pn. Rozbudowa Filharmonii Pomorskiej w Bydgoszczy - etap I. Projekt współfinansowany w ramach Programu Fundusze Europejskie na Infrastrukturę, Klimat, Środowisko 2021-2027 w ramach działania FENX. 07.01 Infrastruktura kultury i ",
-  "text": "Buyer: ['Filharmonia Pomorska im. Ignacego Jana Paderewskiego'] (POL). Deadline: 2026-12-18+01:00. EU public tender, Horizoners (Poland) can bid directly.",
-  "budget": "",
-  "url": "https://ted.europa.eu/en/notice/-/detail/856525-2026",
-  "published": "2026-12-09T00:00:00+00:00",
-  "first_seen": "2026-12-09T05:19:54.721030+00:00"
- },
- {
-  "source": "Bluesky",
   "title": "Digital Marketing Service Hire SEO Freelancer is offering India's best and cheap SMM, Content and SEO Service and exper",
   "text": "Digital Marketing Service Hire SEO Freelancer is offering India's best and cheap SMM, Content and SEO Service and expert to increase your website ranking, traffic and business leads. Visit - www.hireseofreelancer.com",
   "budget": "",
@@ -1411,5 +655,104 @@
   "url": "https://ted.europa.eu/en/notice/-/detail/870551-2026",
   "published": "2026-12-15T00:00:00+00:00",
   "first_seen": "2026-12-15T16:56:27.319270+00:00"
+ },
+ {
+  "source": "Bluesky",
+  "title": "...so there wouldn't happen to be anyone, who is looking for a web developer, is there? I also have some experience work",
+  "text": "...so there wouldn't happen to be anyone, who is looking for a web developer, is there? I also have some experience working with Streamerbot and have worked a bit on a Discord bot. #VTubers #ENVTubers #LookingForWork #Streamerbot #Twitch #Streamers #LaidOff #WebDeveloper #Frontend (1/2)",
+  "budget": "",
+  "url": "https://bsky.app/profile/magnusseeker.bsky.social/post/3n4qfd7dxj22u",
+  "published": "2026-12-15T21:27:12.747000+00:00",
+  "first_seen": "2026-12-16T07:53:01.411105+00:00"
+ },
+ {
+  "source": "Bluesky",
+  "title": "Looking for a Shopify alternative? Check eAdStack’s AI store drafting, Cash on Delivery workflow and credit model. Read",
+  "text": "Looking for a Shopify alternative? Check eAdStack’s AI store drafting, Cash on Delivery workflow and credit model. Read the article before you decide. https://www.eadstack.com/blog/shopify-alternative Lifetime deal, $199 once: eadstack.com/founding-deal Follow @eadstack.bsky.social 👉 #ecommerce",
+  "budget": "",
+  "url": "https://bsky.app/profile/eadstack.bsky.social/post/3n4rad2pqlw2v",
+  "published": "2026-12-16T05:30:18.315000+00:00",
+  "first_seen": "2026-12-16T07:53:01.411105+00:00"
+ },
+ {
+  "source": "Remote OK",
+  "title": "Leadership Development & Culture Lead - NielsenIQ",
+  "text": "Job Description About This job At NIQ, developing our people is how our strategy comes to life, and culture is what sustains it. In this role you will build and evolve scalable development and culture solutions that help our associates and managers perform at their best. Your focus will be on three priorities: launching our Manager Development Program, digitizing and updating our development programs, and bringing our culture manifesto to life. You will review our current portfolio of programs, decide what to keep, redesign, simplify, or retire, and turn the strongest solutions into high-quality products people can access on their own. This is a builder role for someone with experience in talent development and culture, a strong product mindset, and the ability to turn complex needs into practical solutions. You will work in a global, fast-moving environment where priorities shift; feedback strengthens the work, and creativity matters. Clear, confident communication is essential, since you will advise and influence senior leaders. Where it helps, you will use digital tools and AI to work faster and reach more people. Depending on business needs, you will also facilitate and deliver programs directly. Responsibilities Lead the design and launch of NIQ's Manager Development Program, building a scalable experience that equips managers at every level with the skills, tools, and support to lead their teams effectively. Digitize and update NIQ's development programs, turning existi",
+  "budget": "",
+  "url": "https://remoteOK.com/remote-jobs/remote-leadership-development-culture-lead-nielseniq-1138984",
+  "published": "2026-12-15T06:20:21+00:00",
+  "first_seen": "2026-12-16T07:53:01.411105+00:00"
+ },
+ {
+  "source": "Remote OK",
+  "title": "Hefty (WoW Forever) â Artist / Graphic Designer - GAMURS Group",
+  "text": "About us GAMURS Group is a gaming and entertainment media company headquartered in Sydney, with offices in Austin and Belgrade. We run 16+ publications, including Pro Game Guides, Destructoid, Twinfinite and Prima Games, plus fan products like GTA6Bible and Hefty. Hefty is our rewards platform where players earn rewards, join competitions and sign up in seconds with no password and no plugin. After launching with Old School RuneScape, Hefty is expanding to World of Warcraft: Forever. The role We're looking for an Artist / Graphic Designer to create the visual identity for Hefty's WoW Forever launch and keep it running afterwards. Your work will appear in every marketing channel we use: the Hefty website, organic and paid socials, editorial content on our publications, Discord, newsletters and creator partnerships. You'll work closely with the WoW Forever Community Manager and Content Creator. No AI, no exceptions. MMO communities strongly oppose AI generated art. Every piece you make for Hefty must be 100% human made. No generative AI anywhere in the process, including concepts, backgrounds, upscaling or touch ups. We'll ask to see working files and process for portfolio pieces. What you'll do Create the launch visual identity for Hefty WoW Forever: key art, banners, landing page artwork and templates. Design assets for the Hefty website and in-product placements, such as competition pages, reward art and announcements. Produce organic social assets for X, TikTok, YouTube, Re",
+  "budget": "",
+  "url": "https://remoteOK.com/remote-jobs/remote-hefty-wow-forever-artist-graphic-designer-gamurs-group-1138982",
+  "published": "2026-12-15T05:40:20+00:00",
+  "first_seen": "2026-12-16T07:53:01.411105+00:00"
+ },
+ {
+  "source": "Remote OK",
+  "title": "Content Marketing Manager - Salesloft",
+  "text": "Title: Content Marketing Manager Location: United States, Remote This is a fully remote opportunity and can be worked from any location in the United States. ABOUT THE COMPANY Revenue is complex, and clarity is rare. Our mission at Salesloft is to transform revenue complexity into clear, decisive action for every team driving growth. Weâre building the industryâs first Predictive Revenue System, where humans and AI work together to make confident decisions based on real signals. Thousands of customers run on our platforms every day, which gives us revenue context: a view into what happens in a deal, when, and with what outcome. Our vision is a future where revenue growth is predictable and the teams driving it are unstoppable. If you want to help build it, alongside people who Move as One and let Evidence over Ego guide the work, weâd love to meet you. THE OPPORTUNITY Own the creative and web content that makes Salesloft easy to find, easy to believe, and hard to forget, in traditional search and in AI-powered answer engines alike. As our Content Marketing Manager, you'll turn big creative ideas into campaigns, ads, and web content that build brand awareness, generate demand, and drive conversions for our Predictive Revenue System. You'll tell the story of how Salesloft helps revenue teams make confident decisions, and make sure everything we publish is built to be found and cited. As an AI-first marketer, you'll bring the creative instinct and editorial judgment that m",
+  "budget": "",
+  "url": "https://remoteOK.com/remote-jobs/remote-content-marketing-manager-salesloft-1138967",
+  "published": "2026-12-15T01:00:23+00:00",
+  "first_seen": "2026-12-16T07:53:01.411105+00:00"
+ },
+ {
+  "source": "Remote OK",
+  "title": "Senior IT Program Manager - Murmuration",
+  "text": "Who We Are At Murmuration, we believe that Americaâs promise is shaped and reshaped by the best ideas and ideals of its communities, and the dreams of the people who believe in a better life for themselves, their families, and each other.Â We help organizations build power in their communities in four key ways: we organize a network of values-aligned partners; we provide deep, data-driven insights into people, places, and perspectives; we develop tools that make organizing and engagement easy and more effective; and we offer services that strengthen our partnersâ capacity to lead change in their communities. We envision an America where every community has what it needs to help people lead healthy, free, and dignified lives. We work to redesign the systems and structures we all depend on â how we learn, live, govern, and solve problems â so that they are just, equitable, resilient, and rooted in shared responsibility. By strengthening the ties that hold communities together, we aim for civic life defined by collective action and care, with effective leadership that truly represents everyone.Â We are a collaborative, curious, and creative team of organizers, scientists, teachers, technologists, campaign veterans, and more who share the unwavering belief that we can use our gifts in service of transforming America â together. Weâve built our team guided by the belief that the whole is greater than the sum of its parts. And so we support each other relentlessly â r",
+  "budget": "",
+  "url": "https://remoteOK.com/remote-jobs/remote-senior-it-program-manager-murmuration-1138955",
+  "published": "2026-12-14T20:40:37+00:00",
+  "first_seen": "2026-12-16T07:53:01.411105+00:00"
+ },
+ {
+  "source": "Jobicy",
+  "title": "Paid Search Specialist (PPC) - Brazil - Brafton",
+  "text": "Brafton is one of the world's leading content marketing firms, with offices in Boston, London, Toronto and Sydney. We aspire to continually raise the bar on what people consider \"marketing content.\" We create result-focused strategies and content to drive SEO, social engagement and leads for our clients. Our teams continuously build expertise across new media…",
+  "budget": "",
+  "url": "https://jobicy.com/jobs/162433-paid-search-specialist-ppc-brazil",
+  "published": "2026-12-16T02:59:10+00:00",
+  "first_seen": "2026-12-16T07:53:01.411105+00:00"
+ },
+ {
+  "source": "TED (EU tender)",
+  "title": "France – Advertising and marketing services – Marché de communication pour le recrutement de l’armée de l’Air et de l’Espace pour la période 2027-2031",
+  "text": "Buyer: ['SGA / SDPAMG'] (FRA). Deadline: . EU public tender, Horizoners (Poland) can bid directly.",
+  "budget": "",
+  "url": "https://ted.europa.eu/en/notice/-/detail/871895-2026",
+  "published": "2026-12-16T00:00:00+00:00",
+  "first_seen": "2026-12-16T07:53:01.411105+00:00"
+ },
+ {
+  "source": "TED (EU tender)",
+  "title": "Germany – World wide web (www) site design services – Website-Betreuung",
+  "text": "Buyer: ['NOW GmbH'] (DEU). Deadline: 2027-01-19+01:00. EU public tender, Horizoners (Poland) can bid directly.",
+  "budget": "",
+  "url": "https://ted.europa.eu/en/notice/-/detail/872835-2026",
+  "published": "2026-12-16T00:00:00+00:00",
+  "first_seen": "2026-12-16T07:53:01.411105+00:00"
+ },
+ {
+  "source": "TED (EU tender)",
+  "title": "Poland – IT services: consulting, software development, Internet and support – Kompleksowa usługa wdrożenia Uniwersyteckiego Systemu Obsługi Studiów (USOS) wraz z aplikacjami stowarzyszonymi oraz dostosowaniem procesów administracyjnych do potrzeb Akademii Wychowania Fizycznego i Sportu im. Jędrzeja",
+  "text": "Buyer: ['Akademia Wychowania Fizycznego i Sportu im. Jędrzeja Śniadeckiego w Gdańsku'] (POL). Deadline: 2026-12-30+01:00. EU public tender, Horizoners (Poland) can bid directly.",
+  "budget": "",
+  "url": "https://ted.europa.eu/en/notice/-/detail/873339-2026",
+  "published": "2026-12-16T00:00:00+00:00",
+  "first_seen": "2026-12-16T07:53:01.411105+00:00"
+ },
+ {
+  "source": "TED (EU tender)",
+  "title": "Finland – Design support services – Palvelumuotoilu, UX/UI-suunnittelu ja graafinen suunnittelu digitaalisessa ympäristössä sekä käyttäjäkokemuksen tutkiminen ja testaus",
+  "text": "Buyer: ['Veikkaus Oy'] (FIN). Deadline: 2027-01-26Z. EU public tender, Horizoners (Poland) can bid directly.",
+  "budget": "",
+  "url": "https://ted.europa.eu/en/notice/-/detail/873788-2026",
+  "published": "2026-12-16T00:00:00+00:00",
+  "first_seen": "2026-12-16T07:53:01.411105+00:00"
  }
 ]
