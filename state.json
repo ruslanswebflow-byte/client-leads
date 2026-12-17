@@ -172,17 +172,25 @@
   "https://remoteOK.com/remote-jobs/remote-panel-content-manager-m3usa-1139013": 1797446326.127735,
   "https://remoteOK.com/remote-jobs/remote-talent-acquisition-consultant-browserstack-1138994": 1797446326.127735,
   "https://jobicy.com/jobs/169294-senior-seo-geo-specialist": 1797446326.127735,
-  "https://weworkremotely.com/remote-jobs/m3usa-software-engineer-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": 1797446326.127735
+  "https://weworkremotely.com/remote-jobs/m3usa-software-engineer-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": 1797446326.127735,
+  "https://bsky.app/profile/yaizacross.bsky.social/post/3n4sua2cjos2u": 1797468251.572181,
+  "https://bsky.app/profile/yaizacross.bsky.social/post/3n4sqjfuuoc22": 1797468251.572181,
+  "https://ted.europa.eu/en/notice/-/detail/875161-2026": 1797468251.572181,
+  "https://ted.europa.eu/en/notice/-/detail/876854-2026": 1797468251.572181,
+  "https://ted.europa.eu/en/notice/-/detail/878149-2026": 1797468251.572181,
+  "https://ted.europa.eu/en/notice/-/detail/878618-2026": 1797468251.572181,
+  "https://ted.europa.eu/en/notice/-/detail/878855-2026": 1797468251.572181,
+  "https://ted.europa.eu/en/notice/-/detail/879129-2026": 1797468251.572181
  },
- "last_run": "2026-12-16T18:38:46.127735+00:00",
+ "last_run": "2026-12-17T00:44:11.572181+00:00",
  "health": {
-  "Bluesky": 2,
+  "Bluesky": 3,
   "Hacker News": 7,
   "Remote OK": 7,
   "Jobicy": 3,
   "We Work Remotely": 3,
   "Working Nomads": 0,
-  "TED (EU)": 14,
+  "TED (EU)": 20,
   "Contracts Finder (UK)": 0
  }
 }
