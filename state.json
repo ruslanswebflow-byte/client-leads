@@ -182,11 +182,14 @@
   "https://ted.europa.eu/en/notice/-/detail/878855-2026": 1797468251.572181,
   "https://ted.europa.eu/en/notice/-/detail/879129-2026": 1797468251.572181,
   "https://bsky.app/profile/websiteokay.bsky.social/post/3n4tb77ovzc2e": 1797490333.466703,
-  "https://jobicy.com/jobs/155505-digital-experience-specialist-canada": 1797490333.466703
+  "https://jobicy.com/jobs/155505-digital-experience-specialist-canada": 1797490333.466703,
+  "https://bsky.app/profile/intentpond.bsky.social/post/3n4tz6aole62u": 1797515911.76769,
+  "https://bsky.app/profile/kazwan.bsky.social/post/3n4udbxbxt52s": 1797515911.76769,
+  "https://bsky.app/profile/techlensmedia.bsky.social/post/3n4tzrawi3c22": 1797515911.76769
  },
- "last_run": "2026-12-17T06:52:13.466703+00:00",
+ "last_run": "2026-12-17T13:58:31.767690+00:00",
  "health": {
-  "Bluesky": 3,
+  "Bluesky": 6,
   "Hacker News": 7,
   "Remote OK": 7,
   "Jobicy": 3,
