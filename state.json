@@ -187,15 +187,16 @@
   "https://bsky.app/profile/kazwan.bsky.social/post/3n4udbxbxt52s": 1797515911.76769,
   "https://bsky.app/profile/techlensmedia.bsky.social/post/3n4tzrawi3c22": 1797515911.76769,
   "https://jobicy.com/jobs/169670-website-developer-and-designer": 1797533641.937999,
-  "https://weworkremotely.com/remote-jobs/garden3d-head-of-marketing-communications-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs": 1797533641.937999
+  "https://weworkremotely.com/remote-jobs/garden3d-head-of-marketing-communications-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs": 1797533641.937999,
+  "https://weworkremotely.com/remote-jobs/tithely-product-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs": 1797547203.969798
  },
- "last_run": "2026-12-17T18:54:01.937999+00:00",
+ "last_run": "2026-12-17T22:40:03.969798+00:00",
  "health": {
-  "Bluesky": 6,
+  "Bluesky": 4,
   "Hacker News": 7,
-  "Remote OK": 7,
+  "Remote OK": 5,
   "Jobicy": 4,
-  "We Work Remotely": 3,
+  "We Work Remotely": 4,
   "Working Nomads": 0,
   "TED (EU)": 20,
   "Contracts Finder (UK)": 0
