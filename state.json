@@ -225,11 +225,14 @@
   "https://jobicy.com/jobs/169977-enterprise-account-executive-california": 1797705708.715777,
   "https://remoteOK.com/remote-jobs/remote-senior-recruiter-directive-1139270": 1797766679.236122,
   "https://jobicy.com/jobs/155840-full-stack-developer-frontend-focused-canada": 1797766679.236122,
-  "https://jobicy.com/jobs/155828-business-development-representative-provider": 1797766679.236122
+  "https://jobicy.com/jobs/155828-business-development-representative-provider": 1797766679.236122,
+  "https://bsky.app/profile/websiteokay.bsky.social/post/3n54eirovy22g": 1797785363.898904,
+  "https://jobicy.com/jobs/170183-senior-digital-marketing-channel-manager-seo-aeo": 1797785363.898904,
+  "https://weworkremotely.com/remote-jobs/garden3d-motion-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs": 1797785363.898904
  },
- "last_run": "2026-12-20T11:37:59.236122+00:00",
+ "last_run": "2026-12-20T16:49:23.898904+00:00",
  "health": {
-  "Bluesky": 0,
+  "Bluesky": 1,
   "Hacker News": 6,
   "Remote OK": 3,
   "Jobicy": 3,
