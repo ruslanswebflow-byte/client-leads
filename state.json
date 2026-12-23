@@ -1,13 +1,5 @@
 {
  "seen": {
-  "https://bsky.app/profile/hireseofreelancer.bsky.social/post/3n47titq5722a": 1796820984.475989,
-  "https://bsky.app/profile/answer-engine.bsky.social/post/3n4ac2vzypb2d": 1796820984.475989,
-  "https://news.ycombinator.com/item?id=50815745": 1796820984.475989,
-  "https://news.ycombinator.com/item?id=50814157": 1796820984.475989,
-  "https://jobicy.com/jobs/159654-editorial-content-specialist-seo-aeo": 1796820984.475989,
-  "https://jobicy.com/jobs/154867-mid-market-account-executive-americas-west": 1796820984.475989,
-  "https://weworkremotely.com/remote-jobs/tebra-ai-senior-forward-deployed-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": 1796820984.475989,
-  "https://weworkremotely.com/remote-jobs/tailscale-product-growth-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": 1796820984.475989,
   "https://remoteOK.com/remote-jobs/remote-account-manager-local-lead-generation-bad-marketing-1138775": 1796843779.6878,
   "https://remoteOK.com/remote-jobs/remote-transformation-analyst-onit-1138790": 1796891351.201449,
   "https://remoteOK.com/remote-jobs/remote-head-of-design-growth-owner-com-1138785": 1796891351.201449,
@@ -186,14 +178,17 @@
   "https://ted.europa.eu/en/notice/-/detail/896475-2026": 1797993788.304973,
   "https://ted.europa.eu/en/notice/-/detail/898050-2026": 1797993788.304973,
   "https://ted.europa.eu/en/notice/-/detail/898874-2026": 1797993788.304973,
-  "https://ted.europa.eu/en/notice/-/detail/899026-2026": 1797993788.304973
+  "https://ted.europa.eu/en/notice/-/detail/899026-2026": 1797993788.304973,
+  "https://bsky.app/profile/leadlocators.bsky.social/post/3n5dwt3rb4725": 1798045228.089491,
+  "https://bsky.app/profile/websiteokay.bsky.social/post/3n5dmntrmgc2r": 1798045228.089491,
+  "https://weworkremotely.com/remote-jobs/virtasant-growth-engineer-seo-sem-ai-search?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs": 1798045228.089491
  },
- "last_run": "2026-12-23T09:33:34.816741+00:00",
+ "last_run": "2026-12-23T17:00:28.089491+00:00",
  "health": {
   "Bluesky": 4,
   "Hacker News": 6,
-  "Remote OK": 3,
-  "Jobicy": 3,
+  "Remote OK": 2,
+  "Jobicy": 1,
   "We Work Remotely": 5,
   "Working Nomads": 0,
   "TED (EU)": 13,
