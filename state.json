@@ -185,17 +185,29 @@
   "https://jobicy.com/jobs/170505-paid-media-specialist-brazil": 1797960199.040802,
   "https://jobicy.com/jobs/170395-sales-account-executive-4": 1797960199.040802,
   "https://bsky.app/profile/seohostkinghosting.bsky.social/post/3n5by7pltnr2b": 1797977833.265207,
-  "https://remoteOK.com/remote-jobs/remote-gtm-data-lead-clickhouse-1139375": 1797977833.265207
+  "https://remoteOK.com/remote-jobs/remote-gtm-data-lead-clickhouse-1139375": 1797977833.265207,
+  "https://bsky.app/profile/websiteokay.bsky.social/post/3n5cd2fijhk2u": 1797993788.304973,
+  "https://news.ycombinator.com/item?id=50808083": 1797993788.304973,
+  "https://news.ycombinator.com/item?id=50758564": 1797993788.304973,
+  "https://news.ycombinator.com/item?id=50756603": 1797993788.304973,
+  "https://news.ycombinator.com/item?id=50735998": 1797993788.304973,
+  "https://weworkremotely.com/remote-jobs/awe-inspired-full-time-video-editor-remote-overseas?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs": 1797993788.304973,
+  "https://ted.europa.eu/en/notice/-/detail/895301-2026": 1797993788.304973,
+  "https://ted.europa.eu/en/notice/-/detail/895610-2026": 1797993788.304973,
+  "https://ted.europa.eu/en/notice/-/detail/896475-2026": 1797993788.304973,
+  "https://ted.europa.eu/en/notice/-/detail/898050-2026": 1797993788.304973,
+  "https://ted.europa.eu/en/notice/-/detail/898874-2026": 1797993788.304973,
+  "https://ted.europa.eu/en/notice/-/detail/899026-2026": 1797993788.304973
  },
- "last_run": "2026-12-22T22:17:13.265207+00:00",
+ "last_run": "2026-12-23T02:43:08.304973+00:00",
  "health": {
-  "Bluesky": 7,
+  "Bluesky": 6,
   "Hacker News": 6,
-  "Remote OK": 4,
+  "Remote OK": 3,
   "Jobicy": 4,
-  "We Work Remotely": 4,
+  "We Work Remotely": 5,
   "Working Nomads": 0,
-  "TED (EU)": 7,
+  "TED (EU)": 13,
   "Contracts Finder (UK)": 0
  }
 }
