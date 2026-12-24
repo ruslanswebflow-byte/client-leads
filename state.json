@@ -181,17 +181,24 @@
   "https://bsky.app/profile/leadlocators.bsky.social/post/3n5dwt3rb4725": 1798045228.089491,
   "https://bsky.app/profile/websiteokay.bsky.social/post/3n5dmntrmgc2r": 1798045228.089491,
   "https://weworkremotely.com/remote-jobs/virtasant-growth-engineer-seo-sem-ai-search?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs": 1798045228.089491,
-  "https://bsky.app/profile/aleyda.bsky.social/post/3n5ehdemi3c2k": 1798063323.50504
+  "https://bsky.app/profile/aleyda.bsky.social/post/3n5ehdemi3c2k": 1798063323.50504,
+  "https://remoteOK.com/remote-jobs/remote-video-editor-awe-inspired-1139436": 1798080676.081562,
+  "https://jobicy.com/jobs/170930-sr-property-account-executive": 1798080676.081562,
+  "https://ted.europa.eu/en/notice/-/detail/900833-2026": 1798080676.081562,
+  "https://ted.europa.eu/en/notice/-/detail/901132-2026": 1798080676.081562,
+  "https://ted.europa.eu/en/notice/-/detail/901290-2026": 1798080676.081562,
+  "https://ted.europa.eu/en/notice/-/detail/901371-2026": 1798080676.081562,
+  "https://ted.europa.eu/en/notice/-/detail/903136-2026": 1798080676.081562
  },
- "last_run": "2026-12-23T22:02:03.505040+00:00",
+ "last_run": "2026-12-24T02:51:16.081562+00:00",
  "health": {
-  "Bluesky": 4,
+  "Bluesky": 3,
   "Hacker News": 6,
   "Remote OK": 2,
-  "Jobicy": 1,
+  "Jobicy": 2,
   "We Work Remotely": 5,
   "Working Nomads": 0,
-  "TED (EU)": 13,
+  "TED (EU)": 18,
   "Contracts Finder (UK)": 0
  }
 }
