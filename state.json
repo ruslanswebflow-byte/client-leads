@@ -176,15 +176,19 @@
   "https://bsky.app/profile/natha-ow.bsky.social/post/3n5ghuetnym2f": 1798149973.641822,
   "https://jobicy.com/jobs/171268-lead-creative-2": 1798166518.123079,
   "https://jobicy.com/jobs/171264-creative-director-associate-creative-director-2": 1798166518.123079,
-  "https://weworkremotely.com/remote-jobs/plan-left-senior-project-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs": 1798166518.123079
+  "https://weworkremotely.com/remote-jobs/plan-left-senior-project-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs": 1798166518.123079,
+  "https://bsky.app/profile/recoradar.app/post/3n5i2ly5fw22a": 1798192415.921847,
+  "https://jobicy.com/jobs/171326-senior-growth-engineer-acquisitions": 1798192415.921847,
+  "https://jobicy.com/jobs/171359-paid-media-specialist-2": 1798192415.921847,
+  "https://jobicy.com/jobs/171352-account-executive-outbound-partnership-integrations": 1798192415.921847
  },
- "last_run": "2026-12-25T02:41:58.123079+00:00",
+ "last_run": "2026-12-25T09:53:35.921847+00:00",
  "health": {
-  "Bluesky": 1,
+  "Bluesky": 2,
   "Hacker News": 6,
   "Remote OK": 1,
-  "Jobicy": 4,
-  "We Work Remotely": 6,
+  "Jobicy": 6,
+  "We Work Remotely": 3,
   "Working Nomads": 0,
   "TED (EU)": 14,
   "Contracts Finder (UK)": 0
