@@ -1,33 +1,6 @@
 [
  {
   "source": "Bluesky",
-  "title": "I finally give in and install the reddit app. the first thing it does after i relent and log in is show me an openai ad.",
-  "text": "I finally give in and install the reddit app. the first thing it does after i relent and log in is show me an openai ad. I think I need a new website to stare at",
-  "budget": "",
-  "url": "https://bsky.app/profile/hellojed.bsky.social/post/3n4wreywq6226",
-  "published": "2026-12-18T10:18:56.465000+00:00",
-  "first_seen": "2026-12-18T14:40:03.081847+00:00"
- },
- {
-  "source": "Remote OK",
-  "title": "AI Business Architect -Global Performance Solutions - Guidewire",
-  "text": "Summary We are looking for an AI Business Architect who builds agents and workflows that replace manual work in the business functions they support. You will partner with business, IT and Engineering leaders to define the business outcomes a function needs, redesign how the work gets done with AI, and show the results. The ideal candidate is a builder who has deployed AI solutions that real teams use and applies a structured prioritization framework to choose what is worth building. Job Description We are looking for an AI Business Architect who builds agents and workflows that replace manual work in the business functions supporting legal, compliance, workplace and procurement at Guidewire. You will partner with business, IT and Engineering leaders to define the business outcomes a function needs, redesign how the work gets done with AI, and show the results. The ideal candidate is a builder who has deployed AI solutions that real teams use and applies a structured prioritization framework to choose what is worth building. Key Responsibilities Rapidly build and deploy AI agents, virtual workers, and automations to eliminate manual work across enterprise functions. Integrate LLMs, APIs, RAG, and agentic frameworks with core systems like CRM, ERP, HRIS, and ITSM. Redesign end-to-end business processes with functional leaders, evaluating build vs. buy options with IT/Engineering. Establish AI governance, security, and compliance standards while building internal team capabiliti",
-  "budget": "",
-  "url": "https://remoteOK.com/remote-jobs/remote-ai-business-architect-global-performance-solutions-guidewire-1139100",
-  "published": "2026-12-17T11:20:08+00:00",
-  "first_seen": "2026-12-18T14:40:03.081847+00:00"
- },
- {
-  "source": "Remote OK",
-  "title": "Staff Software Engineer, Full Stack - NVIDIA",
-  "text": "NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. Itâs a unique legacy of innovation thatâs fueled by great technologyâand amazing people. Today, weâre tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers, robots, and self-driving cars that can understand the world. Doing whatâs never been done before takes vision, innovation, and the worldâs best talent. As an NVIDIAN, youâll be immersed in an inclusive, supportive environment where everyone is inspired to do their best work. Come join the team and see how you can make a lasting impact on the world. We are looking for a Staff Software Engineer focused on data engineering to join NVIDIAâs FinOps team. What you will be doing: Design and deliver scalable web applications spanning frontend, backend, service provisioning, and integration with internal and external services using diverse authentication methods, supported by high-performance databases and data lakes with clearly defined reliability and performance targets (SLOs/SLAs). Own features end to end: design reviews, implementation, phased rollouts, and measurable impact on product and business outcomes. Contribute to engineering standards, reusable components, and service patterns that reduce complexity and long-term tech debt. Improve code quality, testing, security, and observability through code reviews and pairing",
-  "budget": "",
-  "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-full-stack-nvidia-1139093",
-  "published": "2026-12-17T09:00:08+00:00",
-  "first_seen": "2026-12-18T14:40:03.081847+00:00"
- },
- {
-  "source": "Bluesky",
   "title": "Most we need a new website moments are really nobody can find anything moments. Before you rebuild, try reorganizing the",
   "text": "Most we need a new website moments are really nobody can find anything moments. Before you rebuild, try reorganizing the menu the way customers think: services, area, how to get a quote. Half the time that alone fixes the itch.",
   "budget": "",
@@ -763,5 +736,23 @@
   "url": "https://jobicy.com/jobs/171352-account-executive-outbound-partnership-integrations",
   "published": "2026-12-25T02:11:20+00:00",
   "first_seen": "2026-12-25T09:53:35.921847+00:00"
+ },
+ {
+  "source": "Jobicy",
+  "title": "Staff Software Engineer - saas.group",
+  "text": "This role is part of our Prerender team, one of our growing brands at saas.group. For nearly a decade, Prerender has empowered marketers to create dynamic, complex sites at scale, making their JavaScript websites easily indexable by search engines. We eliminate indexing and crawling limitations, allowing our customers to gain the upper-hand on HTML sites…",
+  "budget": "",
+  "url": "https://jobicy.com/jobs/171527-staff-software-engineer-25",
+  "published": "2026-12-25T13:17:47+00:00",
+  "first_seen": "2026-12-25T17:03:17.582131+00:00"
+ },
+ {
+  "source": "Jobicy",
+  "title": "Director, Government Partnership Development - Ginkgo Bioworks, Inc.",
+  "text": "Our mission is to make biology easier to engineer. Ginkgo is constructing, editing, and redesigning the living world in order to answer the globe’s growing challenges in health, energy, food, materials, and more. Our bioengineers make use of an in-house automated foundry for designing and building new organisms. Ginkgo Bioworks is a publicly-traded biotech company…",
+  "budget": "",
+  "url": "https://jobicy.com/jobs/171503-director-government-partnership-development-2",
+  "published": "2026-12-25T12:15:40+00:00",
+  "first_seen": "2026-12-25T17:03:17.582131+00:00"
  }
 ]
