@@ -1,15 +1,5 @@
 {
  "seen": {
-  "https://bsky.app/profile/bosschopper.bsky.social/post/3n4duo4hafc2b": 1796954085.063092,
-  "https://bsky.app/profile/crawlnine.bsky.social/post/3n4dpu2yzni2u": 1796954085.063092,
-  "https://bsky.app/profile/trishcarey.bsky.social/post/3n4disx7ls52u": 1796954085.063092,
-  "https://remoteOK.com/remote-jobs/remote-seo-content-manager-contract-healthy-gamer-1138818": 1796954085.063092,
-  "https://weworkremotely.com/remote-jobs/greenlight-senior-product-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs": 1796954085.063092,
-  "https://weworkremotely.com/remote-jobs/transperfect-seo-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs": 1796954085.063092,
-  "https://ted.europa.eu/en/notice/-/detail/861098-2026": 1796954085.063092,
-  "https://ted.europa.eu/en/notice/-/detail/861569-2026": 1796954085.063092,
-  "https://ted.europa.eu/en/notice/-/detail/862308-2026": 1796954085.063092,
-  "https://ted.europa.eu/en/notice/-/detail/863916-2026": 1796954085.063092,
   "https://bsky.app/profile/kampaignlab.bsky.social/post/3n4firjo7fs2s": 1797010721.370583,
   "https://bsky.app/profile/bluemonkfish.bsky.social/post/3n4fgdwbs5k2w": 1797010721.370583,
   "https://bsky.app/profile/techlensmedia.bsky.social/post/3n4f6kchyi22t": 1797010721.370583,
@@ -183,17 +173,20 @@
   "https://jobicy.com/jobs/171059-growth-marketing-specialist-100-remote-chicago-area-preferred-2": 1798105845.174284,
   "https://jobicy.com/jobs/171105-senior-software-engineer-javascript-ad-tech-experience-required-remote-us-only-2": 1798131630.323534,
   "https://jobicy.com/jobs/171160-business-development-representative-24": 1798131630.323534,
-  "https://bsky.app/profile/natha-ow.bsky.social/post/3n5ghuetnym2f": 1798149973.641822
+  "https://bsky.app/profile/natha-ow.bsky.social/post/3n5ghuetnym2f": 1798149973.641822,
+  "https://jobicy.com/jobs/171268-lead-creative-2": 1798166518.123079,
+  "https://jobicy.com/jobs/171264-creative-director-associate-creative-director-2": 1798166518.123079,
+  "https://weworkremotely.com/remote-jobs/plan-left-senior-project-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs": 1798166518.123079
  },
- "last_run": "2026-12-24T22:06:13.641822+00:00",
+ "last_run": "2026-12-25T02:41:58.123079+00:00",
  "health": {
   "Bluesky": 1,
   "Hacker News": 6,
   "Remote OK": 1,
   "Jobicy": 4,
-  "We Work Remotely": 5,
+  "We Work Remotely": 6,
   "Working Nomads": 0,
-  "TED (EU)": 18,
+  "TED (EU)": 14,
   "Contracts Finder (UK)": 0
  }
 }
