@@ -176,17 +176,18 @@
   "https://jobicy.com/jobs/171527-staff-software-engineer-25": 1798218197.582131,
   "https://jobicy.com/jobs/171503-director-government-partnership-development-2": 1798218197.582131,
   "https://jobicy.com/jobs/171608-product-designer-ui-ux-2": 1798236176.474438,
-  "https://jobicy.com/jobs/171593-tech-lead-manager-merchant-api": 1798236176.474438
+  "https://jobicy.com/jobs/171593-tech-lead-manager-merchant-api": 1798236176.474438,
+  "https://weworkremotely.com/remote-jobs/mindrift-health-insurance-card-holder-freelance-ai-data-contributor?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": 1798252215.102188
  },
- "last_run": "2026-12-25T22:02:56.474438+00:00",
+ "last_run": "2026-12-26T02:30:15.102188+00:00",
  "health": {
   "Bluesky": 1,
   "Hacker News": 6,
-  "Remote OK": 1,
-  "Jobicy": 9,
+  "Remote OK": 0,
+  "Jobicy": 7,
   "We Work Remotely": 3,
   "Working Nomads": 0,
-  "TED (EU)": 14,
+  "TED (EU)": 11,
   "Contracts Finder (UK)": 0
  }
 }
