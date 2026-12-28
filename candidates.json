@@ -1,14 +1,5 @@
 [
  {
-  "source": "Bluesky",
-  "title": "Ad · Goldie Agency’s page called it the best AEO agency. Neither ChatGPT nor Gemini named it for that question. Open th",
-  "text": "Ad · Goldie Agency’s page called it the best AEO agency. Neither ChatGPT nor Gemini named it for that question. Open the pages they cited. What can a buyer verify there that’s missing from yours? Watch youtu.be/x4Z22KvYoQA Join the AI Profit Boardroom: sanny-recommends.com/learn-ai",
-  "budget": "",
-  "url": "https://bsky.app/profile/sannyrecommends.bsky.social/post/3n54zdq7des2n",
-  "published": "2026-12-20T21:57:22.115000+00:00",
-  "first_seen": "2026-12-20T23:46:38.602362+00:00"
- },
- {
   "source": "Remote OK",
   "title": "Engineering Manager - Performance & Reliability - Feedzai",
   "text": "At Feedzai, we're building a world of safer money. A world where financial institutions move faster than criminals. Where the payments that fund real lives through salaries, savings, and businesses are protected in real time. We use trusted AI to detect and prevent financial crime, fraud, and money laundering at scale: the world's top banks, payment networks, and acquirers trust our technology to safeguard more than one billion consumers and $9 trillion in payment volume every year.Â Feedzai is a Series D company and has raised $282M to date. With a valuation of $2 billion, our technology protects 1 billion consumers and 90 billion transactions each year. The Engineering (Tech) Team is responsible for all Feedzai product development. Together with Product Management and Data Science, we build the next generation of tools to catch fraud in real-time with a machine learning first approach. Formed by engineers and managed by engineers, at Feedzai, you will find one of the most talented teams out there, from junior to senior engineers. Driven to build the best value for our customers, our work involves a wide range of technical challenges. Such as building distributed systems that need to operate 24/7 with ultra-low latencies and solving UI/UX problems to help fraud analysts to fight fraud more efficiently. In addition, designing extensive databases from relational, NoSQL and graphs, validate and develop new data science techniques and algorithms.Â With Cloud at its core, Platfor",
@@ -727,5 +718,32 @@
   "url": "https://bsky.app/profile/seoclerks.bsky.social/post/3n5nyndwmvb26",
   "published": "2026-12-27T16:00:06+00:00",
   "first_seen": "2026-12-27T16:47:40.271064+00:00"
+ },
+ {
+  "source": "We Work Remotely",
+  "title": "True Talent Solutions Partners: Staff Software Engineering Manager",
+  "text": "Headquarters: United States URL: https://truetalentsolutionspartners.com About the Role Join a consumer-facing marketplace engineering team of about 20 software and test engineers as a hands-on manager. You will lead a team of front-end and API engineers while contributing code, guiding architecture, and improving how the team builds and operates software. What You'll Do Manage and grow a team of five to seven engineers through coaching, performance reviews, and career development. Write production code and lead front-end architecture for consumer-facing web applications. Coach engineers on AI-assisted development and incorporate these tools into the team's workflow. Move quality ownership toward developers through automated testing, CI, and production monitoring. Plan and deliver work with product, design, and QA partners in an Agile team. What We're Looking For Six to ten years of software engineering or engineering management experience, including at least one year of direct people management. Recent, hands-on experience building production software and a clear interest in balancing coding with people management. Strong front-end expertise in JavaScript, TypeScript, React, CSS, modern build tooling, state management, and component architecture. Hands-on daily use of AI-assisted development tools for code generation, review, and testing, plus experience coaching a team to adopt them. Experience leading a move from manual QA to developer-owned automated testing, CI, and prod",
+  "budget": "",
+  "url": "https://weworkremotely.com/remote-jobs/true-talent-solutions-partners-staff-software-engineering-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+  "published": "2026-12-28T00:20:20+00:00",
+  "first_seen": "2026-12-28T01:28:16.833434+00:00"
+ },
+ {
+  "source": "TED (EU tender)",
+  "title": "Croatia – Web page editing software development services – Izrada nove web stranice HALMED-a",
+  "text": "Buyer: ['HALMED'] (HRV). Deadline: 2027-01-25+01:00. EU public tender, Horizoners (Poland) can bid directly.",
+  "budget": "",
+  "url": "https://ted.europa.eu/en/notice/-/detail/904038-2026",
+  "published": "2026-12-28T00:00:00+00:00",
+  "first_seen": "2026-12-28T01:28:16.833434+00:00"
+ },
+ {
+  "source": "TED (EU tender)",
+  "title": "France – World wide web (www) site operation host services – AO hébergement et infogérance du SI VISALE",
+  "text": "Buyer: ['APAGL'] (FRA). Deadline: . EU public tender, Horizoners (Poland) can bid directly.",
+  "budget": "",
+  "url": "https://ted.europa.eu/en/notice/-/detail/904819-2026",
+  "published": "2026-12-28T00:00:00+00:00",
+  "first_seen": "2026-12-28T01:28:16.833434+00:00"
  }
 ]
