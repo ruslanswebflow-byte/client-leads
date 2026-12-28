@@ -1,14 +1,5 @@
 {
  "seen": {
-  "https://bsky.app/profile/patchagency.bsky.social/post/3n4lxivvq222e": 1797226024.27969,
-  "https://remoteOK.com/remote-jobs/remote-senior-it-systems-engineer-pantheon-systems-inc-1138904": 1797226024.27969,
-  "https://ted.europa.eu/en/notice/-/detail/864541-2026": 1797226024.27969,
-  "https://ted.europa.eu/en/notice/-/detail/864712-2026": 1797226024.27969,
-  "https://ted.europa.eu/en/notice/-/detail/864874-2026": 1797226024.27969,
-  "https://ted.europa.eu/en/notice/-/detail/865430-2026": 1797226024.27969,
-  "https://ted.europa.eu/en/notice/-/detail/866238-2026": 1797226024.27969,
-  "https://ted.europa.eu/en/notice/-/detail/867248-2026": 1797226024.27969,
-  "https://ted.europa.eu/en/notice/-/detail/867803-2026": 1797226024.27969,
   "https://bsky.app/profile/aiviewscore.bsky.social/post/3n4mefxznsn2f": 1797289863.044418,
   "https://news.ycombinator.com/item?id=50895401": 1797289863.044418,
   "https://jobicy.com/jobs/161754-senior-php-wordpress-developer": 1797289863.044418,
@@ -177,15 +168,16 @@
   "https://bsky.app/profile/seoclerks.bsky.social/post/3n5nyndwmvb26": 1798390060.271064,
   "https://weworkremotely.com/remote-jobs/true-talent-solutions-partners-staff-software-engineering-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": 1798421296.833434,
   "https://ted.europa.eu/en/notice/-/detail/904038-2026": 1798421296.833434,
-  "https://ted.europa.eu/en/notice/-/detail/904819-2026": 1798421296.833434
+  "https://ted.europa.eu/en/notice/-/detail/904819-2026": 1798421296.833434,
+  "https://bsky.app/profile/maniseoofficial01.bsky.social/post/3n5po6siu5c2g": 1798447415.077972
  },
- "last_run": "2026-12-28T01:28:16.833434+00:00",
+ "last_run": "2026-12-28T08:43:35.077972+00:00",
  "health": {
-  "Bluesky": 1,
+  "Bluesky": 2,
   "Hacker News": 6,
   "Remote OK": 0,
   "Jobicy": 1,
-  "We Work Remotely": 4,
+  "We Work Remotely": 3,
   "Working Nomads": 0,
   "TED (EU)": 2,
   "Contracts Finder (UK)": 0
