@@ -1,24 +1,6 @@
 [
  {
   "source": "Bluesky",
-  "title": "Are you looking for the best in SEO or Search Engine Optimization (SEO)? There is nothing much better than that . With",
-  "text": "Are you looking for the best in SEO or Search Engine Optimization (SEO)? There is nothing much better than that . With search engine optimization (SEO), you can use Seo Host King to get the best results . https://www.seohostking.com/benefits-of-hiring-an-seo-company/",
-  "budget": "",
-  "url": "https://bsky.app/profile/seohostkinghosting.bsky.social/post/3n5by7pltnr2b",
-  "published": "2026-12-22T21:20:28+00:00",
-  "first_seen": "2026-12-22T22:17:13.265207+00:00"
- },
- {
-  "source": "Remote OK",
-  "title": "GTM Data Lead - ClickHouse",
-  "text": "ClickHouse is hiring a GTM Data Lead to build and lead the team that powers our go-to-market organization with data. In this role, you will set the direction for our GTM data system and the team behind it: the models, metrics, and tools that Sales and Revenue Operations run on every day. In this role you will: Lead and grow the GTM data team, setting priorities, technical standards, and a roadmap tied to GTM outcomes, and hiring and developing the analysts and analytics engineers on it Own the GTM data foundation: the core models, metrics, and semantic layer for pipeline, bookings, consumption, attainment, and quota and territory data, as the single source of truth for Sales and RevOps Serve as the primary point of escalation for GTM data with Revenue Operations and Sales leadership, turning their open questions into a shared roadmap and redesigning upstream GTM processes with data in mind Build tools that put data in sellers' hands, from account and usage signals to the data behind routing, scoring, and territory planning, so GTM teams answer their own questions without a ticket Build an AI-ready GTM data foundation, with documentation, data contracts, and governance, and own the internal analytics agents and semantic context that let GTM teams ask questions in natural language, including their evals and ground-truth datasets Champion AI-assisted engineering across the team, using tools like Claude Code and reusable agent skills to speed up model development, code review, an",
-  "budget": "",
-  "url": "https://remoteOK.com/remote-jobs/remote-gtm-data-lead-clickhouse-1139375",
-  "published": "2026-12-21T20:20:07+00:00",
-  "first_seen": "2026-12-22T22:17:13.265207+00:00"
- },
- {
-  "source": "Bluesky",
   "title": "Is your website making the right first impression? A modern, professional website helps your business build trust, show",
   "text": "Is your website making the right first impression? A modern, professional website helps your business build trust, showcase its services and turn visitors into potential customers. Need a new website or a redesign? 🌐 webokay.in #WebDesign #WordPress #BusinessGrowth #WebDevelopment #website",
   "budget": "",
@@ -673,5 +655,59 @@
   "url": "https://bsky.app/profile/agencyassociation.bsky.social/post/3n5t54nyo7l2x",
   "published": "2026-12-29T17:03:33.263000+00:00",
   "first_seen": "2026-12-29T18:13:36.592748+00:00"
+ },
+ {
+  "source": "Hacker News (hiring)",
+  "title": "InstaSupply | Senior Backend Engineer (Postgres & Supabase) | REMOTE (India) | Full-time | ₹12–18 LPA | https://instasup",
+  "text": "InstaSupply | Senior Backend Engineer (Postgres & Supabase) | REMOTE (India) | Full-time | ₹12–18 LPA | https://instasupply.ca We run a live marketplace platform with customer, partner and driver apps, a web app, an admin panel, card payments and real-time deliveries. Looking for 4+ years building production backends. Deep PostgreSQL: Row Level Security, policies, functions, query performance. Real Supabase work: Auth, Edge Functions, Storage. Stripe (payments, refunds, payouts) is a plus. You'd own the whole backend end to end, using AI tools to move fast. Apply to hiring@instasupply.ca with: your CV, your GitHub, a live Supabase project you built and what your part was, and your expected pay and notice period.",
+  "budget": "",
+  "url": "https://news.ycombinator.com/item?id=50899659",
+  "published": "2026-12-15T01:12:46+00:00",
+  "first_seen": "2026-12-29T23:51:08.085981+00:00"
+ },
+ {
+  "source": "Jobicy",
+  "title": "Product Designer - Novel",
+  "text": "Novel is the no-code platform for NFT commerce backed by top angels and funds across e-commerce and web3. Novel’s first product is a Shopify plug-in that gives brands and creators the ability to create and sell NFTs within their existing store or a brand new one. At Novel, we are driven by a vision to…",
+  "budget": "",
+  "url": "https://jobicy.com/jobs/173235-product-designer-2",
+  "published": "2026-12-29T20:31:10+00:00",
+  "first_seen": "2026-12-29T23:51:08.085981+00:00"
+ },
+ {
+  "source": "Jobicy",
+  "title": "Engineer - Novel",
+  "text": "Novel is the no-code platform for NFT commerce backed by top angels and funds across e-commerce and web3. Novel’s first product is a Shopify plug-in that gives brands and creators the ability to create and sell NFTs within their existing store or a brand new one. At Novel, we are driven by a vision to…",
+  "budget": "",
+  "url": "https://jobicy.com/jobs/173239-engineer",
+  "published": "2026-12-29T20:31:41+00:00",
+  "first_seen": "2026-12-29T23:51:08.085981+00:00"
+ },
+ {
+  "source": "Jobicy",
+  "title": "Director of Marketing - Novel",
+  "text": "Novel is the no-code platform for NFT commerce backed by top angels and funds across e-commerce and web3. Novel’s first product is a Shopify plug-in that gives brands and creators the ability to create and sell NFTs within their existing store or a brand new one. At Novel, we are driven by a vision to…",
+  "budget": "",
+  "url": "https://jobicy.com/jobs/173242-director-of-marketing",
+  "published": "2026-12-29T20:32:04+00:00",
+  "first_seen": "2026-12-29T23:51:08.085981+00:00"
+ },
+ {
+  "source": "Jobicy",
+  "title": "Account Manager (Property) - SOCi",
+  "text": "Who We Are: SOCi is redefining how multi-location enterprises achieve local and AI search visibility with the world’s first agentic workforce. Built specifically for distributed brands, SOCi’s brand-trained agents are guided by a unified visibility engine that autonomously executes and optimizes local marketing work across AI search, GEO ecosystems, social, and reviews — ensuring every…",
+  "budget": "",
+  "url": "https://jobicy.com/jobs/173222-account-manager-property-2",
+  "published": "2026-12-29T19:06:25+00:00",
+  "first_seen": "2026-12-29T23:51:08.085981+00:00"
+ },
+ {
+  "source": "Jobicy",
+  "title": "Account Manager - SOCi",
+  "text": "Who We Are: SOCi is redefining how multi-location enterprises achieve local and AI search visibility with the world’s first agentic workforce. Built specifically for distributed brands, SOCi’s brand-trained agents are guided by a unified visibility engine that autonomously executes and optimizes local marketing work across AI search, GEO ecosystems, social, and reviews — ensuring every…",
+  "budget": "",
+  "url": "https://jobicy.com/jobs/173215-account-manager",
+  "published": "2026-12-29T19:05:47+00:00",
+  "first_seen": "2026-12-29T23:51:08.085981+00:00"
  }
 ]
