@@ -1,9 +1,5 @@
 {
  "seen": {
-  "https://bsky.app/profile/aiviewscore.bsky.social/post/3n4mefxznsn2f": 1797289863.044418,
-  "https://news.ycombinator.com/item?id=50895401": 1797289863.044418,
-  "https://jobicy.com/jobs/161754-senior-php-wordpress-developer": 1797289863.044418,
-  "https://weworkremotely.com/remote-jobs/properexpression-senior-seo-strategist?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs": 1797289863.044418,
   "https://bsky.app/profile/intentpond.bsky.social/post/3n4p6wyfsx22h": 1797353787.31927,
   "https://bsky.app/profile/intentpond.bsky.social/post/3n4oyag2yye26": 1797353787.31927,
   "https://bsky.app/profile/thedigitalmaze.bsky.social/post/3n4pidhsyde2o": 1797353787.31927,
@@ -173,17 +169,25 @@
   "https://jobicy.com/jobs/172498-outreach-marketing-specialist-with-german-maternity-leave-cover": 1798487090.15678,
   "https://jobicy.com/jobs/172431-senior-seo-aeo-manager": 1798487090.15678,
   "https://weworkremotely.com/remote-jobs/browserstack-ta-consultant?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": 1798487090.15678,
-  "https://weworkremotely.com/remote-jobs/serpnames-com-marketing-partner-facebook-google-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs": 1798487090.15678
+  "https://weworkremotely.com/remote-jobs/serpnames-com-marketing-partner-facebook-google-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs": 1798487090.15678,
+  "https://bsky.app/profile/intentpond.bsky.social/post/3n5r3krjqkl2y": 1798512339.162137,
+  "https://jobicy.com/jobs/172702-marketing-manager-brazil-2": 1798512339.162137,
+  "https://weworkremotely.com/remote-jobs/lessonface-pbc-marketing-contractor?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs": 1798512339.162137,
+  "https://ted.europa.eu/en/notice/-/detail/905406-2026": 1798512339.162137,
+  "https://ted.europa.eu/en/notice/-/detail/906000-2026": 1798512339.162137,
+  "https://ted.europa.eu/en/notice/-/detail/906069-2026": 1798512339.162137,
+  "https://ted.europa.eu/en/notice/-/detail/906401-2026": 1798512339.162137,
+  "https://ted.europa.eu/en/notice/-/detail/906975-2026": 1798512339.162137
  },
- "last_run": "2026-12-28T19:44:50.156780+00:00",
+ "last_run": "2026-12-29T02:45:39.162137+00:00",
  "health": {
-  "Bluesky": 1,
+  "Bluesky": 2,
   "Hacker News": 6,
   "Remote OK": 0,
-  "Jobicy": 4,
+  "Jobicy": 5,
   "We Work Remotely": 3,
   "Working Nomads": 0,
-  "TED (EU)": 2,
+  "TED (EU)": 7,
   "Contracts Finder (UK)": 0
  }
 }
