@@ -180,17 +180,20 @@
   "https://jobicy.com/jobs/173239-engineer": 1798588268.085981,
   "https://jobicy.com/jobs/173242-director-of-marketing": 1798588268.085981,
   "https://jobicy.com/jobs/173222-account-manager-property-2": 1798588268.085981,
-  "https://jobicy.com/jobs/173215-account-manager": 1798588268.085981
+  "https://jobicy.com/jobs/173215-account-manager": 1798588268.085981,
+  "https://ted.europa.eu/en/notice/-/detail/907421-2026": 1798606531.385013,
+  "https://ted.europa.eu/en/notice/-/detail/908178-2026": 1798606531.385013,
+  "https://ted.europa.eu/en/notice/-/detail/908255-2026": 1798606531.385013
  },
- "last_run": "2026-12-29T23:51:08.085981+00:00",
+ "last_run": "2026-12-30T04:55:31.385013+00:00",
  "health": {
-  "Bluesky": 4,
+  "Bluesky": 3,
   "Hacker News": 6,
   "Remote OK": 0,
   "Jobicy": 8,
   "We Work Remotely": 3,
   "Working Nomads": 0,
-  "TED (EU)": 7,
+  "TED (EU)": 16,
   "Contracts Finder (UK)": 0
  }
 }
