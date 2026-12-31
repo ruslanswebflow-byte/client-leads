@@ -1,13 +1,5 @@
 {
  "seen": {
-  "https://bsky.app/profile/yaizacross.bsky.social/post/3n4sua2cjos2u": 1797468251.572181,
-  "https://bsky.app/profile/yaizacross.bsky.social/post/3n4sqjfuuoc22": 1797468251.572181,
-  "https://ted.europa.eu/en/notice/-/detail/875161-2026": 1797468251.572181,
-  "https://ted.europa.eu/en/notice/-/detail/876854-2026": 1797468251.572181,
-  "https://ted.europa.eu/en/notice/-/detail/878149-2026": 1797468251.572181,
-  "https://ted.europa.eu/en/notice/-/detail/878618-2026": 1797468251.572181,
-  "https://ted.europa.eu/en/notice/-/detail/878855-2026": 1797468251.572181,
-  "https://ted.europa.eu/en/notice/-/detail/879129-2026": 1797468251.572181,
   "https://bsky.app/profile/websiteokay.bsky.social/post/3n4tb77ovzc2e": 1797490333.466703,
   "https://jobicy.com/jobs/155505-digital-experience-specialist-canada": 1797490333.466703,
   "https://bsky.app/profile/intentpond.bsky.social/post/3n4tz6aole62u": 1797515911.76769,
@@ -174,14 +166,15 @@
   "https://bsky.app/profile/kazwan.bsky.social/post/3n5uj6hm7c72m": 1798634027.051456,
   "https://jobicy.com/jobs/173421-account-executive-3": 1798634027.051456,
   "https://bsky.app/profile/solvedesigncreate.bsky.social/post/3n5vigcstht2r": 1798660926.248011,
-  "https://jobicy.com/jobs/173460-organic-growth-manager-seo-aeo-2": 1798660926.248011
+  "https://jobicy.com/jobs/173460-organic-growth-manager-seo-aeo-2": 1798660926.248011,
+  "https://bsky.app/profile/riversidewings.bsky.social/post/3n5w3coel3k2r": 1798679596.514113
  },
- "last_run": "2026-12-30T20:02:06.248011+00:00",
+ "last_run": "2026-12-31T01:13:16.514113+00:00",
  "health": {
-  "Bluesky": 5,
+  "Bluesky": 6,
   "Hacker News": 6,
   "Remote OK": 0,
-  "Jobicy": 7,
+  "Jobicy": 6,
   "We Work Remotely": 2,
   "Working Nomads": 0,
   "TED (EU)": 10,
