@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://bsky.app/profile/websiteokay.bsky.social/post/3n4tb77ovzc2e": 1797490333.466703,
-  "https://jobicy.com/jobs/155505-digital-experience-specialist-canada": 1797490333.466703,
   "https://bsky.app/profile/intentpond.bsky.social/post/3n4tz6aole62u": 1797515911.76769,
   "https://bsky.app/profile/kazwan.bsky.social/post/3n4udbxbxt52s": 1797515911.76769,
   "https://bsky.app/profile/techlensmedia.bsky.social/post/3n4tzrawi3c22": 1797515911.76769,
@@ -167,17 +165,26 @@
   "https://jobicy.com/jobs/173421-account-executive-3": 1798634027.051456,
   "https://bsky.app/profile/solvedesigncreate.bsky.social/post/3n5vigcstht2r": 1798660926.248011,
   "https://jobicy.com/jobs/173460-organic-growth-manager-seo-aeo-2": 1798660926.248011,
-  "https://bsky.app/profile/riversidewings.bsky.social/post/3n5w3coel3k2r": 1798679596.514113
+  "https://bsky.app/profile/riversidewings.bsky.social/post/3n5w3coel3k2r": 1798679596.514113,
+  "https://jobicy.com/jobs/173717-sales-development-representative": 1798705138.761153,
+  "https://jobicy.com/jobs/173632-director-seo": 1798705138.761153,
+  "https://jobicy.com/jobs/173626-director-earned-and-owned-strategy-seo-and-content": 1798705138.761153,
+  "https://ted.europa.eu/en/notice/-/detail/911021-2026": 1798705138.761153,
+  "https://ted.europa.eu/en/notice/-/detail/911136-2026": 1798705138.761153,
+  "https://ted.europa.eu/en/notice/-/detail/911210-2026": 1798705138.761153,
+  "https://ted.europa.eu/en/notice/-/detail/911838-2026": 1798705138.761153,
+  "https://ted.europa.eu/en/notice/-/detail/912052-2026": 1798705138.761153,
+  "https://ted.europa.eu/en/notice/-/detail/913426-2026": 1798705138.761153
  },
- "last_run": "2026-12-31T01:13:16.514113+00:00",
+ "last_run": "2026-12-31T08:18:58.761153+00:00",
  "health": {
-  "Bluesky": 6,
+  "Bluesky": 5,
   "Hacker News": 6,
   "Remote OK": 0,
-  "Jobicy": 6,
+  "Jobicy": 10,
   "We Work Remotely": 2,
   "Working Nomads": 0,
-  "TED (EU)": 10,
+  "TED (EU)": 16,
   "Contracts Finder (UK)": 0
  }
 }
