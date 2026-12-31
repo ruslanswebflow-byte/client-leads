@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://bsky.app/profile/intentpond.bsky.social/post/3n4tz6aole62u": 1797515911.76769,
-  "https://bsky.app/profile/kazwan.bsky.social/post/3n4udbxbxt52s": 1797515911.76769,
-  "https://bsky.app/profile/techlensmedia.bsky.social/post/3n4tzrawi3c22": 1797515911.76769,
   "https://jobicy.com/jobs/169670-website-developer-and-designer": 1797533641.937999,
   "https://weworkremotely.com/remote-jobs/garden3d-head-of-marketing-communications-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs": 1797533641.937999,
   "https://weworkremotely.com/remote-jobs/tithely-product-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs": 1797547203.969798,
@@ -174,15 +171,16 @@
   "https://ted.europa.eu/en/notice/-/detail/911210-2026": 1798705138.761153,
   "https://ted.europa.eu/en/notice/-/detail/911838-2026": 1798705138.761153,
   "https://ted.europa.eu/en/notice/-/detail/912052-2026": 1798705138.761153,
-  "https://ted.europa.eu/en/notice/-/detail/913426-2026": 1798705138.761153
+  "https://ted.europa.eu/en/notice/-/detail/913426-2026": 1798705138.761153,
+  "https://remoteOK.com/remote-jobs/remote-ui-ux-designer-remote-opportunity-mind-computing-1139595": 1798735064.691044
  },
- "last_run": "2026-12-31T08:18:58.761153+00:00",
+ "last_run": "2026-12-31T16:37:44.691044+00:00",
  "health": {
-  "Bluesky": 5,
+  "Bluesky": 1,
   "Hacker News": 6,
-  "Remote OK": 0,
-  "Jobicy": 10,
-  "We Work Remotely": 2,
+  "Remote OK": 1,
+  "Jobicy": 7,
+  "We Work Remotely": 1,
   "Working Nomads": 0,
   "TED (EU)": 16,
   "Contracts Finder (UK)": 0
