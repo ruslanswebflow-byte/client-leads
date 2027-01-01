@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://bsky.app/profile/hellojed.bsky.social/post/3n4wreywq6226": 1797604803.081847,
-  "https://remoteOK.com/remote-jobs/remote-ai-business-architect-global-performance-solutions-guidewire-1139100": 1797604803.081847,
-  "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-full-stack-nvidia-1139093": 1797604803.081847,
   "https://bsky.app/profile/maybe1kindness.bsky.social/post/3n4xbupln7y2f": 1797622161.182365,
   "https://remoteOK.com/remote-jobs/remote-head-of-marketing-communications-garden3d-1139114": 1797622161.182365,
   "https://jobicy.com/jobs/169904-developer-relations-engineer-usa": 1797622161.182365,
@@ -159,14 +156,16 @@
   "https://bsky.app/profile/onewindowsolution.bsky.social/post/3n5zklgew7x2m": 1798803491.523732,
   "https://bsky.app/profile/businessinsider.com/post/3n5zhrip66x2k": 1798803491.523732,
   "https://bsky.app/profile/whamplymedia.bsky.social/post/3n5zririemk2f": 1798803491.523732,
-  "https://jobicy.com/jobs/174100-account-executive-emea": 1798803491.523732
+  "https://jobicy.com/jobs/174100-account-executive-emea": 1798803491.523732,
+  "https://remoteOK.com/remote-jobs/remote-senior-product-designer-super-dispatch-1139618": 1798831592.626791,
+  "https://jobicy.com/jobs/174188-content-marketing-strategist-canada": 1798831592.626791
  },
- "last_run": "2027-01-01T11:38:11.523732+00:00",
+ "last_run": "2027-01-01T19:26:32.626791+00:00",
  "health": {
   "Bluesky": 8,
   "Hacker News": 6,
-  "Remote OK": 1,
-  "Jobicy": 6,
+  "Remote OK": 2,
+  "Jobicy": 7,
   "We Work Remotely": 0,
   "Working Nomads": 0,
   "TED (EU)": 14,
