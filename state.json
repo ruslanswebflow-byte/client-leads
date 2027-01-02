@@ -1,9 +1,5 @@
 {
  "seen": {
-  "https://bsky.app/profile/maybe1kindness.bsky.social/post/3n4xbupln7y2f": 1797622161.182365,
-  "https://remoteOK.com/remote-jobs/remote-head-of-marketing-communications-garden3d-1139114": 1797622161.182365,
-  "https://jobicy.com/jobs/169904-developer-relations-engineer-usa": 1797622161.182365,
-  "https://weworkremotely.com/remote-jobs/tithely-marketing-coordinator?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs": 1797622161.182365,
   "https://bsky.app/profile/websiteokay.bsky.social/post/3n4ydckpzzs2q": 1797647215.713212,
   "https://weworkremotely.com/remote-jobs/grouse-software-labs-inc-part-time-growth-marketing-manager-4?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs": 1797647215.713212,
   "https://bsky.app/profile/jahidulwd.bsky.social/post/3n4yqwwe7ts2j": 1797668542.451856,
@@ -158,17 +154,18 @@
   "https://bsky.app/profile/whamplymedia.bsky.social/post/3n5zririemk2f": 1798803491.523732,
   "https://jobicy.com/jobs/174100-account-executive-emea": 1798803491.523732,
   "https://remoteOK.com/remote-jobs/remote-senior-product-designer-super-dispatch-1139618": 1798831592.626791,
-  "https://jobicy.com/jobs/174188-content-marketing-strategist-canada": 1798831592.626791
+  "https://jobicy.com/jobs/174188-content-marketing-strategist-canada": 1798831592.626791,
+  "https://bsky.app/profile/terrypowerseo.bsky.social/post/3n62xsg6mb326": 1798851196.400961
  },
- "last_run": "2027-01-01T19:26:32.626791+00:00",
+ "last_run": "2027-01-02T00:53:16.400961+00:00",
  "health": {
-  "Bluesky": 8,
+  "Bluesky": 7,
   "Hacker News": 6,
   "Remote OK": 2,
-  "Jobicy": 7,
+  "Jobicy": 5,
   "We Work Remotely": 0,
   "Working Nomads": 0,
-  "TED (EU)": 14,
+  "TED (EU)": 9,
   "Contracts Finder (UK)": 0
  }
 }
